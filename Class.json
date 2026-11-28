@@ -9,6 +9,7 @@
     "health_multiplier": 1.5,
     "kd_bonus": 0,
     "magic_bullet_modifier": 0,
+    "spell_slots": 0,
     "casting_attribute": "intelligence",
     "magic_damage_multiplier": 1,
     "stat_modifiers": {
@@ -294,6 +295,7 @@
           },
           {
             "rank": 1,
+            "spell_slots": 2,
             "spells": [
               {
                 "_id": {
@@ -363,6 +365,7 @@
           },
           {
             "rank": 4,
+            "spell_slots": 2,
             "stat_modifiers": {
               "wisdom": {
                 "value": 2,
@@ -385,6 +388,7 @@
     "health_multiplier": 1,
     "kd_bonus": 0,
     "magic_bullet_modifier": 3,
+    "spell_slots": 0,
     "casting_attribute": "intelligence",
     "magic_damage_multiplier": 1,
     "stat_modifiers": {},
@@ -708,6 +712,7 @@
     "health_multiplier": 1.2,
     "kd_bonus": 0,
     "magic_bullet_modifier": 0,
+    "spell_slots": 0,
     "casting_attribute": "intelligence",
     "magic_damage_multiplier": 1,
     "stat_modifiers": {
@@ -955,6 +960,7 @@
           {
             "rank": 0,
             "magic_bullet_modifier": 1,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Потусторонний",
@@ -990,6 +996,7 @@
           },
           {
             "rank": 2,
+            "spell_slots": 2,
             "abilities": [
               {
                 "name": "Ускорение",
@@ -1016,6 +1023,7 @@
           },
           {
             "rank": 4,
+            "spell_slots": 2,
             "stat_modifiers": {}
           }
         ]
@@ -1033,6 +1041,7 @@
     "health_multiplier": 1,
     "kd_bonus": 0,
     "magic_bullet_modifier": 3,
+    "spell_slots": 0,
     "casting_attribute": "intelligence",
     "magic_damage_multiplier": 1,
     "stat_modifiers": {
@@ -1441,6 +1450,7 @@
     "health_multiplier": 0.8,
     "kd_bonus": 0,
     "magic_bullet_modifier": 4,
+    "spell_slots": 1,
     "casting_attribute": "wisdom",
     "magic_damage_multiplier": 1,
     "stat_modifiers": {},
@@ -1478,6 +1488,7 @@
         "tiers": [
           {
             "rank": 0,
+            "spell_slots": 2,
             "abilities": [
               {
                 "name": "Спаси да помоги",
@@ -1501,6 +1512,7 @@
           },
           {
             "rank": 1,
+            "spell_slots": 2,
             "abilities": [
               {
                 "name": "Возврат души",
@@ -1525,6 +1537,7 @@
           {
             "rank": 2,
             "magic_bullet_modifier": 2,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Гнев порядка",
@@ -1570,6 +1583,7 @@
           {
             "rank": 3,
             "magic_bullet_modifier": 2,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Не тут-то было",
@@ -1590,6 +1604,7 @@
           {
             "rank": 4,
             "magic_bullet_modifier": 3,
+            "spell_slots": 2,
             "stat_modifiers": {
               "charisma": {
                 "value": 1,
@@ -1610,6 +1625,7 @@
           {
             "rank": 0,
             "magic_bullet_modifier": 1,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Боже, исцели",
@@ -1626,6 +1642,7 @@
           {
             "rank": 1,
             "magic_bullet_modifier": 1,
+            "spell_slots": 1,
             "stat_modifiers": {
               "wisdom": {
                 "value": 1,
@@ -1636,6 +1653,7 @@
           {
             "rank": 2,
             "magic_bullet_modifier": 2,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Божественное вмешательство",
@@ -1652,6 +1670,7 @@
           {
             "rank": 3,
             "magic_bullet_modifier": 3,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Воодушевление битвы",
@@ -1672,6 +1691,7 @@
           {
             "rank": 4,
             "magic_bullet_modifier": 3,
+            "spell_slots": 2,
             "stat_modifiers": {
               "wisdom": {
                 "value": 2,
@@ -1787,6 +1807,7 @@
     "health_multiplier": 0.5,
     "kd_bonus": 0,
     "magic_bullet_modifier": 5,
+    "spell_slots": 5,
     "casting_attribute": "intelligence",
     "magic_damage_multiplier": 1,
     "stat_modifiers": {},
@@ -1809,6 +1830,7 @@
           {
             "rank": 0,
             "magic_bullet_modifier": 2,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Концентрация",
@@ -1829,6 +1851,7 @@
           {
             "rank": 1,
             "magic_bullet_modifier": 2,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Экономия",
@@ -1849,6 +1872,7 @@
           {
             "rank": 2,
             "magic_bullet_modifier": 2,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Безумец",
@@ -1873,6 +1897,7 @@
           {
             "rank": 3,
             "magic_bullet_modifier": 2,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Острый взгляд",
@@ -1897,6 +1922,7 @@
           {
             "rank": 4,
             "magic_bullet_modifier": 2,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Концентрация",
@@ -2183,6 +2209,7 @@
     "health_multiplier": 1.7,
     "kd_bonus": 0,
     "magic_bullet_modifier": 0,
+    "spell_slots": 0,
     "casting_attribute": "intelligence",
     "magic_damage_multiplier": 1,
     "stat_modifiers": {},
@@ -2557,6 +2584,7 @@
     "health_multiplier": 1.7,
     "kd_bonus": 0,
     "magic_bullet_modifier": 5,
+    "spell_slots": 0,
     "casting_attribute": "wisdom",
     "magic_damage_multiplier": 1,
     "stat_modifiers": {
@@ -2805,6 +2833,7 @@
           {
             "rank": 0,
             "magic_bullet_modifier": 3,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Магия",
@@ -2833,6 +2862,7 @@
           {
             "rank": 1,
             "magic_bullet_modifier": 2,
+            "spell_slots": 2,
             "abilities": [
               {
                 "name": "Магический щит",
@@ -2873,6 +2903,7 @@
           {
             "rank": 3,
             "magic_bullet_modifier": 2,
+            "spell_slots": 2,
             "abilities": [
               {
                 "name": "Мстящий",
@@ -2889,6 +2920,7 @@
           {
             "rank": 4,
             "magic_bullet_modifier": 3,
+            "spell_slots": 2,
             "abilities": [
               {
                 "name": "Магия",
@@ -2917,6 +2949,7 @@
     "health_multiplier": 0.8,
     "kd_bonus": 0,
     "magic_bullet_modifier": 0,
+    "spell_slots": 0,
     "casting_attribute": "charisma",
     "magic_damage_multiplier": 1,
     "stat_modifiers": {
@@ -3070,6 +3103,7 @@
           {
             "rank": 1,
             "magic_bullet_modifier": 3,
+            "spell_slots": 2,
             "abilities": [
               {
                 "name": "Магия",
@@ -3094,6 +3128,7 @@
           {
             "rank": 2,
             "magic_bullet_modifier": 2,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Лютое соло",
@@ -3114,6 +3149,7 @@
           {
             "rank": 3,
             "magic_bullet_modifier": 2,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Магия",
@@ -3134,6 +3170,7 @@
           {
             "rank": 4,
             "magic_bullet_modifier": 2,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Магия",
@@ -3257,6 +3294,7 @@
     "health_multiplier": 0.7,
     "kd_bonus": 0,
     "magic_bullet_modifier": 2,
+    "spell_slots": 0,
     "casting_attribute": "charisma",
     "magic_damage_multiplier": 2,
     "stat_modifiers": {},
@@ -3306,6 +3344,7 @@
           },
           {
             "rank": 1,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Магия",
@@ -3579,6 +3618,7 @@
           },
           {
             "rank": 2,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Магия",
@@ -3606,6 +3646,7 @@
           },
           {
             "rank": 3,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Магия",
@@ -3633,6 +3674,7 @@
           },
           {
             "rank": 4,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Магия",
@@ -3669,6 +3711,7 @@
     "health_multiplier": 1,
     "kd_bonus": 0,
     "magic_bullet_modifier": 3,
+    "spell_slots": 2,
     "casting_attribute": "wisdom",
     "magic_damage_multiplier": 1,
     "stat_modifiers": {},
@@ -3699,6 +3742,7 @@
           {
             "rank": 0,
             "magic_bullet_modifier": 2,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Связь с природой",
@@ -3727,6 +3771,7 @@
           {
             "rank": 1,
             "magic_bullet_modifier": 1,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Лесная магия",
@@ -3747,6 +3792,7 @@
           {
             "rank": 2,
             "magic_bullet_modifier": 2,
+            "spell_slots": 2,
             "abilities": [
               {
                 "name": "Лесная магия",
@@ -3767,6 +3813,7 @@
           {
             "rank": 3,
             "magic_bullet_modifier": 1,
+            "spell_slots": 1,
             "abilities": [
               {
                 "name": "Лесная магия",
@@ -3787,10 +3834,11 @@
           {
             "rank": 4,
             "magic_bullet_modifier": 2,
+            "spell_slots": 2,
             "abilities": [
               {
                 "name": "Лесная магия",
-                "rich_description": "Вам доступны все природные заклинания и заклинания до 2-го уровня и 8 слотов заклинаний. Природные заклинания в два раза сильнее."
+                "rich_description": "Вам доступны все природные заклинания и заклинания до 2-го уровня и 9 слотов заклинаний. Природные заклинания в два раза сильнее."
               }
             ],
             "stat_modifiers": {
@@ -4049,6 +4097,7 @@
     "health_multiplier": 2,
     "kd_bonus": 0,
     "magic_bullet_modifier": 0,
+    "spell_slots": 0,
     "casting_attribute": "intelligence",
     "magic_damage_multiplier": 1,
     "stat_modifiers": {},
