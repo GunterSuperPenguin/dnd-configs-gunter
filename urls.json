@@ -1,13 +1,90 @@
-{
-    "Общие правила" : "https://sites.google.com/view/rulesdndgunter/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0",
-    "Статус-эффекты" : "https://sites.google.com/view/rulesdndgunter/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B",
-    "Оружие" : "https://sites.google.com/view/rulesdndgunter/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5",
-    "Броня" : "https://sites.google.com/view/rulesdndgunter/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F",
-    "Магия" : "https://sites.google.com/view/rulesdndgunter/%D0%BC%D0%B0%D0%B3%D0%B8%D1%8F",
-    "Материалы" : "https://sites.google.com/view/rulesdndgunter/%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B",
-    "Алхимия" : "https://sites.google.com/view/rulesdndgunter/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F",
-    "Классы" : "https://sites.google.com/view/rulesdndgunter/%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D1%8B",
-    "Расы" : "https://sites.google.com/view/rulesdndgunter/%D1%80%D0%B0%D1%81%D1%8B",
-    "Глоссарий" : "https://sites.google.com/view/rulesdndgunter/%D0%B3%D0%BB%D0%BE%D1%81%D1%81%D0%B0%D1%80%D0%B8%D0%B9",
-    "Персонаж" : "https://sites.google.com/view/rulesdndgunter/%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6"
-}
+[
+  {
+    "_id": {
+      "$oid": "604abff987f33cf8402600e9"
+    },
+    "slug": "rules",
+    "name": "Общие правила",
+    "url": "https://sites.google.com/view/rulesdndgunter/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0"
+  },
+  {
+    "_id": {
+      "$oid": "2885c09feda5bba83349f7d7"
+    },
+    "slug": "status-effects",
+    "name": "Статус-эффекты",
+    "url": "https://sites.google.com/view/rulesdndgunter/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B"
+  },
+  {
+    "_id": {
+      "$oid": "050c6935389147d076904074"
+    },
+    "slug": "weapons",
+    "name": "Оружие",
+    "url": "https://sites.google.com/view/rulesdndgunter/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "c7f2f0820c1f7f30ef89712d"
+    },
+    "slug": "armor",
+    "name": "Броня",
+    "url": "https://sites.google.com/view/rulesdndgunter/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "726f1328d83d91f53ff3241c"
+    },
+    "slug": "magic",
+    "name": "Магия",
+    "url": "https://sites.google.com/view/rulesdndgunter/%D0%BC%D0%B0%D0%B3%D0%B8%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "082091ae897275a838bff622"
+    },
+    "slug": "materials",
+    "name": "Материалы",
+    "url": "https://sites.google.com/view/rulesdndgunter/%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B"
+  },
+  {
+    "_id": {
+      "$oid": "66501beae3c239c8ff3aef93"
+    },
+    "slug": "alchemy",
+    "name": "Алхимия",
+    "url": "https://sites.google.com/view/rulesdndgunter/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "247f373c96b2ac0c4dfdefa1"
+    },
+    "slug": "classes",
+    "name": "Классы",
+    "url": "https://sites.google.com/view/rulesdndgunter/%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D1%8B"
+  },
+  {
+    "_id": {
+      "$oid": "4869ca45ea03c1e7a07c0022"
+    },
+    "slug": "races",
+    "name": "Расы",
+    "url": "https://sites.google.com/view/rulesdndgunter/%D1%80%D0%B0%D1%81%D1%8B"
+  },
+  {
+    "_id": {
+      "$oid": "dbc2f67d1feec6db6fb125da"
+    },
+    "slug": "glossary",
+    "name": "Глоссарий",
+    "url": "https://sites.google.com/view/rulesdndgunter/%D0%B3%D0%BB%D0%BE%D1%81%D1%81%D0%B0%D1%80%D0%B8%D0%B9"
+  },
+  {
+    "_id": {
+      "$oid": "2055d8db290cbbdcd9c05fbe"
+    },
+    "slug": "character",
+    "name": "Персонаж",
+    "url": "https://sites.google.com/view/rulesdndgunter/%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6"
+  }
+]
