@@ -5,11 +5,11 @@
     },
     "stat": "power",
     "name": "Strength",
-    "rich_description": "Strength improves thrown-object damage, weapon handling, and movement.",
+    "rich_description": "Сила повышает урон от бросков предметов, улучшает обращение с оружием и увеличивает дальность хода.",
     "rules": [
       {
         "key": "thrown_damage",
-        "rich_description": "At **20** and **30** Strength, thrown objects deal **double damage**.",
+        "rich_description": "При **20** и **30** очках силы брошенные предметы наносят **двойной урон**.",
         "tags": [
           {
             "stat": "power",
@@ -27,7 +27,7 @@
       },
       {
         "key": "one_handed_use_of_two_handed_weapons",
-        "rich_description": "At **30** Strength, you can wield two-handed weapons in one hand without penalties.",
+        "rich_description": "При **30** очках силы вы можете использовать двуручное оружие одной рукой без штрафов.",
         "tags": [
           {
             "stat": "power",
@@ -45,7 +45,7 @@
       },
       {
         "key": "strength_movement",
-        "rich_description": "At **30** Strength, add **0.5 movement sticks (2 meters)** to your movement range.",
+        "rich_description": "При **30** очках силы дальность хода увеличивается на **0,5 палки (2 метра)**.",
         "tags": [
           {
             "stat": "power",
@@ -69,11 +69,11 @@
     },
     "stat": "athletics",
     "name": "Athletics",
-    "rich_description": "Athletics grants Charisma at five-point intervals above 10.",
+    "rich_description": "Атлетика повышает харизму за каждые пять очков сверх 10.",
     "rules": [
       {
         "key": "charisma_per_five_points",
-        "rich_description": "Gain **+1 Charisma** for each full **5 Athletics** points above **10**.",
+        "rich_description": "За каждые полные **5 очков атлетики** сверх **10** вы получаете **+1 к харизме**.",
         "tags": [
           {
             "stat": "athletics",
@@ -97,11 +97,11 @@
     },
     "stat": "dexterity",
     "name": "Dexterity",
-    "rich_description": "Dexterity increases actions, counteractions, and movement range.",
+    "rich_description": "Ловкость увеличивает количество действий и контрдействий, а также дальность хода.",
     "rules": [
       {
         "key": "extra_actions_20",
-        "rich_description": "At **20** or higher, gain **+1 action** and **+1 counteraction**.",
+        "rich_description": "При **20** очках ловкости и выше вы получаете **+1 действие** и **+1 контрдействие**.",
         "tags": [
           {
             "stat": "dexterity",
@@ -124,7 +124,7 @@
       },
       {
         "key": "extra_actions_30",
-        "rich_description": "At **30** or higher, gain **+1 action** and **+1 counteraction**.",
+        "rich_description": "При **30** очках ловкости и выше вы получаете **+1 действие** и **+1 контрдействие**.",
         "tags": [
           {
             "stat": "dexterity",
@@ -147,7 +147,7 @@
       },
       {
         "key": "movement_per_five_points",
-        "rich_description": "Gain **0.5 movement sticks (2 meters)** for each full **5 Dexterity** points above **10**.",
+        "rich_description": "За каждые полные **5 очков ловкости** сверх **10** дальность хода увеличивается на **0,5 палки (2 метра)**.",
         "tags": [
           {
             "stat": "dexterity",
@@ -171,11 +171,11 @@
     },
     "stat": "body_type",
     "name": "Constitution",
-    "rich_description": "Constitution determines maximum hit points and physical defense.",
+    "rich_description": "Телосложение определяет максимальное количество ХП и физическую защиту.",
     "rules": [
       {
         "key": "maximum_health",
-        "rich_description": "Maximum HP equals Constitution \u00d7 10 \u00d7 the class health multiplier \u00d7 10% per character level.",
+        "rich_description": "Максимальные ХП = телосложение × 10 × множитель ХП класса × (10% × уровень персонажа).",
         "tags": [],
         "effects": [
           {
@@ -187,7 +187,7 @@
       },
       {
         "key": "physical_defense",
-        "rich_description": "Physical defense equals your **Constitution score**.",
+        "rich_description": "Физическая защита равна **значению телосложения**.",
         "tags": [],
         "effects": [
           {
@@ -205,11 +205,11 @@
     },
     "stat": "immunity",
     "name": "Immunity",
-    "rich_description": "Immunity determines what food you can eat and how illness and poison affect you.",
+    "rich_description": "Иммунитет определяет, какую пищу вы можете употреблять и как на вас действуют болезни и яды.",
     "rules": [
       {
         "key": "immunity_0_5",
-        "rich_description": "Eat processed or freshly prepared meals, boiled or steamed. Poisons have **\u00d72 effect**, and even a common cold can be fatal.",
+        "rich_description": "Питайтесь обработанной или свежеприготовленной пищей, варёной или приготовленной на пару. Действие ядов **удваивается**, а даже обычная простуда может оказаться смертельной.",
         "tags": [
           {
             "stat": "immunity",
@@ -232,7 +232,7 @@
       },
       {
         "key": "immunity_6_9",
-        "rich_description": "Eat fresh meals. The risk of illness is high, and diseases often cause complications.",
+        "rich_description": "Питайтесь свежими блюдами. Риск заболеть высок, а болезни часто приводят к осложнениям.",
         "tags": [
           {
             "stat": "immunity",
@@ -249,7 +249,7 @@
       },
       {
         "key": "immunity_10_15",
-        "rich_description": "Your responses to food, illness, and poison fall within the average range for a healthy being.",
+        "rich_description": "Реакция на пищу, болезни и яды находится в пределах нормы для здорового существа.",
         "tags": [
           {
             "stat": "immunity",
@@ -266,7 +266,7 @@
       },
       {
         "key": "immunity_16_19",
-        "rich_description": "You can eat uncooked ingredients. Illness is less likely and usually milder.",
+        "rich_description": "Можно есть сырые ингредиенты. Риск заболеть ниже, а болезни обычно протекают легче.",
         "tags": [
           {
             "stat": "immunity",
@@ -283,7 +283,7 @@
       },
       {
         "key": "immunity_20_25",
-        "rich_description": "You can eat plain grains, tree bark, and other natural plant ingredients.",
+        "rich_description": "Можно питаться необработанными зёрнами, древесной корой и другими природными растительными продуктами.",
         "tags": [
           {
             "stat": "immunity",
@@ -300,7 +300,7 @@
       },
       {
         "key": "immunity_26_30",
-        "rich_description": "You can eat rotten food. Only highly contagious diseases can infect you, and poisons have **\u00d70.5 effect**.",
+        "rich_description": "Можно есть испорченную пищу. Заразиться можно только особо заразными болезнями, а действие ядов **ослабляется вдвое (×0,5)**.",
         "tags": [
           {
             "stat": "immunity",
@@ -329,11 +329,11 @@
     },
     "stat": "intelligence",
     "name": "Intelligence",
-    "rich_description": "Intelligence grants spell slots and determines mental cooldown.",
+    "rich_description": "Интеллект даёт дополнительные слоты заклинаний и определяет ментальную перезарядку.",
     "rules": [
       {
         "key": "extra_spell_slot_20",
-        "rich_description": "At **20** or higher, gain **+1 spell slot**.",
+        "rich_description": "При **20** очках интеллекта и выше вы получаете **+1 слот заклинаний**.",
         "tags": [
           {
             "stat": "intelligence",
@@ -351,7 +351,7 @@
       },
       {
         "key": "extra_spell_slot_30",
-        "rich_description": "At **30** or higher, gain **+1 spell slot**.",
+        "rich_description": "При **30** очках интеллекта и выше вы получаете **+1 слот заклинаний**.",
         "tags": [
           {
             "stat": "intelligence",
@@ -369,7 +369,7 @@
       },
       {
         "key": "standard_mental_cooldown",
-        "rich_description": "Mental cooldown equals **Intelligence \u00d7 2** for classes outside the magical triad.",
+        "rich_description": "Для классов вне магической триады ментальная перезарядка равна **интеллекту × 2**.",
         "tags": [
           {
             "stat": "class_id",
@@ -397,7 +397,7 @@
       },
       {
         "key": "triad_mental_cooldown",
-        "rich_description": "For the magical triad, mental cooldown equals **Intelligence \u00d7 4**.",
+        "rich_description": "Для классов магической триады ментальная перезарядка равна **интеллекту × 4**.",
         "tags": [
           {
             "stat": "class_id",
@@ -431,11 +431,11 @@
     },
     "stat": "wisdom",
     "name": "Wisdom",
-    "rich_description": "Wisdom grants extra magic bullets.",
+    "rich_description": "Мудрость даёт дополнительные магические пули.",
     "rules": [
       {
         "key": "extra_magic_bullet_20",
-        "rich_description": "At **20** or higher, gain **+1 magic bullet**.",
+        "rich_description": "При **20** очках мудрости и выше вы получаете **+1 магическую пулю**.",
         "tags": [
           {
             "stat": "wisdom",
@@ -453,7 +453,7 @@
       },
       {
         "key": "extra_magic_bullet_30",
-        "rich_description": "At **30** or higher, gain **+1 magic bullet**.",
+        "rich_description": "При **30** очках мудрости и выше вы получаете **+1 магическую пулю**.",
         "tags": [
           {
             "stat": "wisdom",
@@ -477,11 +477,11 @@
     },
     "stat": "perception",
     "name": "Perception",
-    "rich_description": "Perception determines passive scores for noticing details and detecting lies.",
+    "rich_description": "Восприятие определяет пассивные показатели для обнаружения деталей и распознавания лжи.",
     "rules": [
       {
         "key": "notice_details",
-        "rich_description": "**10 + Perception modifier** lets you notice details without rolling.",
+        "rich_description": "Пассивное восприятие равно **10 + модификатор восприятия** и позволяет замечать детали без броска.",
         "tags": [],
         "effects": [
           {
@@ -493,7 +493,7 @@
       },
       {
         "key": "detect_lies",
-        "rich_description": "**10 + Perception modifier** lets you detect lies without rolling.",
+        "rich_description": "Пассивное распознавание лжи равно **10 + модификатор восприятия** и позволяет распознавать ложь без броска.",
         "tags": [],
         "effects": [
           {
@@ -511,11 +511,11 @@
     },
     "stat": "charisma",
     "name": "Charisma",
-    "rich_description": "Charisma increases damage dealt of the mental type.",
+    "rich_description": "Харизма увеличивает наносимый ментальный урон.",
     "rules": [
       {
         "key": "mental_damage_bonus_20",
-        "rich_description": "At **20** or higher, gain **+100% mental damage**.",
+        "rich_description": "При **20** очках харизмы и выше вы наносите на **100% больше ментального урона**.",
         "tags": [
           {
             "stat": "charisma",
@@ -533,7 +533,7 @@
       },
       {
         "key": "mental_damage_bonus_30",
-        "rich_description": "At **30** or higher, gain **+100% mental damage**.",
+        "rich_description": "При **30** очках харизмы и выше вы наносите на **100% больше ментального урона**.",
         "tags": [
           {
             "stat": "charisma",
