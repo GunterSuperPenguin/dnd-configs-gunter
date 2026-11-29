@@ -1,28 +1,32 @@
 # Gunter MongoDB seed data
 
-The JSON files in this directory are MongoDB Extended JSON v2 arrays. Each element is a collection document with a stable `_id`. Russian display names and game text are stored as values under English field names. Render `rich_description` and `content_markdown` as Markdown.
+The seed files use MongoDB Extended JSON v2. Catalogs are arrays of documents, and the two `main.json` files each hold a single document. Every top-level document has a stable `_id`. Russian display names and game text are stored as values under English field names. Render `rich_description`, `prerequisites_markdown`, and `content_markdown` as Markdown.
 
 | File | Collection |
 | --- | --- |
+| `main.json` | `configurations` |
 | `Class.json` | `classes` |
 | `Race.json` | `races` |
 | `Effects.json` | `effects` |
 | `TypesDamage.json` | `damage_types` |
 | `casts.json` | `spells` |
+| `traits.json` | `traits` |
 | `urls.json` | `rules_links` |
 | `../rpg-tools/character/main.json` | `characters` |
 
-From this directory, set `RPG_MONGODB_URI` to the target connection string, including the database name. The character file contains a single document. See the [MongoDB Database Tools documentation](https://www.mongodb.com/docs/database-tools/mongoimport/) for authentication and connection options.
+From this directory, set `RPG_MONGODB_URI` to the target connection string, including the database name. See the [MongoDB Database Tools documentation](https://www.mongodb.com/docs/database-tools/mongoimport/) for authentication and connection options.
 
 ```sh
 (
   set -eu
   : "${RPG_MONGODB_URI:?Set a MongoDB URI with the target database}"
+  mongoimport --uri "$RPG_MONGODB_URI" --collection configurations --file main.json --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection classes --file Class.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection races --file Race.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection effects --file Effects.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection damage_types --file TypesDamage.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection spells --file casts.json --jsonArray --stopOnError
+  mongoimport --uri "$RPG_MONGODB_URI" --collection traits --file traits.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection rules_links --file urls.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection characters --file ../rpg-tools/character/main.json --stopOnError
 )
@@ -32,6 +36,9 @@ From this directory, set `RPG_MONGODB_URI` to the target connection string, incl
 
 ## Schema notes
 
+- `rounding_rules.default_mode` selects an integer code from `modes`. `normal` (0) rounds to nearest with ties away from zero, `round_down` (1) rounds toward negative infinity, and `round_up` (2) rounds toward positive infinity.
+- Trait categories are `origin`, `general`, `rare`, and `epic`. `sort_order` follows the source page within each category. Each trait links to its original entry. Origin traits describe starting equipment and familiarity at level 1. The GM may set exceptions or restrictions. [Origin traits](https://sites.google.com/view/dnd-by-g0tcha/главная-страница/создание-персонажа/черты/черты-происхождения?authuser=0)
+- Trait `tags` list numeric attribute and skill prerequisites. Each tag has a `stat` matching a character field, an inclusive `operator` (`gte` or `lte`), and a numeric `value`. All tags must pass. An empty array means there is no numeric stat threshold. `prerequisites_markdown` lists the full eligibility rules.
 - Spell `type` values are `standard`, `forbidden`, `secret`, and `cursed`. `is_nature` records the former `(@)` marker. `school_code` preserves the numeric school code, while `school` and `components` use English identifiers. Class-specific spell definitions live in the class document or a branch tier’s `spells` array.
 - The catalog preserves the legacy school codes for Клетка душ (`necromancy`) and Терраформирование (`evocation`). The site lists them under enchantment and transmutation, respectively. [Magic rules](https://sites.google.com/view/rulesdndgunter/%D0%BC%D0%B0%D0%B3%D0%B8%D1%8F)
 - `stat_modifiers` preserves the legacy pair as `{ "value": ..., "roll": ... }`. Class branches have English `slug` values and numeric `tiers[].rank`. The original class and race list positions are available as `sort_order`.

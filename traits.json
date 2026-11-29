@@ -1,0 +1,811 @@
+[
+  {
+    "_id": {
+      "$oid": "7bde0d28d85f803c1a463e80"
+    },
+    "name": "Артист",
+    "category": "origin",
+    "sort_order": 0,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "Инструменты для музыки, вызывающая одежда и до **25 серебряных**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%87%D0%B5%D1%80%D1%82%D1%8B-%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F?authuser=0#h.4i1zhn6097bg"
+  },
+  {
+    "_id": {
+      "$oid": "f2272b8bcd8a2b06e477a214"
+    },
+    "name": "Мудрец",
+    "category": "origin",
+    "sort_order": 1,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "Катализатор, магический пергамент, источник знаний по магии, мантия, околомагическая одежда. До **5 серебряных**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%87%D0%B5%D1%80%D1%82%D1%8B-%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F?authuser=0#h.fgo6cgwox2xj"
+  },
+  {
+    "_id": {
+      "$oid": "a7f5023671f77b4f29a9a119"
+    },
+    "name": "Преступник",
+    "category": "origin",
+    "sort_order": 2,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "Воровское снаряжение, отмычки, слабый яд, одноручное оружие, **1 предмет на выбор** и до **25 серебряных**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%87%D0%B5%D1%80%D1%82%D1%8B-%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F?authuser=0#h.3er28r3c5zxa"
+  },
+  {
+    "_id": {
+      "$oid": "2ee2f6960b87ea27149143d1"
+    },
+    "name": "Стражник",
+    "category": "origin",
+    "sort_order": 3,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "Лук, арбалет, боласы, колчан, щит, оружие на одну или две руки, средняя и тяжёлая броня, средства задержания. До **7 серебряных**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%87%D0%B5%D1%80%D1%82%D1%8B-%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F?authuser=0#h.3n5243ts35pp"
+  },
+  {
+    "_id": {
+      "$oid": "088a0a7558c8a4455a6083d8"
+    },
+    "name": "Бродяга",
+    "category": "origin",
+    "sort_order": 4,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "Простая одежда, одноручное оружие, **2 свободно выбранных предмета** и до **2 серебряных**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%87%D0%B5%D1%80%D1%82%D1%8B-%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F?authuser=0#h.apfll25xxhdt"
+  },
+  {
+    "_id": {
+      "$oid": "ae6a77b306c3553623de3b71"
+    },
+    "name": "Отшельник",
+    "category": "origin",
+    "sort_order": 5,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "Малая алхимическая лаборатория, праща, одноручное оружие, слабый яд и природные компоненты общим весом до **50 ед. (5 кг)**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%87%D0%B5%D1%80%D1%82%D1%8B-%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F?authuser=0#h.dsp17ew01zav"
+  },
+  {
+    "_id": {
+      "$oid": "5496035454adce72f2b06b96"
+    },
+    "name": "Проводник",
+    "category": "origin",
+    "sort_order": 6,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "Карты, средняя броня, щит, лук, арбалет, оружие на одну или две руки, **1 предмет на выбор** и до **40 серебряных**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%87%D0%B5%D1%80%D1%82%D1%8B-%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F?authuser=0#h.nsizh3hkymfg"
+  },
+  {
+    "_id": {
+      "$oid": "76113754533f7f3cc9c00c73"
+    },
+    "name": "Торговец",
+    "category": "origin",
+    "sort_order": 7,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "Дорогая одежда и вещи, одноручное оружие и до **1 золотого**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%87%D0%B5%D1%80%D1%82%D1%8B-%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F?authuser=0#h.ibeeq31e51op"
+  },
+  {
+    "_id": {
+      "$oid": "5f31d0ed4b6be42c77065347"
+    },
+    "name": "Ремесленник",
+    "category": "origin",
+    "sort_order": 8,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "Инструменты без ограничения по типу, материалы для изготовления вещей, средняя или тяжёлая броня, щиты и до **10 серебряных**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%87%D0%B5%D1%80%D1%82%D1%8B-%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F?authuser=0#h.t6d1p5awl3zs"
+  },
+  {
+    "_id": {
+      "$oid": "a92f533acc3b0fc9268e4ece"
+    },
+    "name": "Послушник",
+    "category": "origin",
+    "sort_order": 9,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "Религиозная утварь, средняя броня, магический катализатор, оружие на одну или две руки и до **2 серебряных**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%87%D0%B5%D1%80%D1%82%D1%8B-%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F?authuser=0#h.jj2zuyo9ndtl"
+  },
+  {
+    "_id": {
+      "$oid": "1e94467cbdb708cabcb5d2f9"
+    },
+    "name": "Солдат",
+    "category": "origin",
+    "sort_order": 10,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "Лук, арбалет, праща, колчан, щит, средняя броня, оружие на одну или две руки и **1 оружие стандартного качества** на выбор. До **30 серебряных**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%87%D0%B5%D1%80%D1%82%D1%8B-%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F?authuser=0#h.6qeyvsfivwrc"
+  },
+  {
+    "_id": {
+      "$oid": "31da536a038836224deb312e"
+    },
+    "name": "Мерзавец",
+    "category": "origin",
+    "sort_order": 11,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "**3 любых предмета** на выбор.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%87%D0%B5%D1%80%D1%82%D1%8B-%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F?authuser=0#h.1oq7rgl65qpr"
+  },
+  {
+    "_id": {
+      "$oid": "ebe14c268707e0aa19f2a3fc"
+    },
+    "name": "Атлетичный",
+    "category": "general",
+    "sort_order": 0,
+    "prerequisites_markdown": "Атлетика **≥ 12**.",
+    "tags": [
+      {
+        "stat": "athletics",
+        "operator": "gte",
+        "value": 12
+      }
+    ],
+    "rich_description": "Подъём без действия. Прыжок с разбегом: **+8 м (2 хода)**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.irqaye5czjsn"
+  },
+  {
+    "_id": {
+      "$oid": "bf3672b149bebf7622131831"
+    },
+    "name": "Артистичный",
+    "category": "general",
+    "sort_order": 1,
+    "prerequisites_markdown": "Харизма **≥ 12**.",
+    "tags": [
+      {
+        "stat": "charisma",
+        "operator": "gte",
+        "value": 12
+      }
+    ],
+    "rich_description": "Преимущество при выдаче себя за другого. Имитирует целую услышанную фразу вместе с голосом, мимикой и жестами.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.8kaanjbkqspq"
+  },
+  {
+    "_id": {
+      "$oid": "89cba6d3728158b8d2be20f8"
+    },
+    "name": "Бдительный",
+    "category": "general",
+    "sort_order": 2,
+    "prerequisites_markdown": "Мастерство любым оружием.",
+    "tags": [],
+    "rich_description": "Инициатива **+5**. В сознании невосприимчив к ошеломлению. Нападающие из скрытности теряют преимущество против персонажа.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.ub7v5yd8diab"
+  },
+  {
+    "_id": {
+      "$oid": "e380397f0eab37646d5741ad"
+    },
+    "name": "Борец",
+    "category": "general",
+    "sort_order": 3,
+    "prerequisites_markdown": "Сила **≥ 13**. Размер **нормальный или больше**.",
+    "tags": [
+      {
+        "stat": "power",
+        "operator": "gte",
+        "value": 13
+      }
+    ],
+    "rich_description": "Преимущество на действия при захвате противника.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.dp8hfgvfiuxf"
+  },
+  {
+    "_id": {
+      "$oid": "5249455e86967d9ee16d760e"
+    },
+    "name": "Боевой заклинатель",
+    "category": "general",
+    "sort_order": 4,
+    "prerequisites_markdown": "Магический класс, магическая ступень или магическая раса.",
+    "tags": [],
+    "rich_description": "Преимущество на удержание концентрации. Для каста посохом достаточно одной руки.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.2bnxaui0wd6r"
+  },
+  {
+    "_id": {
+      "$oid": "d74cd5b6c7ee7510cd0dc539"
+    },
+    "name": "Полиглот",
+    "category": "general",
+    "sort_order": 5,
+    "prerequisites_markdown": "Интеллект **≥ 14**.",
+    "tags": [
+      {
+        "stat": "intelligence",
+        "operator": "gte",
+        "value": 14
+      }
+    ],
+    "rich_description": "Услышав язык один раз, понимает его устную и письменную формы.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.y9v6ys9y578h"
+  },
+  {
+    "_id": {
+      "$oid": "5d5bc3420be43241e989d9cb"
+    },
+    "name": "Исследователь",
+    "category": "general",
+    "sort_order": 6,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "Преимущество при обнаружении тайных проходов, скрытых дверей и ловушек, а также при решении загадок.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.2c5suj3b5mte"
+  },
+  {
+    "_id": {
+      "$oid": "2b3c837a9aad4bc5f50e179d"
+    },
+    "name": "Крушитель",
+    "category": "general",
+    "sort_order": 7,
+    "prerequisites_markdown": "Сила **≥ 16**.",
+    "tags": [
+      {
+        "stat": "power",
+        "operator": "gte",
+        "value": 16
+      }
+    ],
+    "rich_description": "Удачное попадание по месту, уязвимому для оглушения, позволяет отбросить цель в выбранном направлении. Действие не расходуется, цель не сопротивляется.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.eusi21p4iwd9"
+  },
+  {
+    "_id": {
+      "$oid": "bf095c2bc3a4538f6bda63ad"
+    },
+    "name": "Преследователь",
+    "category": "general",
+    "sort_order": 8,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "Догоняющий удар с преимуществом. Дальность хода **+2** при погоне за убегающей целью.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.xqj614h8lw0m"
+  },
+  {
+    "_id": {
+      "$oid": "856e3ef2e5bc9de9647fbd6c"
+    },
+    "name": "Крепкий",
+    "category": "general",
+    "sort_order": 9,
+    "prerequisites_markdown": "Телосложение **≥ 18**.",
+    "tags": [
+      {
+        "stat": "body_type",
+        "operator": "gte",
+        "value": 18
+      }
+    ],
+    "rich_description": "Процент прироста ХП за уровень удваивается.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.878ukgchc0v6"
+  },
+  {
+    "_id": {
+      "$oid": "287fa18879e70397e9e8b40d"
+    },
+    "name": "Лекарь",
+    "category": "general",
+    "sort_order": 10,
+    "prerequisites_markdown": "Медицина **≥ 19**.",
+    "tags": [
+      {
+        "stat": "medicine",
+        "operator": "gte",
+        "value": 19
+      }
+    ],
+    "rich_description": "При успешном медицинском лечении цель восстанавливает **результат броска медицины × 3 ХП**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.js2dv52ug1cl"
+  },
+  {
+    "_id": {
+      "$oid": "990d5531f4a99e6d6443ed72"
+    },
+    "name": "Мал, да удал",
+    "category": "general",
+    "sort_order": 11,
+    "prerequisites_markdown": "Размер **мелкий или меньше**.",
+    "tags": [],
+    "rich_description": "Дальность хода **+2**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.b9o1cwvmg1sm"
+  },
+  {
+    "_id": {
+      "$oid": "8a8ee3b1680b0de1f9f8c9f2"
+    },
+    "name": "Отличная память",
+    "category": "general",
+    "sort_order": 12,
+    "prerequisites_markdown": "Интеллект **≥ 18**.",
+    "tags": [
+      {
+        "stat": "intelligence",
+        "operator": "gte",
+        "value": 18
+      }
+    ],
+    "rich_description": "Автоматически запоминает происходящее рядом. Знает, сколько осталось до рассвета или заката.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.ga2ns5bmh5u5"
+  },
+  {
+    "_id": {
+      "$oid": "d68d23634eada971bd102786"
+    },
+    "name": "Отравитель",
+    "category": "general",
+    "sort_order": 13,
+    "prerequisites_markdown": "Телосложение **≥ 20**.",
+    "tags": [
+      {
+        "stat": "body_type",
+        "operator": "gte",
+        "value": 20
+      }
+    ],
+    "rich_description": "Кровь действует как **яд 1-го уровня**. Сопротивление отравлению **1–2-го уровней**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.cd227c2n0xsp"
+  },
+  {
+    "_id": {
+      "$oid": "8552e90f802451060290cea1"
+    },
+    "name": "Буйство",
+    "category": "general",
+    "sort_order": 14,
+    "prerequisites_markdown": "Сила **≥ 20**.",
+    "tags": [
+      {
+        "stat": "power",
+        "operator": "gte",
+        "value": 20
+      }
+    ],
+    "rich_description": "К каждой атаке добавляется урон **4 × результат броска атаки**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.2dckriukv3o2"
+  },
+  {
+    "_id": {
+      "$oid": "389927053947d0df29c9c69b"
+    },
+    "name": "Проныра",
+    "category": "general",
+    "sort_order": 15,
+    "prerequisites_markdown": "Скрытность **≥ 20**.",
+    "tags": [
+      {
+        "stat": "stealth",
+        "operator": "gte",
+        "value": 20
+      }
+    ],
+    "rich_description": "Бросок из скрытности **≥ 18** сохраняет скрытность и не раскрывает персонажа.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.nyno7jswazf6"
+  },
+  {
+    "_id": {
+      "$oid": "29e67315e3ffbf785b31754b"
+    },
+    "name": "Рубака",
+    "category": "general",
+    "sort_order": 16,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "Рубящий удар вдвое сокращает дальность хода цели на **4 хода**. Критический рубящий удар даёт цели помеху на все броски до конца боя.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.uxwude29ko37"
+  },
+  {
+    "_id": {
+      "$oid": "bd37f5f162eaaefa1198b242"
+    },
+    "name": "Страж",
+    "category": "general",
+    "sort_order": 17,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "Догоняющий удар обнуляет дальность хода цели на **2 хода**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.55rg9r3xd63"
+  },
+  {
+    "_id": {
+      "$oid": "b4ceaa718505d81b3b454ca6"
+    },
+    "name": "Монолитный титан",
+    "category": "general",
+    "sort_order": 18,
+    "prerequisites_markdown": "Баланс **≥ 20**.",
+    "tags": [
+      {
+        "stat": "balance",
+        "operator": "gte",
+        "value": 20
+      }
+    ],
+    "rich_description": "Иммунитет к потере баланса.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.m3ulpbfdu7el"
+  },
+  {
+    "_id": {
+      "$oid": "750eae391a8aa0fe44a3b043"
+    },
+    "name": "Шеф-повар",
+    "category": "general",
+    "sort_order": 19,
+    "prerequisites_markdown": "Выживание **≥ 18**.",
+    "tags": [
+      {
+        "stat": "survival",
+        "operator": "gte",
+        "value": 18
+      }
+    ],
+    "rich_description": "Блюда не ниже стандартного качества. Каждое даёт **+2** к броску случайной характеристики или навыка.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.d76lc78elty8"
+  },
+  {
+    "_id": {
+      "$oid": "5e4b93f126a477b07213d3d3"
+    },
+    "name": "Везунчик",
+    "category": "rare",
+    "sort_order": 0,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "**2 очка удачи**. Переброс тратит 1 очко. Восстановление после длинного отдыха.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B4%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.qdi0hfofnpvb"
+  },
+  {
+    "_id": {
+      "$oid": "96b5606d8df029443a0b85fa"
+    },
+    "name": "Воодушевляющий лидер",
+    "category": "rare",
+    "sort_order": 1,
+    "prerequisites_markdown": "Харизма **≥ 16**.",
+    "tags": [
+      {
+        "stat": "charisma",
+        "operator": "gte",
+        "value": 16
+      }
+    ],
+    "rich_description": "Слушатели речи получают дополнительные ХП в размере **результат выступления × 5** до конца следующего боя или социальной сцены.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B4%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.581f11y5a84q"
+  },
+  {
+    "_id": {
+      "$oid": "02ab89c51d6fa457d54aed94"
+    },
+    "name": "Лекарственный ветер",
+    "category": "rare",
+    "sort_order": 2,
+    "prerequisites_markdown": "Ловкость **≥ 16**.",
+    "tags": [
+      {
+        "stat": "dexterity",
+        "operator": "gte",
+        "value": 16
+      }
+    ],
+    "rich_description": "После успешного уворота или отскока персонаж восстанавливает **результат броска × 4 ХП**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B4%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.d2qy01x6qlff"
+  },
+  {
+    "_id": {
+      "$oid": "a61bbd5117d23bf64dea4629"
+    },
+    "name": "Драконья шкура",
+    "category": "rare",
+    "sort_order": 3,
+    "prerequisites_markdown": "Телосложение **≥ 18** и происхождение «Отшельник».",
+    "tags": [
+      {
+        "stat": "body_type",
+        "operator": "gte",
+        "value": 18
+      }
+    ],
+    "rich_description": "Чешуя даёт **+45 среднего КД**. Одежда и лёгкая броня недоступны.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B4%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.y03itmxv57a"
+  },
+  {
+    "_id": {
+      "$oid": "ee1e0469311677b4eafb5469"
+    },
+    "name": "Драчун",
+    "category": "rare",
+    "sort_order": 4,
+    "prerequisites_markdown": "Боевой класс.",
+    "tags": [],
+    "rich_description": "Подобранное на поле боя импровизированное оружие даёт **+5 к боевым броскам**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B4%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.n91a7qpughzn"
+  },
+  {
+    "_id": {
+      "$oid": "e4b4c88f2bdce7829639ddfb"
+    },
+    "name": "Дикий атакующий",
+    "category": "rare",
+    "sort_order": 5,
+    "prerequisites_markdown": "Интеллект **≤ 10**.",
+    "tags": [
+      {
+        "stat": "intelligence",
+        "operator": "lte",
+        "value": 10
+      }
+    ],
+    "rich_description": "Рукопашные силовые приёмы — сбивание равновесия, броски, разрывы и подобные — с **преимуществом**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B4%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.fhf3j0bggbsd"
+  },
+  {
+    "_id": {
+      "$oid": "6bbc8f105cb1730c3cb119bb"
+    },
+    "name": "Затронутый тенью",
+    "category": "rare",
+    "sort_order": 6,
+    "prerequisites_markdown": "Связь с тёмной магией и происхождение «Мудрец».",
+    "tags": [],
+    "rich_description": "**Невидимость** без расхода действия.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B4%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.7ag5x58brpin"
+  },
+  {
+    "_id": {
+      "$oid": "fbdf50b0179bb7561eac4d69"
+    },
+    "name": "Исчезновение",
+    "category": "rare",
+    "sort_order": 7,
+    "prerequisites_markdown": "Мелкий размер или меньше.",
+    "tags": [],
+    "rich_description": "При получении урона можно **отменить этот урон** и телепортироваться в случайную свободную точку в пределах **3 ходов**. Раз в **3 атаки / отдых**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B4%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.o4mowltzue43"
+  },
+  {
+    "_id": {
+      "$oid": "5f1c32a23df31d2c4e6598b0"
+    },
+    "name": "Природная магия",
+    "category": "rare",
+    "sort_order": 8,
+    "prerequisites_markdown": "Мудрость **≥ 18**. Хорошая связь с природой.",
+    "tags": [
+      {
+        "stat": "wisdom",
+        "operator": "gte",
+        "value": 18
+      }
+    ],
+    "rich_description": "Эффект природных заклинаний **×2**, у друида **×3**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B4%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.f1k0jyq1kags"
+  },
+  {
+    "_id": {
+      "$oid": "fed24e20dd02a2fad59c6344"
+    },
+    "name": "Мастер оружия",
+    "category": "rare",
+    "sort_order": 9,
+    "prerequisites_markdown": "Боевой класс.",
+    "tags": [],
+    "rich_description": "**1 мастерство** для выбранного вида оружия.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B4%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.o8dj4tgpsc4z"
+  },
+  {
+    "_id": {
+      "$oid": "d6d280b816067c707af46625"
+    },
+    "name": "Двуручник",
+    "category": "rare",
+    "sort_order": 10,
+    "prerequisites_markdown": "Сила **≥ 20** и происхождение «Солдат» или «Стражник».",
+    "tags": [
+      {
+        "stat": "power",
+        "operator": "gte",
+        "value": 20
+      }
+    ],
+    "rich_description": "Теснота не штрафует использование двуручного оружия.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B4%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.kvosq0fq9g5v"
+  },
+  {
+    "_id": {
+      "$oid": "f4037a0b7ec6fa86f64f1595"
+    },
+    "name": "Стихийный адепт",
+    "category": "rare",
+    "sort_order": 11,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "**100% сопротивления** выбранной стихии.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B4%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.e1j8rf9pya8g"
+  },
+  {
+    "_id": {
+      "$oid": "42eeec5b1b8b09a03a08cabb"
+    },
+    "name": "Стрелок",
+    "category": "rare",
+    "sort_order": 12,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "Выстрелы без помехи. Перезарядка дальнобойного оружия без действия.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B4%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.q57zuey9cpis"
+  },
+  {
+    "_id": {
+      "$oid": "b45a95e725bad0e65c4fee8e"
+    },
+    "name": "Магоубийца",
+    "category": "rare",
+    "sort_order": 13,
+    "prerequisites_markdown": "Происхождение «Стражник» или «Солдат».",
+    "tags": [],
+    "rich_description": "- Атака без действия по начавшему каст.\n- Атаки гарантированно сбивают концентрацию.\n- Преимущество к броскам против эффектов заклинаний.\n- Крит по магическому существу может снять **половину всех магических пуль**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B4%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.tdqp764orxqb"
+  },
+  {
+    "_id": {
+      "$oid": "7aa782ada98c13153b9c6c3e"
+    },
+    "name": "Подвижный",
+    "category": "rare",
+    "sort_order": 14,
+    "prerequisites_markdown": "Ловкость **≥ 20**.",
+    "tags": [
+      {
+        "stat": "dexterity",
+        "operator": "gte",
+        "value": 20
+      }
+    ],
+    "rich_description": "Нет догоняющих ударов по персонажу. Труднопроходимая местность считается обычной.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B4%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.fetjfcds7rlm"
+  },
+  {
+    "_id": {
+      "$oid": "1069879d53be1a54b117c20c"
+    },
+    "name": "Стойкий",
+    "category": "rare",
+    "sort_order": 15,
+    "prerequisites_markdown": null,
+    "tags": [],
+    "rich_description": "Постоянное **преимущество** на броски выбранной характеристики (или навыка).",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B4%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.155855re6eoc"
+  },
+  {
+    "_id": {
+      "$oid": "ae473eaee8d735676428a843"
+    },
+    "name": "Псионический помощник",
+    "category": "rare",
+    "sort_order": 16,
+    "prerequisites_markdown": "Интеллект **≥ 18**.",
+    "tags": [
+      {
+        "stat": "intelligence",
+        "operator": "gte",
+        "value": 18
+      }
+    ],
+    "rich_description": "Союзному заклинателю **+5** к проваленному броску каста. Раз в **3 хода**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B4%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.y3q8gv6cl0gp"
+  },
+  {
+    "_id": {
+      "$oid": "a88df320e6cbd9215b36c36b"
+    },
+    "name": "Высшая магия",
+    "category": "epic",
+    "sort_order": 0,
+    "prerequisites_markdown": "Доступ к заклинаниям **6-го круга** или выше.",
+    "tags": [],
+    "rich_description": "Левитация до **1 м** над поверхностью. Пассивное рассеивание чар **до 3-го круга включительно**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%8D%D0%BF%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.fjttrwcqadtf"
+  },
+  {
+    "_id": {
+      "$oid": "e4ce25841bb3c43bb6e7fb8c"
+    },
+    "name": "Перемещение фей",
+    "category": "epic",
+    "sort_order": 1,
+    "prerequisites_markdown": "Мудрость **≥ 18**.",
+    "tags": [
+      {
+        "stat": "wisdom",
+        "operator": "gte",
+        "value": 18
+      }
+    ],
+    "rich_description": "Телепортация в видимую свободную точку в пределах **5 ходов**, доступна каждые **5 ходов**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%8D%D0%BF%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.qxyuc0sht6gx"
+  },
+  {
+    "_id": {
+      "$oid": "0e5483d94bcc173b76bafe52"
+    },
+    "name": "Инфернальное телосложение",
+    "category": "epic",
+    "sort_order": 2,
+    "prerequisites_markdown": "Доступ к запрещённым заклинаниям **5-го круга** или выше.",
+    "tags": [],
+    "rich_description": "Полное сопротивление **отравлению, обморожению и урону холодом**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%8D%D0%BF%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.f7yqq5vag01y"
+  },
+  {
+    "_id": {
+      "$oid": "b7b24b19ad562b255e008bda"
+    },
+    "name": "Фехтовальщик",
+    "category": "epic",
+    "sort_order": 3,
+    "prerequisites_markdown": "Любые **2 мастерства**.",
+    "tags": [],
+    "rich_description": "**+5 к броску атаки** одноручными клинками и одноручным колющим оружием.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%8D%D0%BF%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.8yefevkwljg4"
+  },
+  {
+    "_id": {
+      "$oid": "7b00c69afa36ee10e28e8ce5"
+    },
+    "name": "Формовщик свойств",
+    "category": "epic",
+    "sort_order": 4,
+    "prerequisites_markdown": "Интеллект **≥ 20**.",
+    "tags": [
+      {
+        "stat": "intelligence",
+        "operator": "gte",
+        "value": 20
+      }
+    ],
+    "rich_description": "Добавляет предмету известное свойство на **3 хода**. Раз в **7 ходов**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%8D%D0%BF%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.rgrrgqidt0j9"
+  },
+  {
+    "_id": {
+      "$oid": "3fb7a3d8573446842d2f84d7"
+    },
+    "name": "Крылья",
+    "category": "epic",
+    "sort_order": 5,
+    "prerequisites_markdown": "Телосложение **≥ 16** и мудрость **≥ 16**.",
+    "tags": [
+      {
+        "stat": "body_type",
+        "operator": "gte",
+        "value": 16
+      },
+      {
+        "stat": "wisdom",
+        "operator": "gte",
+        "value": 16
+      }
+    ],
+    "rich_description": "Постоянные крылья. В полёте дальность хода **×2**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0/%D1%87%D0%B5%D1%80%D1%82%D1%8B/%D1%8D%D0%BF%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D1%82%D1%8B?authuser=0#h.7cg1zk6gnnpo"
+  }
+]

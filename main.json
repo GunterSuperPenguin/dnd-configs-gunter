@@ -1,0 +1,15 @@
+{
+  "_id": {
+    "$oid": "0c03a06cf9fef5b2d0eb4605"
+  },
+  "name": "Гунер",
+  "author": "GunterSuperPenguin",
+  "rounding_rules": {
+    "default_mode": 1,
+    "modes": {
+      "normal": 0,
+      "round_down": 1,
+      "round_up": 2
+    }
+  }
+}
