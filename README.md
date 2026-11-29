@@ -11,6 +11,7 @@ The seed files use MongoDB Extended JSON v2. Catalogs are arrays of documents, a
 | `TypesDamage.json` | `damage_types` |
 | `casts.json` | `spells` |
 | `traits.json` | `traits` |
+| `bonus.json` | `bonuses` |
 | `urls.json` | `rules_links` |
 | `../rpg-tools/character/main.json` | `characters` |
 
@@ -27,6 +28,7 @@ From this directory, set `RPG_MONGODB_URI` to the target connection string, incl
   mongoimport --uri "$RPG_MONGODB_URI" --collection damage_types --file TypesDamage.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection spells --file casts.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection traits --file traits.json --jsonArray --stopOnError
+  mongoimport --uri "$RPG_MONGODB_URI" --collection bonuses --file bonus.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection rules_links --file urls.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection characters --file ../rpg-tools/character/main.json --stopOnError
 )
@@ -39,6 +41,7 @@ From this directory, set `RPG_MONGODB_URI` to the target connection string, incl
 - `rounding_rules.default_mode` selects an integer code from `modes`. `normal` (0) rounds to nearest with ties away from zero, `round_down` (1) rounds toward negative infinity, and `round_up` (2) rounds toward positive infinity.
 - Trait categories are `origin`, `general`, `rare`, and `epic`. `sort_order` follows the source page within each category. Each trait links to its original entry. Origin traits describe starting equipment and familiarity at level 1. The GM may set exceptions or restrictions. [Origin traits](https://sites.google.com/view/dnd-by-g0tcha/главная-страница/создание-персонажа/черты/черты-происхождения?authuser=0)
 - Trait `tags` list numeric attribute and skill prerequisites. Each tag has a `stat` matching a character field, an inclusive `operator` (`gte` or `lte`), and a numeric `value`. All tags must pass. An empty array means there is no numeric stat threshold. `prerequisites_markdown` lists the full eligibility rules.
+- Each bonus rule applies when all its `tags` match. An empty list applies unconditionally. `in` and `not_in` compare the character’s `class_id` with a list of class ObjectIds. Matching milestone effects accumulate. `effects` declare an `add`, `multiply`, or `set` operation with a literal value or arithmetic formula. Formulas use character fields, the class’s `health_multiplier`, and the calculated `perception_modifier`. Qualitative outcomes appear in `rich_description`.
 - Spell `type` values are `standard`, `forbidden`, `secret`, and `cursed`. `is_nature` records the former `(@)` marker. `school_code` preserves the numeric school code, while `school` and `components` use English identifiers. Class-specific spell definitions live in the class document or a branch tier’s `spells` array.
 - The catalog preserves the legacy school codes for Клетка душ (`necromancy`) and Терраформирование (`evocation`). The site lists them under enchantment and transmutation, respectively. [Magic rules](https://sites.google.com/view/rulesdndgunter/%D0%BC%D0%B0%D0%B3%D0%B8%D1%8F)
 - `stat_modifiers` preserves the legacy pair as `{ "value": ..., "roll": ... }`. Class branches have English `slug` values and numeric `tiers[].rank`. The original class and race list positions are available as `sort_order`.

@@ -1,0 +1,554 @@
+[
+  {
+    "_id": {
+      "$oid": "f071eebe2e3e847509506823"
+    },
+    "stat": "power",
+    "name": "Strength",
+    "rich_description": "Strength improves thrown-object damage, weapon handling, and movement.",
+    "rules": [
+      {
+        "key": "thrown_damage",
+        "rich_description": "At **20** and **30** Strength, thrown objects deal **double damage**.",
+        "tags": [
+          {
+            "stat": "power",
+            "operator": "gte",
+            "value": 20
+          }
+        ],
+        "effects": [
+          {
+            "target": "thrown_damage_multiplier",
+            "operation": "multiply",
+            "value": 2
+          }
+        ]
+      },
+      {
+        "key": "one_handed_use_of_two_handed_weapons",
+        "rich_description": "At **30** Strength, you can wield two-handed weapons in one hand without penalties.",
+        "tags": [
+          {
+            "stat": "power",
+            "operator": "gte",
+            "value": 30
+          }
+        ],
+        "effects": [
+          {
+            "target": "can_wield_two_handed_weapons_one_handed",
+            "operation": "set",
+            "value": true
+          }
+        ]
+      },
+      {
+        "key": "strength_movement",
+        "rich_description": "At **30** Strength, add **0.5 movement sticks (2 meters)** to your movement range.",
+        "tags": [
+          {
+            "stat": "power",
+            "operator": "gte",
+            "value": 30
+          }
+        ],
+        "effects": [
+          {
+            "target": "move_sticks",
+            "operation": "add",
+            "value": 0.5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "e89dc3ca37b2d3162ec01fb3"
+    },
+    "stat": "athletics",
+    "name": "Athletics",
+    "rich_description": "Athletics grants Charisma at five-point intervals above 10.",
+    "rules": [
+      {
+        "key": "charisma_per_five_points",
+        "rich_description": "Gain **+1 Charisma** for each full **5 Athletics** points above **10**.",
+        "tags": [
+          {
+            "stat": "athletics",
+            "operator": "gte",
+            "value": 15
+          }
+        ],
+        "effects": [
+          {
+            "target": "charisma",
+            "operation": "add",
+            "formula": "floor((athletics - 10) / 5)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "331b484ae6e2267bf4aa298d"
+    },
+    "stat": "dexterity",
+    "name": "Dexterity",
+    "rich_description": "Dexterity increases actions, counteractions, and movement range.",
+    "rules": [
+      {
+        "key": "extra_actions_20",
+        "rich_description": "At **20** or higher, gain **+1 action** and **+1 counteraction**.",
+        "tags": [
+          {
+            "stat": "dexterity",
+            "operator": "gte",
+            "value": 20
+          }
+        ],
+        "effects": [
+          {
+            "target": "actions",
+            "operation": "add",
+            "value": 1
+          },
+          {
+            "target": "counter_actions",
+            "operation": "add",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "key": "extra_actions_30",
+        "rich_description": "At **30** or higher, gain **+1 action** and **+1 counteraction**.",
+        "tags": [
+          {
+            "stat": "dexterity",
+            "operator": "gte",
+            "value": 30
+          }
+        ],
+        "effects": [
+          {
+            "target": "actions",
+            "operation": "add",
+            "value": 1
+          },
+          {
+            "target": "counter_actions",
+            "operation": "add",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "key": "movement_per_five_points",
+        "rich_description": "Gain **0.5 movement sticks (2 meters)** for each full **5 Dexterity** points above **10**.",
+        "tags": [
+          {
+            "stat": "dexterity",
+            "operator": "gte",
+            "value": 15
+          }
+        ],
+        "effects": [
+          {
+            "target": "move_sticks",
+            "operation": "add",
+            "formula": "0.5 * floor((dexterity - 10) / 5)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "ba55f73af12c37e863f5be09"
+    },
+    "stat": "body_type",
+    "name": "Constitution",
+    "rich_description": "Constitution determines maximum hit points and physical defense.",
+    "rules": [
+      {
+        "key": "maximum_health",
+        "rich_description": "Maximum HP equals Constitution \u00d7 10 \u00d7 the class health multiplier \u00d7 10% per character level.",
+        "tags": [],
+        "effects": [
+          {
+            "target": "max_health",
+            "operation": "set",
+            "formula": "body_type * 10 * health_multiplier * (0.1 * level)"
+          }
+        ]
+      },
+      {
+        "key": "physical_defense",
+        "rich_description": "Physical defense equals your **Constitution score**.",
+        "tags": [],
+        "effects": [
+          {
+            "target": "physical_defense",
+            "operation": "set",
+            "formula": "body_type"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "9189632a16f12c03e3bf2fc0"
+    },
+    "stat": "immunity",
+    "name": "Immunity",
+    "rich_description": "Immunity determines what food you can eat and how illness and poison affect you.",
+    "rules": [
+      {
+        "key": "immunity_0_5",
+        "rich_description": "Eat processed or freshly prepared meals, boiled or steamed. Poisons have **\u00d72 effect**, and even a common cold can be fatal.",
+        "tags": [
+          {
+            "stat": "immunity",
+            "operator": "gte",
+            "value": 0
+          },
+          {
+            "stat": "immunity",
+            "operator": "lte",
+            "value": 5
+          }
+        ],
+        "effects": [
+          {
+            "target": "poison_effect_multiplier",
+            "operation": "multiply",
+            "value": 2
+          }
+        ]
+      },
+      {
+        "key": "immunity_6_9",
+        "rich_description": "Eat fresh meals. The risk of illness is high, and diseases often cause complications.",
+        "tags": [
+          {
+            "stat": "immunity",
+            "operator": "gte",
+            "value": 6
+          },
+          {
+            "stat": "immunity",
+            "operator": "lte",
+            "value": 9
+          }
+        ],
+        "effects": []
+      },
+      {
+        "key": "immunity_10_15",
+        "rich_description": "Your responses to food, illness, and poison fall within the average range for a healthy being.",
+        "tags": [
+          {
+            "stat": "immunity",
+            "operator": "gte",
+            "value": 10
+          },
+          {
+            "stat": "immunity",
+            "operator": "lte",
+            "value": 15
+          }
+        ],
+        "effects": []
+      },
+      {
+        "key": "immunity_16_19",
+        "rich_description": "You can eat uncooked ingredients. Illness is less likely and usually milder.",
+        "tags": [
+          {
+            "stat": "immunity",
+            "operator": "gte",
+            "value": 16
+          },
+          {
+            "stat": "immunity",
+            "operator": "lte",
+            "value": 19
+          }
+        ],
+        "effects": []
+      },
+      {
+        "key": "immunity_20_25",
+        "rich_description": "You can eat plain grains, tree bark, and other natural plant ingredients.",
+        "tags": [
+          {
+            "stat": "immunity",
+            "operator": "gte",
+            "value": 20
+          },
+          {
+            "stat": "immunity",
+            "operator": "lte",
+            "value": 25
+          }
+        ],
+        "effects": []
+      },
+      {
+        "key": "immunity_26_30",
+        "rich_description": "You can eat rotten food. Only highly contagious diseases can infect you, and poisons have **\u00d70.5 effect**.",
+        "tags": [
+          {
+            "stat": "immunity",
+            "operator": "gte",
+            "value": 26
+          },
+          {
+            "stat": "immunity",
+            "operator": "lte",
+            "value": 30
+          }
+        ],
+        "effects": [
+          {
+            "target": "poison_effect_multiplier",
+            "operation": "multiply",
+            "value": 0.5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "5d2f2792286dc04a134d39a4"
+    },
+    "stat": "intelligence",
+    "name": "Intelligence",
+    "rich_description": "Intelligence grants spell slots and determines mental cooldown.",
+    "rules": [
+      {
+        "key": "extra_spell_slot_20",
+        "rich_description": "At **20** or higher, gain **+1 spell slot**.",
+        "tags": [
+          {
+            "stat": "intelligence",
+            "operator": "gte",
+            "value": 20
+          }
+        ],
+        "effects": [
+          {
+            "target": "spell_slots",
+            "operation": "add",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "key": "extra_spell_slot_30",
+        "rich_description": "At **30** or higher, gain **+1 spell slot**.",
+        "tags": [
+          {
+            "stat": "intelligence",
+            "operator": "gte",
+            "value": 30
+          }
+        ],
+        "effects": [
+          {
+            "target": "spell_slots",
+            "operation": "add",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "key": "standard_mental_cooldown",
+        "rich_description": "Mental cooldown equals **Intelligence \u00d7 2** for classes outside the magical triad.",
+        "tags": [
+          {
+            "stat": "class_id",
+            "operator": "not_in",
+            "value": [
+              {
+                "$oid": "d13fcd8535a15f822ec09bd3"
+              },
+              {
+                "$oid": "3b1759fdf5d5c8156b48fe52"
+              },
+              {
+                "$oid": "32f7282bea9e4a24e93602bf"
+              }
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "target": "mental_cooldown",
+            "operation": "set",
+            "formula": "intelligence * 2"
+          }
+        ]
+      },
+      {
+        "key": "triad_mental_cooldown",
+        "rich_description": "For the magical triad, mental cooldown equals **Intelligence \u00d7 4**.",
+        "tags": [
+          {
+            "stat": "class_id",
+            "operator": "in",
+            "value": [
+              {
+                "$oid": "d13fcd8535a15f822ec09bd3"
+              },
+              {
+                "$oid": "3b1759fdf5d5c8156b48fe52"
+              },
+              {
+                "$oid": "32f7282bea9e4a24e93602bf"
+              }
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "target": "mental_cooldown",
+            "operation": "set",
+            "formula": "intelligence * 4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "8bad5445124406d2db8890c2"
+    },
+    "stat": "wisdom",
+    "name": "Wisdom",
+    "rich_description": "Wisdom grants extra magic bullets.",
+    "rules": [
+      {
+        "key": "extra_magic_bullet_20",
+        "rich_description": "At **20** or higher, gain **+1 magic bullet**.",
+        "tags": [
+          {
+            "stat": "wisdom",
+            "operator": "gte",
+            "value": 20
+          }
+        ],
+        "effects": [
+          {
+            "target": "bullet_magic",
+            "operation": "add",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "key": "extra_magic_bullet_30",
+        "rich_description": "At **30** or higher, gain **+1 magic bullet**.",
+        "tags": [
+          {
+            "stat": "wisdom",
+            "operator": "gte",
+            "value": 30
+          }
+        ],
+        "effects": [
+          {
+            "target": "bullet_magic",
+            "operation": "add",
+            "value": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "e1aed0596e6c172d069a9203"
+    },
+    "stat": "perception",
+    "name": "Perception",
+    "rich_description": "Perception determines passive scores for noticing details and detecting lies.",
+    "rules": [
+      {
+        "key": "notice_details",
+        "rich_description": "**10 + Perception modifier** lets you notice details without rolling.",
+        "tags": [],
+        "effects": [
+          {
+            "target": "passive_perception",
+            "operation": "set",
+            "formula": "10 + perception_modifier"
+          }
+        ]
+      },
+      {
+        "key": "detect_lies",
+        "rich_description": "**10 + Perception modifier** lets you detect lies without rolling.",
+        "tags": [],
+        "effects": [
+          {
+            "target": "passive_lie_detection",
+            "operation": "set",
+            "formula": "10 + perception_modifier"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "a5dc2aaac13b8c6c9d4c9f96"
+    },
+    "stat": "charisma",
+    "name": "Charisma",
+    "rich_description": "Charisma increases damage dealt of the mental type.",
+    "rules": [
+      {
+        "key": "mental_damage_bonus_20",
+        "rich_description": "At **20** or higher, gain **+100% mental damage**.",
+        "tags": [
+          {
+            "stat": "charisma",
+            "operator": "gte",
+            "value": 20
+          }
+        ],
+        "effects": [
+          {
+            "target": "mental_damage_multiplier",
+            "operation": "add",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "key": "mental_damage_bonus_30",
+        "rich_description": "At **30** or higher, gain **+100% mental damage**.",
+        "tags": [
+          {
+            "stat": "charisma",
+            "operator": "gte",
+            "value": 30
+          }
+        ],
+        "effects": [
+          {
+            "target": "mental_damage_multiplier",
+            "operation": "add",
+            "value": 1
+          }
+        ]
+      }
+    ]
+  }
+]
