@@ -12,6 +12,7 @@ The seed files use MongoDB Extended JSON v2. Catalogs are arrays of documents, a
 | `casts.json` | `spells` |
 | `traits.json` | `traits` |
 | `bonus.json` | `bonuses` |
+| `levels.json` | `levels` |
 | `urls.json` | `rules_links` |
 | `../rpg-tools/character/main.json` | `characters` |
 
@@ -29,6 +30,7 @@ From this directory, set `RPG_MONGODB_URI` to the target connection string, incl
   mongoimport --uri "$RPG_MONGODB_URI" --collection spells --file casts.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection traits --file traits.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection bonuses --file bonus.json --jsonArray --stopOnError
+  mongoimport --uri "$RPG_MONGODB_URI" --collection levels --file levels.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection rules_links --file urls.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection characters --file ../rpg-tools/character/main.json --stopOnError
 )
@@ -38,6 +40,7 @@ From this directory, set `RPG_MONGODB_URI` to the target connection string, incl
 
 ## Schema notes
 
+- Each level grants the listed rewards when reached. Spend `class_points` to increase class rank. Each `trait_choices` entry grants its `count` from any of its allowed `categories`. Common traits use the catalog key `general`. Level 19 permits a `legendary` choice, and the current catalog contains entries through `epic`. The `unlocks_development_level` field records any new development tier.
 - `rounding_rules.default_mode` selects an integer code from `modes`. `normal` (0) rounds to nearest with ties away from zero, `round_down` (1) rounds toward negative infinity, and `round_up` (2) rounds toward positive infinity.
 - Trait categories are `origin`, `general`, `rare`, and `epic`. `sort_order` follows the source page within each category. Each trait links to its original entry. Origin traits describe starting equipment and familiarity at level 1. The GM may set exceptions or restrictions. [Origin traits](https://sites.google.com/view/dnd-by-g0tcha/главная-страница/создание-персонажа/черты/черты-происхождения?authuser=0)
 - Trait `tags` list numeric attribute and skill prerequisites. Each tag has a `stat` matching a character field, an inclusive `operator` (`gte` or `lte`), and a numeric `value`. All tags must pass. An empty array means there is no numeric stat threshold. `prerequisites_markdown` lists the full eligibility rules.

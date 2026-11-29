@@ -1,0 +1,276 @@
+[
+  {
+    "_id": {
+      "$oid": "0e73883e48953492acd726ed"
+    },
+    "level": 1,
+    "stat_points": 66,
+    "class_points": 0,
+    "ability_points": 0,
+    "trait_choices": [
+      {
+        "count": 1,
+        "categories": [
+          "origin"
+        ]
+      }
+    ],
+    "unlocks_development_level": null
+  },
+  {
+    "_id": {
+      "$oid": "dbd930003233f869bd0f9a64"
+    },
+    "level": 2,
+    "stat_points": 1,
+    "class_points": 0,
+    "ability_points": 0,
+    "trait_choices": [],
+    "unlocks_development_level": null
+  },
+  {
+    "_id": {
+      "$oid": "c50a2349d021dbadd93b1db8"
+    },
+    "level": 3,
+    "stat_points": 0,
+    "class_points": 1,
+    "ability_points": 0,
+    "trait_choices": [],
+    "unlocks_development_level": null
+  },
+  {
+    "_id": {
+      "$oid": "c2a250d84249192138ea9204"
+    },
+    "level": 4,
+    "stat_points": 0,
+    "class_points": 0,
+    "ability_points": 1,
+    "trait_choices": [
+      {
+        "count": 1,
+        "categories": [
+          "general"
+        ]
+      }
+    ],
+    "unlocks_development_level": null
+  },
+  {
+    "_id": {
+      "$oid": "534e6c0800383e31e41328e1"
+    },
+    "level": 5,
+    "stat_points": 0,
+    "class_points": 1,
+    "ability_points": 0,
+    "trait_choices": [],
+    "unlocks_development_level": null
+  },
+  {
+    "_id": {
+      "$oid": "88630b6339525af79e79e129"
+    },
+    "level": 6,
+    "stat_points": 1,
+    "class_points": 0,
+    "ability_points": 0,
+    "trait_choices": [],
+    "unlocks_development_level": null
+  },
+  {
+    "_id": {
+      "$oid": "5eb239e727c9ea055e45f439"
+    },
+    "level": 7,
+    "stat_points": 0,
+    "class_points": 1,
+    "ability_points": 0,
+    "trait_choices": [
+      {
+        "count": 1,
+        "categories": [
+          "rare",
+          "general"
+        ]
+      }
+    ],
+    "unlocks_development_level": null
+  },
+  {
+    "_id": {
+      "$oid": "ecbd1536cfe5df674d3a058b"
+    },
+    "level": 8,
+    "stat_points": 1,
+    "class_points": 0,
+    "ability_points": 0,
+    "trait_choices": [],
+    "unlocks_development_level": null
+  },
+  {
+    "_id": {
+      "$oid": "39f6d3cdfdebf4d3c4f5b655"
+    },
+    "level": 9,
+    "stat_points": 1,
+    "class_points": 0,
+    "ability_points": 0,
+    "trait_choices": [],
+    "unlocks_development_level": null
+  },
+  {
+    "_id": {
+      "$oid": "abada0d844b4a56b5abbb7c7"
+    },
+    "level": 10,
+    "stat_points": 0,
+    "class_points": 1,
+    "ability_points": 0,
+    "trait_choices": [
+      {
+        "count": 1,
+        "categories": [
+          "rare",
+          "general"
+        ]
+      }
+    ],
+    "unlocks_development_level": 3
+  },
+  {
+    "_id": {
+      "$oid": "c496377166bb1a2defb7ac79"
+    },
+    "level": 11,
+    "stat_points": 1,
+    "class_points": 0,
+    "ability_points": 0,
+    "trait_choices": [],
+    "unlocks_development_level": null
+  },
+  {
+    "_id": {
+      "$oid": "d475b802043ae27df567597e"
+    },
+    "level": 12,
+    "stat_points": 2,
+    "class_points": 0,
+    "ability_points": 0,
+    "trait_choices": [],
+    "unlocks_development_level": null
+  },
+  {
+    "_id": {
+      "$oid": "aa4afbd951e3d0bb47cdae15"
+    },
+    "level": 13,
+    "stat_points": 0,
+    "class_points": 1,
+    "ability_points": 0,
+    "trait_choices": [
+      {
+        "count": 1,
+        "categories": [
+          "epic",
+          "rare"
+        ]
+      }
+    ],
+    "unlocks_development_level": null
+  },
+  {
+    "_id": {
+      "$oid": "91822a33152f7e10d26dfbe0"
+    },
+    "level": 14,
+    "stat_points": 2,
+    "class_points": 0,
+    "ability_points": 0,
+    "trait_choices": [],
+    "unlocks_development_level": null
+  },
+  {
+    "_id": {
+      "$oid": "5915491a71d8f5f524a014d2"
+    },
+    "level": 15,
+    "stat_points": 0,
+    "class_points": 1,
+    "ability_points": 0,
+    "trait_choices": [],
+    "unlocks_development_level": 4
+  },
+  {
+    "_id": {
+      "$oid": "af21376487b73c849d3db716"
+    },
+    "level": 16,
+    "stat_points": 2,
+    "class_points": 0,
+    "ability_points": 0,
+    "trait_choices": [
+      {
+        "count": 1,
+        "categories": [
+          "epic",
+          "rare"
+        ]
+      }
+    ],
+    "unlocks_development_level": null
+  },
+  {
+    "_id": {
+      "$oid": "0948305a7d74fc19e8be321a"
+    },
+    "level": 17,
+    "stat_points": 2,
+    "class_points": 0,
+    "ability_points": 0,
+    "trait_choices": [],
+    "unlocks_development_level": null
+  },
+  {
+    "_id": {
+      "$oid": "ea9c3c0bf5fe89c3c1212b83"
+    },
+    "level": 18,
+    "stat_points": 0,
+    "class_points": 1,
+    "ability_points": 0,
+    "trait_choices": [],
+    "unlocks_development_level": null
+  },
+  {
+    "_id": {
+      "$oid": "23eeebcb3849b9d8c125cb58"
+    },
+    "level": 19,
+    "stat_points": 3,
+    "class_points": 0,
+    "ability_points": 0,
+    "trait_choices": [
+      {
+        "count": 1,
+        "categories": [
+          "legendary",
+          "epic"
+        ]
+      }
+    ],
+    "unlocks_development_level": null
+  },
+  {
+    "_id": {
+      "$oid": "c0998c57fe319dcd6cd332d3"
+    },
+    "level": 20,
+    "stat_points": 0,
+    "class_points": 2,
+    "ability_points": 0,
+    "trait_choices": [],
+    "unlocks_development_level": 5
+  }
+]
