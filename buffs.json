@@ -1,0 +1,268 @@
+[
+  {
+    "_id": {
+      "$oid": "a176afabf06f74dd669a188f"
+    },
+    "name": "Ролл атаки",
+    "slug": "attack_roll",
+    "target": "attack_roll",
+    "operations": [
+      "add"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "2da5bd140c6e058081359661"
+    },
+    "name": "Ролл блока",
+    "slug": "block_roll",
+    "target": "block_roll",
+    "operations": [
+      "add"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "5987631f54a8911b0b3f50b2"
+    },
+    "name": "Ролл уворота",
+    "slug": "dodge_roll",
+    "target": "dodge_roll",
+    "operations": [
+      "add"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "f2e1766e774f88502aad9508"
+    },
+    "name": "Ролл контрдействия",
+    "slug": "counteraction_roll",
+    "target": "counteraction_roll",
+    "operations": [
+      "add"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "c590aa324e9646110f1c7bda"
+    },
+    "name": "Ролл атаки кулаками",
+    "slug": "fist_attack_roll",
+    "target": "fist_attack_roll",
+    "operations": [
+      "add"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "05c027d6909e7781e3d48701"
+    },
+    "name": "Ролл дальнобойной атаки",
+    "slug": "ranged_attack_roll",
+    "target": "ranged_attack_roll",
+    "operations": [
+      "add",
+      "disadvantage"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "4c12610e204b78f738563d40"
+    },
+    "name": "Грузоподъёмность",
+    "slug": "weight",
+    "target": "carry_weight",
+    "operations": [
+      "add",
+      "multiply"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "ea51d7895e987386e30d17d9"
+    },
+    "name": "Максимальное здоровье",
+    "slug": "health",
+    "target": "max_health",
+    "operations": [
+      "add"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "97c79c24f4e13e764207534f"
+    },
+    "name": "Ментальное КД",
+    "slug": "mental_kd",
+    "target": "mental_kd",
+    "operations": [
+      "add"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "dc9a96e17f7d08a107e17c20"
+    },
+    "name": "Дальность хода",
+    "slug": "turn_stick",
+    "target": "move_sticks",
+    "operations": [
+      "add",
+      "multiply"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0f3772ecae67ea602f5b145c"
+    },
+    "name": "Действия",
+    "slug": "actions",
+    "target": "actions",
+    "operations": [
+      "add"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "c8a6dce978d4adbbef9bf150"
+    },
+    "name": "Контрдействия",
+    "slug": "counter",
+    "target": "counter_actions",
+    "operations": [
+      "add"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "b77637126f506a29dd358f9c"
+    },
+    "name": "Магические пули",
+    "slug": "magic_bullets",
+    "target": "bullet_magic",
+    "operations": [
+      "add"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "12334e14f709ba963af0462e"
+    },
+    "name": "Магический ролл",
+    "slug": "magic_roll",
+    "target": "magic_roll",
+    "operations": [
+      "add"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "92700894b1f473d9eae708b3"
+    },
+    "name": "Ролл характеристики или навыка",
+    "slug": "attribute_roll",
+    "target": "stat_roll",
+    "operations": [
+      "add",
+      "set"
+    ],
+    "allowed_stats": [
+      "power",
+      "athletics",
+      "dexterity",
+      "acrobatics",
+      "sleight_of_hand",
+      "stealth",
+      "body_type",
+      "intelligence",
+      "magic",
+      "religion",
+      "nature",
+      "history",
+      "investigation",
+      "technology",
+      "wisdom",
+      "medicine",
+      "perception",
+      "insight",
+      "survival",
+      "animal_handling",
+      "charisma",
+      "deception",
+      "intimidation",
+      "performance",
+      "persuasion",
+      "charm",
+      "immunity",
+      "balance",
+      "resistance",
+      "tempering"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "fd61f06418bb6462e6bc4ce0"
+    },
+    "name": "Значение характеристики или навыка",
+    "slug": "attribute_value",
+    "target": "stat_value",
+    "operations": [
+      "add"
+    ],
+    "allowed_stats": [
+      "power",
+      "athletics",
+      "dexterity",
+      "acrobatics",
+      "sleight_of_hand",
+      "stealth",
+      "body_type",
+      "intelligence",
+      "magic",
+      "religion",
+      "nature",
+      "history",
+      "investigation",
+      "technology",
+      "wisdom",
+      "medicine",
+      "perception",
+      "insight",
+      "survival",
+      "animal_handling",
+      "charisma",
+      "deception",
+      "intimidation",
+      "performance",
+      "persuasion",
+      "charm",
+      "immunity",
+      "balance",
+      "resistance",
+      "tempering"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "92e1230a610cf9f6ea726839"
+    },
+    "name": "Ролл отскока",
+    "slug": "rebound_roll",
+    "target": "rebound_roll",
+    "operations": [
+      "add"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "dad2d6e15db045936f2d5c5d"
+    },
+    "name": "Атаки за действие",
+    "slug": "attacks_per_action",
+    "target": "attacks_per_action",
+    "operations": [
+      "add"
+    ]
+  }
+]

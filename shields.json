@@ -1,0 +1,182 @@
+[
+  {
+    "_id": {
+      "$oid": "b902b87436e756618eb459fe"
+    },
+    "slug": "small-wood-shield",
+    "name": "Малый деревянный щит",
+    "sort_order": 0,
+    "material": "wood",
+    "size": "small",
+    "mount": "forearm",
+    "hands": null,
+    "handling": "light",
+    "kd": 5,
+    "weight": 15,
+    "severity": 0,
+    "deploy_as_cover": false,
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": 1
+      },
+      {
+        "tag": "attack_roll",
+        "operation": "add",
+        "value": 2,
+        "conditions": [
+          {
+            "stat": "successful_block_previous_action",
+            "operator": "eq",
+            "value": true
+          }
+        ]
+      }
+    ],
+    "rich_description": "Даёт **+1 к броску блока**. После успешного блока даёт **+2 к броску атаки** на следующее действие.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D1%89%D0%B8%D1%82%D1%8B#h.wm30engckhln"
+  },
+  {
+    "_id": {
+      "$oid": "1f7b000620c7defeb952ea92"
+    },
+    "slug": "medium-wood-shield",
+    "name": "Средний деревянный щит",
+    "sort_order": 1,
+    "material": "wood",
+    "size": "medium",
+    "mount": "handheld",
+    "hands": 1,
+    "handling": null,
+    "kd": 10,
+    "weight": 25,
+    "severity": 0,
+    "deploy_as_cover": false,
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": 2
+      }
+    ],
+    "rich_description": "Даёт **+2 к броску блока**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D1%89%D0%B8%D1%82%D1%8B#h.wm30engckhln"
+  },
+  {
+    "_id": {
+      "$oid": "cd73bddb02614e77ec6e4ec8"
+    },
+    "slug": "large-wood-shield",
+    "name": "Большой деревянный щит",
+    "sort_order": 2,
+    "material": "wood",
+    "size": "large",
+    "mount": "handheld",
+    "hands": 1,
+    "handling": "heavy",
+    "kd": 15,
+    "weight": 50,
+    "severity": 1,
+    "deploy_as_cover": true,
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": 3
+      }
+    ],
+    "rich_description": "Даёт **+3 к броску блока**. Щит можно установить и использовать как укрытие.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D1%89%D0%B8%D1%82%D1%8B#h.wm30engckhln"
+  },
+  {
+    "_id": {
+      "$oid": "f74e37752816dde3ad9e36e8"
+    },
+    "slug": "small-iron-shield",
+    "name": "Малый железный щит",
+    "sort_order": 3,
+    "material": "iron",
+    "size": "small",
+    "mount": "forearm",
+    "hands": null,
+    "handling": "light",
+    "kd": 15,
+    "weight": 30,
+    "severity": 0,
+    "deploy_as_cover": false,
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": 2
+      },
+      {
+        "tag": "attack_roll",
+        "operation": "add",
+        "value": 1,
+        "conditions": [
+          {
+            "stat": "successful_block_previous_action",
+            "operator": "eq",
+            "value": true
+          }
+        ]
+      }
+    ],
+    "rich_description": "Даёт **+2 к броску блока**. После успешного блока даёт **+1 к броску атаки** на следующее действие.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D1%89%D0%B8%D1%82%D1%8B#h.wm30engckhln"
+  },
+  {
+    "_id": {
+      "$oid": "7d2066704d5aa1a9edcfa695"
+    },
+    "slug": "medium-iron-shield",
+    "name": "Средний железный щит",
+    "sort_order": 4,
+    "material": "iron",
+    "size": "medium",
+    "mount": "handheld",
+    "hands": 1,
+    "handling": null,
+    "kd": 35,
+    "weight": 50,
+    "severity": 1,
+    "deploy_as_cover": false,
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": 2
+      }
+    ],
+    "rich_description": "Даёт **+2 к броску блока**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D1%89%D0%B8%D1%82%D1%8B#h.wm30engckhln"
+  },
+  {
+    "_id": {
+      "$oid": "a278530bb8cba765ccf063cc"
+    },
+    "slug": "large-iron-shield",
+    "name": "Большой железный щит",
+    "sort_order": 5,
+    "material": "iron",
+    "size": "large",
+    "mount": "handheld",
+    "hands": 1,
+    "handling": "heavy",
+    "kd": 60,
+    "weight": 150,
+    "severity": 2,
+    "deploy_as_cover": true,
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": 4
+      }
+    ],
+    "rich_description": "Даёт **+4 к броску блока**. Щит можно установить и использовать как укрытие.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D1%89%D0%B8%D1%82%D1%8B#h.wm30engckhln"
+  }
+]

@@ -9,7 +9,7 @@
       {
         "level": 0,
         "stat_modifiers": {},
-        "rich_description": "Накапливается в случае броска **< 15** на телосложение."
+        "rich_description": "Накопление: стойкость ниже **14**. Усиление за ход: стойкость ниже **12**. Остановить кровь можно перевязкой, жгутом или броском медицины. Восстановление требует отдыха."
       },
       {
         "level": 1,
@@ -19,7 +19,8 @@
             "roll": 0
           }
         },
-        "rich_description": "-1 силы, -10 хп за ход"
+        "rich_description": "-1 к силе.",
+        "hp_loss_per_turn": 0
       },
       {
         "level": 2,
@@ -29,7 +30,9 @@
             "roll": 0
           }
         },
-        "rich_description": "-2 силы, -20 хп за ход"
+        "rich_description": "-2 к силе. Потеря 10 ХП за ход, начиная со следующего хода цели.",
+        "hp_loss_per_turn": 10,
+        "first_hp_loss_timing": "start_of_next_target_turn"
       },
       {
         "level": 3,
@@ -39,94 +42,71 @@
             "roll": 0
           }
         },
-        "rich_description": "-3 силы, -30 хп за ход"
+        "rich_description": "-3 к силе. Потеря 20 ХП за ход, начиная со следующего хода цели.",
+        "hp_loss_per_turn": 20,
+        "first_hp_loss_timing": "start_of_next_target_turn"
       },
       {
         "level": 4,
         "stat_modifiers": {
           "power": {
-            "value": -4,
-            "roll": 0
-          },
-          "all_rolls": {
-            "value": -1,
+            "value": -5,
             "roll": 0
           }
         },
-        "rich_description": "-4 силы, -40 хп за ход, -1 ко всем  роллам"
+        "rich_description": "-5 к силе. Потеря 30 ХП за ход, начиная со следующего хода цели.",
+        "hp_loss_per_turn": 30,
+        "first_hp_loss_timing": "start_of_next_target_turn"
       },
       {
         "level": 5,
         "stat_modifiers": {
           "power": {
-            "value": -5,
+            "value": -8,
             "roll": 0
           },
           "all_rolls": {
-            "value": -2,
-            "roll": 0
+            "value": 0,
+            "roll": -2
           }
         },
-        "rich_description": "-5 силы, -50 хп за ход, -2 ко всем  роллам"
+        "rich_description": "-8 к силе. Потеря 40 ХП за ход, начиная со следующего хода цели. -2 ко всем броскам.",
+        "hp_loss_per_turn": 40,
+        "first_hp_loss_timing": "start_of_next_target_turn"
       },
       {
         "level": 6,
         "stat_modifiers": {
           "power": {
-            "value": -6,
+            "value": -10,
             "roll": 0
           },
           "all_rolls": {
-            "value": -3,
-            "roll": 0
+            "value": 0,
+            "roll": -3
           }
         },
-        "rich_description": "-6 силы, -60 хп за ход, -3 ко всем роллам"
+        "rich_description": "-10 к силе. Потеря 50 ХП за ход, начиная со следующего хода цели. -3 ко всем броскам.",
+        "hp_loss_per_turn": 50,
+        "first_hp_loss_timing": "start_of_next_target_turn"
       },
       {
         "level": 7,
-        "stat_modifiers": {
-          "power": {
-            "value": -6,
-            "roll": 0
-          },
-          "all_rolls": {
-            "value": -3,
-            "roll": 0
-          }
-        },
-        "rich_description": "Вы в накауте и -70 хп за ход"
+        "stat_modifiers": {},
+        "rich_description": "Критическое состояние и потеря сознания."
       },
       {
         "level": 8,
-        "stat_modifiers": {
-          "power": {
-            "value": -6,
-            "roll": 0
-          },
-          "all_rolls": {
-            "value": -3,
-            "roll": 0
-          }
-        },
-        "rich_description": "Вы в накауте и -80 хп за ход"
+        "stat_modifiers": {},
+        "rich_description": "Критическое состояние и потеря сознания."
       },
       {
         "level": 9,
-        "stat_modifiers": {
-          "power": {
-            "value": -6,
-            "roll": 0
-          },
-          "all_rolls": {
-            "value": -3,
-            "roll": 0
-          }
-        },
-        "rich_description": "Смерть"
+        "stat_modifiers": {},
+        "rich_description": "Смерть."
       }
     ],
-    "source_url": "https://sites.google.com/view/rulesdndgunter/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B"
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5/%D1%80%D1%83%D0%B1%D1%8F%D1%89%D0%B8%D0%B9%D0%BA%D1%80%D0%BE%D0%B2%D0%BE%D1%82%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5"
   },
   {
     "_id": {
@@ -138,7 +118,7 @@
       {
         "level": 0,
         "stat_modifiers": {},
-        "rich_description": "Накапливается в случае броска **< 15** на телосложение."
+        "rich_description": "Накопление: стойкость ниже **15**. Длинный отдых снимает эффект. Короткий отдых уменьшает уровень вдвое. Если указан выбор, при отдельном броске ниже 10 применяется второй исход, иначе первый."
       },
       {
         "level": 1,
@@ -151,12 +131,12 @@
             "value": 0,
             "roll": -2
           },
-          "other_rolls": {
-            "value": -1,
-            "roll": 0
+          "all_rolls": {
+            "value": 0,
+            "roll": -1
           }
         },
-        "rich_description": "-2 к роллам на интеллект и мудрость -1 к остальным роллам."
+        "rich_description": "-2 к броскам интеллекта и мудрости, -1 ко всем броскам."
       },
       {
         "level": 2,
@@ -169,12 +149,12 @@
             "value": 0,
             "roll": -5
           },
-          "other_rolls": {
-            "value": -2,
-            "roll": 0
+          "all_rolls": {
+            "value": 0,
+            "roll": -2
           }
         },
-        "rich_description": "-5 к роллам на интеллект и мудрость, -2 к остальным роллам, пропуск хода или получение 20 ментального урона."
+        "rich_description": "-5 к броскам интеллекта и мудрости, -2 ко всем броскам или 35 ментального урона."
       },
       {
         "level": 3,
@@ -187,12 +167,12 @@
             "value": 0,
             "roll": -8
           },
-          "other_rolls": {
-            "value": -3,
-            "roll": 0
+          "all_rolls": {
+            "value": 0,
+            "roll": -3
           }
         },
-        "rich_description": "-8 к роллам на интеллект и мудрость, -3 к остальным роллам, пропуск хода или получение 35 ментального урона"
+        "rich_description": "-8 к броскам интеллекта и мудрости, -3 ко всем броскам или 50 ментального урона."
       },
       {
         "level": 4,
@@ -205,20 +185,20 @@
             "value": 0,
             "roll": -10
           },
-          "other_rolls": {
-            "value": -4,
-            "roll": 0
+          "all_rolls": {
+            "value": 0,
+            "roll": -4
           }
         },
-        "rich_description": "-10 к роллам на интеллект и мудрость, -4 к остальным роллам, пропуск хода или получение 60 ментального урона."
+        "rich_description": "-10 к броскам интеллекта и мудрости, -4 ко всем броскам или 100 ментального урона."
       },
       {
         "level": 5,
         "stat_modifiers": {},
-        "rich_description": "Потеря сознания или 150 ментального урона и сброс на 4 уровень оглушения."
+        "rich_description": "Потеря сознания или 150 ментального урона."
       }
     ],
-    "source_url": "https://sites.google.com/view/rulesdndgunter/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B"
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5/%D0%B4%D1%80%D0%BE%D0%B1%D1%8F%D1%89%D0%B8%D0%B9%D0%BE%D0%B3%D0%BB%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5"
   },
   {
     "_id": {
@@ -230,7 +210,7 @@
       {
         "level": 0,
         "stat_modifiers": {},
-        "rich_description": "Не накапливается."
+        "rich_description": "Горение не накапливается. На уровнях 1–2 можно снять одежду броском ловкости рук. На уровнях 3–4 помогают катание по земле с проверкой акробатики, вода или перекрытие доступа кислорода."
       },
       {
         "level": 1,
@@ -240,56 +220,52 @@
             "roll": 0
           }
         },
-        "rich_description": "Вы обожглись/начинаете гореть. -2 к  восприятию и -10 хп за ход. Начинается с 20 огненного урона."
+        "rich_description": "-2 к восприятию. Потеря 10 ХП за ход. Порог: 30 огненного урона."
       },
       {
         "level": 2,
         "stat_modifiers": {
+          "perception": {
+            "value": -4,
+            "roll": 0
+          },
           "all_rolls": {
-            "value": -2,
-            "roll": 0
-          },
-          "wisdom": {
-            "value": -3,
-            "roll": 0
-          },
-          "intelligence": {
-            "value": -2,
-            "roll": 0
+            "value": 0,
+            "roll": -2
           }
         },
-        "rich_description": "Вы горите и испытываете стресс и отвлекайтесь из-за огня. -2 ко всем роллам. -3 к мудрости, -2 к интеллекту и -25 хп за ход. Начинается с 40 огненного урона."
+        "rich_description": "-4 к восприятию. -2 ко всем броскам. Потеря 25 ХП за ход. Порог: 75 огненного урона."
       },
       {
         "level": 3,
         "stat_modifiers": {
+          "perception": {
+            "value": -8,
+            "roll": 0
+          },
           "all_rolls": {
-            "value": -4,
-            "roll": 0
-          },
-          "wisdom": {
-            "value": -10,
-            "roll": 0
-          },
-          "intelligence": {
-            "value": -10,
-            "roll": 0
+            "value": 0,
+            "roll": -5
           }
         },
-        "rich_description": "Вы горите и вам всё больнее от огня и вы почти потеряли концентрацию на схватке, -4 ко всем роллам. -10 к мудрости, -10 к интеллекту, и -35 хп за ход. Броня игнорируется. Начинается с 250 огненного урона."
+        "rich_description": "-8 к восприятию. -5 ко всем броскам. Потеря 50 ХП за ход. Порог: 250 огненного урона."
       },
       {
         "level": 4,
         "stat_modifiers": {
-          "all_rolls": {
+          "perception": {
             "value": -10,
             "roll": 0
+          },
+          "all_rolls": {
+            "value": 0,
+            "roll": -10
           }
         },
-        "rich_description": "вы ГОРИТЕ! Если вы не кованый или дженази, при ролле на телосложение < 18 вы начинаете орать и бегать от боли и температуры и вы не можете драться. -10 ко всем роллам, - 50 хп за ход. Начинается с 400 урона."
+        "rich_description": "-10 к восприятию. -10 ко всем броскам. Потеря 75 ХП за ход. Порог: 450 огненного урона."
       }
     ],
-    "source_url": "https://sites.google.com/view/rulesdndgunter/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B"
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D0%BD%D0%B5%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5/%D0%BE%D0%B3%D0%BD%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9%D0%B3%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D0%B5"
   },
   {
     "_id": {
@@ -301,13 +277,13 @@
       {
         "level": 0,
         "stat_modifiers": {},
-        "rich_description": "Накапливается в случае броска **< 15** на телосложение."
+        "rich_description": "Обморожение может вызвать холодная среда. Накопление: бросок закалки ниже **16 + уровень обморожения**. Согревание постепенно ослабляет эффект."
       },
       {
         "level": 1,
         "stat_modifiers": {
           "kd": {
-            "value": -10,
+            "value": -5,
             "roll": 0
           },
           "dexterity": {
@@ -315,13 +291,13 @@
             "roll": -1
           }
         },
-        "rich_description": "Вам немного холодно. -10 КД, -1 к роллам на ловкость."
+        "rich_description": "-1 к броскам ловкости. -5 КД. Порог: 50 холодного урона."
       },
       {
         "level": 2,
         "stat_modifiers": {
           "kd": {
-            "value": -15,
+            "value": -10,
             "roll": 0
           },
           "dexterity": {
@@ -329,10 +305,24 @@
             "roll": -2
           }
         },
-        "rich_description": "вам холодновато. -15 КД, -2 к роллу на ловкость."
+        "rich_description": "-2 к броскам ловкости. -10 КД. Порог: 125 холодного урона."
       },
       {
         "level": 3,
+        "stat_modifiers": {
+          "kd": {
+            "value": -15,
+            "roll": 0
+          },
+          "dexterity": {
+            "value": 0,
+            "roll": -4
+          }
+        },
+        "rich_description": "-4 к броскам ловкости. -15 КД. Порог: 250 холодного урона."
+      },
+      {
+        "level": 4,
         "stat_modifiers": {
           "kd": {
             "value": -20,
@@ -340,28 +330,14 @@
           },
           "dexterity": {
             "value": 0,
-            "roll": -3
-          }
-        },
-        "rich_description": "Вам очень холодно.  -20 КД, -3 к роллу на ловкость. Вы уже начинаете леденеть."
-      },
-      {
-        "level": 4,
-        "stat_modifiers": {
-          "kd": {
-            "value": -25,
-            "roll": 0
+            "roll": -6
           },
-          "dexterity": {
+          "power": {
             "value": 0,
-            "roll": -4
-          },
-          "all_rolls": {
-            "value": -1,
-            "roll": 0
+            "roll": -2
           }
         },
-        "rich_description": "Вам очень сильно холодно. -25 КД, - 4 к роллу на ловкость, -1 ко всем ролам. Вы почти не чувствуете свои конечности."
+        "rich_description": "-6 к броскам ловкости. -2 к броскам силы. -20 КД. Порог: 400 холодного урона."
       },
       {
         "level": 5,
@@ -372,35 +348,35 @@
           },
           "dexterity": {
             "value": 0,
-            "roll": -5
+            "roll": -8
           },
-          "all_rolls": {
-            "value": -2,
-            "roll": 0
+          "power": {
+            "value": 0,
+            "roll": -4
           }
         },
-        "rich_description": "Вам абсурдно холодно. -30 КД -5 к роллу на ловкость, -2 ко всем ролам. Вам холодно на столько что вы не чувствуете боль."
+        "rich_description": "-8 к броскам ловкости. -4 к броскам силы. -30 КД. Порог: 600 холодного урона."
       },
       {
         "level": 6,
         "stat_modifiers": {
           "kd": {
-            "value": -35,
+            "value": -45,
             "roll": 0
           },
           "dexterity": {
             "value": 0,
             "roll": -10
           },
-          "all_rolls": {
-            "value": -10,
-            "roll": 0
+          "power": {
+            "value": 0,
+            "roll": -6
           }
         },
-        "rich_description": "Вы снеговик. -35 КД, - 10 ко всем ролам, -10 к ловкости. Единственное что вы можете делать это дышать, и то с трудом."
+        "rich_description": "-10 к броскам ловкости. -6 к броскам силы. -45 КД. Порог: 800 холодного урона."
       }
     ],
-    "source_url": "https://sites.google.com/view/rulesdndgunter/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B"
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D0%BD%D0%B5%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5/%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9%D0%BE%D0%B1%D0%BC%D0%BE%D1%80%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5"
   },
   {
     "_id": {
@@ -412,12 +388,12 @@
       {
         "level": 0,
         "stat_modifiers": {},
-        "rich_description": "Не накапливается. Зависит от силы удара тока. Срабатывает при броске на телосложение **< 17+уровень шок**. У кованых -5 ко всем ролам. У мокрых персов -3 ко всем ролам."
+        "rich_description": "Мгновенный эффект без накопления. Проверка: закалка ниже **17 + уровень шока**. Металл даёт **−5** к проверке и удваивает силу эффекта, влага даёт **−3** к проверке. При альтернативных исходах отдельный бросок ниже 10 выбирает второй исход, иначе первый."
       },
       {
         "level": 1,
         "stat_modifiers": {},
-        "rich_description": "Слабый удар током. 10 ментального урона или пропуск хода."
+        "rich_description": "25 ментального урона. Порог: 50 электрического урона."
       },
       {
         "level": 2,
@@ -427,7 +403,8 @@
             "roll": 0
           }
         },
-        "rich_description": "Удар током посерьёзней. -1 к силе на 3 хода, и 25 ментального урона/пропуск хода."
+        "rich_description": "-1 к силе на 3 хода. 60 ментального урона. Порог: 100 электрического урона.",
+        "stat_modifier_duration_turns": 3
       },
       {
         "level": 3,
@@ -435,32 +412,47 @@
           "power": {
             "value": -2,
             "roll": 0
+          },
+          "body_type": {
+            "value": -2,
+            "roll": 0
           }
         },
-        "rich_description": "Мощный удар током. -2 к силе на 3 хода и 40 ментального урона/пропуск урона."
+        "rich_description": "-2 к силе и -2 к телосложению на 3 хода. 90 ментального урона или пропуск ходов: 1. Порог: 250 электрического урона.",
+        "stat_modifier_duration_turns": 3
       },
       {
         "level": 4,
         "stat_modifiers": {
           "power": {
-            "value": -4,
+            "value": -3,
+            "roll": 0
+          },
+          "body_type": {
+            "value": -3,
             "roll": 0
           }
         },
-        "rich_description": "Небольшая молния. -4 к силе на 3 хода и 80 ментального урона/пропуск хода."
+        "rich_description": "-3 к силе и -3 к телосложению на 3 хода. 150 ментального урона или пропуск ходов: 1. Порог: 450 электрического урона.",
+        "stat_modifier_duration_turns": 3
       },
       {
         "level": 5,
         "stat_modifiers": {
           "power": {
-            "value": -10,
+            "value": -5,
+            "roll": 0
+          },
+          "body_type": {
+            "value": -5,
             "roll": 0
           }
         },
-        "rich_description": "Магия на 5-6 пуль или удар молнией. -10 к силе на 3 хода и 150 ментального урона/пропуск 3 ходов или потеря сознания на 5 минут."
+        "rich_description": "-5 к силе и -5 к телосложению на 3 хода. 300 ментального урона или пропуск ходов: 3. Порог: 600 электрического урона.",
+        "stat_modifier_duration_turns": 3
       }
     ],
-    "source_url": "https://sites.google.com/view/rulesdndgunter/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B"
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D0%BD%D0%B5%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5/%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%D1%88%D0%BE%D0%BA"
   },
   {
     "_id": {
@@ -472,17 +464,18 @@
       {
         "level": 0,
         "stat_modifiers": {},
-        "rich_description": "Накапливается в случае броска **< 15** на интеллект. С каждым новым уровнем вам будет видеться всё более безумная хренатенть."
+        "rich_description": "При воздействии на рассудок безумие может накапливаться. Уровни 1–5 снимает длинный отдых. Для уровня 6 нужно специальное лечение."
       },
       {
         "level": 1,
         "stat_modifiers": {
           "wisdom": {
-            "value": -3,
+            "value": -2,
             "roll": 0
           }
         },
-        "rich_description": "-3 к мудрости, 15 ментального урона. Лечение: короткий отдых."
+        "rich_description": "-2 к мудрости и 25 ментального урона.",
+        "mental_damage": 25
       },
       {
         "level": 2,
@@ -491,26 +484,28 @@
             "value": -4,
             "roll": 0
           },
-          "perception": {
-            "value": -3,
-            "roll": 0
+          "combat_rolls": {
+            "value": 0,
+            "roll": -1
           }
         },
-        "rich_description": "-4 к мудрости, -3 к восприятию, 20 ментального урона. Лечение: короткий отдых."
+        "rich_description": "-4 к мудрости и 50 ментального урона. -1 к боевым броскам.",
+        "mental_damage": 50
       },
       {
         "level": 3,
         "stat_modifiers": {
           "wisdom": {
-            "value": -5,
+            "value": -6,
             "roll": 0
           },
-          "perception": {
-            "value": -4,
-            "roll": 0
+          "combat_rolls": {
+            "value": 0,
+            "roll": -2
           }
         },
-        "rich_description": "-5 к мудрости, -4 к восприятию, 30 ментального урона. Лечение: короткий отдых."
+        "rich_description": "-6 к мудрости и 75 ментального урона. -2 к боевым броскам.",
+        "mental_damage": 75
       },
       {
         "level": 4,
@@ -519,12 +514,13 @@
             "value": -8,
             "roll": 0
           },
-          "perception": {
-            "value": -6,
-            "roll": 0
+          "combat_rolls": {
+            "value": 0,
+            "roll": -4
           }
         },
-        "rich_description": "-8 к мудрости, -6 к восприятию, 50 ментального урона. Лечение: длинный отдых."
+        "rich_description": "-8 к мудрости и 100 ментального урона. -4 к боевым броскам.",
+        "mental_damage": 100
       },
       {
         "level": 5,
@@ -533,25 +529,31 @@
             "value": -10,
             "roll": 0
           },
-          "perception": {
-            "value": -8,
-            "roll": 0
+          "combat_rolls": {
+            "value": 0,
+            "roll": -6
           }
         },
-        "rich_description": "-10 к мудрости, -8 к восприятию, 100 ментального урона. Лечение: длинный отдых."
+        "rich_description": "-10 к мудрости и 150 ментального урона. -6 к боевым броскам.",
+        "mental_damage": 150
       },
       {
         "level": 6,
         "stat_modifiers": {},
-        "rich_description": "Помешательство, потеря боеспособности и смерть через неделю. Лечение: спец лечение."
-      },
-      {
-        "level": 7,
-        "stat_modifiers": {},
-        "rich_description": "Окончательная потеря рассудка что равнозначно смерти вашего персонажа 💀 ."
+        "rich_description": "Потеря рассудка и боеспособности. Поведение может стать опасным для самого персонажа.",
+        "unable_to_fight": true
       }
     ],
-    "source_url": "https://sites.google.com/view/rulesdndgunter/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B"
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B/%D0%B1%D0%B5%D0%B7%D1%83%D0%BC%D0%B8%D0%B5",
+    "trigger": {
+      "kind": "mental_disturbance",
+      "accumulation_check": {
+        "kind": "attribute_roll",
+        "attribute": "intelligence",
+        "operator": "lt",
+        "threshold_formula": "16 + effect_level"
+      }
+    }
   },
   {
     "_id": {
@@ -563,190 +565,227 @@
       {
         "level": 0,
         "stat_modifiers": {},
-        "rich_description": "Потребность во сне/отдыхе.\n\nКованые и дженази невосприимчивы к этому эффекту."
+        "rich_description": "Усталость копится при длительной или напряжённой работе без проверочного броска. Помогает длинный отдых, а при голоде — трапеза."
       },
       {
         "level": 1,
         "stat_modifiers": {
           "all_rolls": {
-            "value": -1,
-            "roll": 0
+            "value": 0,
+            "roll": -1
           }
         },
-        "rich_description": "Лёгкая слабость. -1 ко всем роллам."
+        "rich_description": "-1 ко всем броскам."
       },
       {
         "level": 2,
         "stat_modifiers": {
           "all_rolls": {
-            "value": -2,
-            "roll": 0
-          },
-          "perception": {
             "value": 0,
             "roll": -2
           }
         },
-        "rich_description": "Средняя усталость. -2 ко всем роллам, -2 к роллу восприятие."
+        "rich_description": "-2 ко всем броскам."
       },
       {
         "level": 3,
         "stat_modifiers": {
           "all_rolls": {
-            "value": -2,
-            "roll": 0
-          },
-          "perception": {
             "value": 0,
-            "roll": -2
-          },
-          "dexterity": {
-            "value": 0,
-            "roll": -2
-          },
-          "stick_length_multiplier": {
-            "value": 50,
-            "roll": 0
+            "roll": -4
           }
         },
-        "rich_description": "Сонное состояние. -2 ко всем роллам, -2 к роллу восприятие, -2 к ролу на ловкость, ход уменьшается в 2 раза."
+        "rich_description": "-4 ко всем броскам. Дальность хода сокращается вдвое.",
+        "movement_multiplier": 0.5
       },
       {
         "level": 4,
         "stat_modifiers": {
           "all_rolls": {
-            "value": -3,
-            "roll": 0
-          },
-          "perception": {
             "value": 0,
-            "roll": -4
-          },
-          "dexterity": {
-            "value": 0,
-            "roll": -5
-          },
-          "stick_length_multiplier": {
-            "value": 50,
-            "roll": 0
+            "roll": -6
           }
         },
-        "rich_description": "Сильная усталость, очень хочется спать. -3 ко всем роллам, -4 к роллу на  восприятие, и -5 к роллу на ловкость."
+        "rich_description": "-6 ко всем броскам. Дальность хода сокращается вдвое. Помеха на боевые броски.",
+        "movement_multiplier": 0.5,
+        "disadvantage_rolls": [
+          "combat"
+        ]
       },
       {
         "level": 5,
         "stat_modifiers": {
           "all_rolls": {
-            "value": -5,
-            "roll": 0
-          },
-          "perception": {
             "value": 0,
-            "roll": -5
-          },
-          "dexterity": {
-            "value": 0,
-            "roll": -4
-          },
-          "stick_length_multiplier": {
-            "value": 50,
-            "roll": 0
+            "roll": -8
           }
         },
-        "rich_description": "Очень сильная усталость, вы спите на ходу. -5 ко всем  роллам, -5 к роллу на восприятие, -4 к роллу на ловкость, безумие +1."
+        "rich_description": "-8 ко всем броскам. Дальность хода сокращается вдвое. Помеха на боевые броски. +1 уровень безумия.",
+        "movement_multiplier": 0.5,
+        "disadvantage_rolls": [
+          "combat"
+        ],
+        "additional_status_effects": [
+          {
+            "effect_id": {
+              "$oid": "dbeb232645c206ffe0422026"
+            },
+            "levels": 1
+          }
+        ]
       },
       {
         "level": 6,
         "stat_modifiers": {},
-        "rich_description": "Достигнув этого уровня вы отрубаетесь, если вы или кто-то будет этому препятствовать то вы получите -250 ментального урона."
+        "rich_description": "Принудительный сон на два длинных отдыха. После пробуждения +1 уровень безумия и −2 ко всем броскам до следующего отдыха.",
+        "forced_sleep_long_rests": 2,
+        "on_wake": {
+          "additional_status_effects": [
+            {
+              "effect_id": {
+                "$oid": "dbeb232645c206ffe0422026"
+              },
+              "levels": 1
+            }
+          ],
+          "all_rolls_modifier": -2,
+          "until": "next_rest"
+        }
       }
     ],
-    "source_url": "https://sites.google.com/view/rulesdndgunter/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B"
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B/%D1%83%D1%81%D1%82%D0%B0%D0%BB%D0%BE%D1%81%D1%82%D1%8C",
+    "trigger": {
+      "kind": "sustained_exertion",
+      "stacks": true
+    }
   },
   {
     "_id": {
       "$oid": "60769ddf0bb0b83b010fa670"
     },
     "slug": "poison",
-    "name": "Яд",
+    "name": "Отравление",
     "levels": [
       {
         "level": 0,
         "stat_modifiers": {},
-        "rich_description": "Не накапливается. Накладывается в случае ролла на телосложение **< 14+(уровень яда*2)**\n\nКованые и дженази невосприимчивы к этому эффекту."
+        "rich_description": "Проверка иммунитета нужна при воздействии токсина. Уровни 1–3 лечатся медикаментами и длинными отдыхами по числу снятых уровней. На уровнях 4–5 нужна срочная помощь и неделя восстановления. На уровне 6 требуется подходящий антидот."
       },
       {
         "level": 1,
         "stat_modifiers": {
           "body_type": {
-            "value": -1,
+            "value": -2,
             "roll": 0
           },
           "all_rolls": {
-            "value": -1,
-            "roll": 0
+            "value": 0,
+            "roll": -1
           }
         },
-        "rich_description": "-1 телосложения за ход, -1 ко всем роллам."
+        "rich_description": "-1 ко всем броскам и −2 к телосложению."
       },
       {
         "level": 2,
-        "stat_modifiers": {
-          "body_type": {
-            "value": -2,
-            "roll": 0
-          },
-          "all_rolls": {
-            "value": -2,
-            "roll": 0
-          }
-        },
-        "rich_description": "-2 телосложения за ход, -2 ко всем роллам, смерть при отсутствии лечения через неделю."
-      },
-      {
-        "level": 3,
-        "stat_modifiers": {
-          "body_type": {
-            "value": -3,
-            "roll": 0
-          },
-          "all_rolls": {
-            "value": -3,
-            "roll": 0
-          }
-        },
-        "rich_description": "-3 телосложения за ход, -3 ко всем роллам, смерть при отсутствии лечения через 5 дней."
-      },
-      {
-        "level": 4,
         "stat_modifiers": {
           "body_type": {
             "value": -4,
             "roll": 0
           },
           "all_rolls": {
-            "value": -5,
-            "roll": 0
+            "value": 0,
+            "roll": -2
           }
         },
-        "rich_description": "-4 телосложения за ход, -5 ко всем роллам, смерть при отсутствии лечения через три дня."
+        "rich_description": "-2 ко всем броскам и −4 к телосложению. Без лечения смерть через месяц.",
+        "untreated_death_after": {
+          "months": 1
+        }
+      },
+      {
+        "level": 3,
+        "stat_modifiers": {
+          "body_type": {
+            "value": -6,
+            "roll": 0
+          },
+          "all_rolls": {
+            "value": 0,
+            "roll": -4
+          }
+        },
+        "rich_description": "-4 ко всем броскам и −6 к телосложению. Без лечения смерть через неделю.",
+        "untreated_death_after": {
+          "days": 7
+        }
+      },
+      {
+        "level": 4,
+        "stat_modifiers": {
+          "body_type": {
+            "value": -8,
+            "roll": 0
+          },
+          "all_rolls": {
+            "value": 0,
+            "roll": -6
+          }
+        },
+        "rich_description": "-6 ко всем броскам и −8 к телосложению. Без лечения смерть через три дня. Передвижение и действия невозможны.",
+        "untreated_death_after": {
+          "days": 3
+        },
+        "cannot_move": true,
+        "cannot_act": true
       },
       {
         "level": 5,
         "stat_modifiers": {
           "body_type": {
-            "value": -5,
+            "value": -10,
             "roll": 0
           },
           "all_rolls": {
-            "value": -7,
-            "roll": 0
+            "value": 0,
+            "roll": -8
           }
         },
-        "rich_description": "-5 телосложения за ход, -7 ко всем роллам, смерть при отсутствии лечения через сутки."
+        "rich_description": "-8 ко всем броскам и −10 к телосложению. Без лечения смерть через сутки. Потеря сознания.",
+        "untreated_death_after": {
+          "days": 1
+        },
+        "unconscious": true
+      },
+      {
+        "level": 6,
+        "stat_modifiers": {
+          "body_type": {
+            "value": -12,
+            "roll": 0
+          },
+          "all_rolls": {
+            "value": 0,
+            "roll": -10
+          }
+        },
+        "rich_description": "-10 ко всем броскам и −12 к телосложению. Без лечения смерть в конце боя или через пять минут.",
+        "untreated_death_after": {
+          "kind": "combat_or_time",
+          "minutes": 5
+        }
       }
     ],
-    "source_url": "https://sites.google.com/view/rulesdndgunter/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B"
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B/%D0%BE%D1%82%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+    "trigger": {
+      "kind": "toxin_exposure",
+      "stacks": false,
+      "application_check": {
+        "kind": "attribute_roll",
+        "attribute": "immunity",
+        "operator": "lt",
+        "threshold_formula": "14 + effect_level * 2"
+      }
+    }
   },
   {
     "_id": {
@@ -758,30 +797,95 @@
       {
         "level": 0,
         "stat_modifiers": {},
-        "rich_description": "Как больно по вам ударили.\n\nКованые и дженази невосприимчивы к этому эффекту."
+        "rich_description": "Проверка стойкости определяет тяжесть мгновенного шока после попадания в болевую точку либо после сильного удара или серии, превысивших половину максимального ХП."
       },
       {
         "level": 1,
         "stat_modifiers": {},
-        "rich_description": "При ролле ниже 4 ваш персонаж пропускает ход и кидает ролл в следующем."
+        "rich_description": "Стойкость от 18. Добавляется 10% от суммарного урона.",
+        "severity": "light",
+        "roll_range": {
+          "attribute": "resistance",
+          "minimum": 18
+        },
+        "extra_damage_fraction": 0.1
       },
       {
         "level": 2,
         "stat_modifiers": {},
-        "rich_description": "При ролле от 4 до 10 ваш персонаж встаёт и получает 2 оглушение и половину нанесённого вам урона."
+        "rich_description": "Стойкость 10–17. Добавляется 25% урона и один уровень оглушения.",
+        "severity": "moderate",
+        "roll_range": {
+          "attribute": "resistance",
+          "minimum": 10,
+          "maximum": 17
+        },
+        "extra_damage_fraction": 0.25,
+        "additional_status_effects": [
+          {
+            "effect_id": {
+              "$oid": "0209795e0b1050e4b86ae08c"
+            },
+            "levels": 1
+          }
+        ]
       },
       {
         "level": 3,
         "stat_modifiers": {},
-        "rich_description": "При ролле от 10 до 18 ваш персонаж встаёт с первым оглушением и получает только 20% от нанесённого урона."
+        "rich_description": "Стойкость 4–9. Добавляется половина урона и два уровня оглушения.",
+        "severity": "severe",
+        "roll_range": {
+          "attribute": "resistance",
+          "minimum": 4,
+          "maximum": 9
+        },
+        "extra_damage_fraction": 0.5,
+        "additional_status_effects": [
+          {
+            "effect_id": {
+              "$oid": "0209795e0b1050e4b86ae08c"
+            },
+            "levels": 2
+          }
+        ]
       },
       {
         "level": 4,
         "stat_modifiers": {},
-        "rich_description": "При ролле от 18 ваш персонаж встаёт без каких либо дебаффов и урона."
+        "rich_description": "Стойкость до 3 включительно. Цель пропускает три хода.",
+        "severity": "terminal",
+        "roll_range": {
+          "attribute": "resistance",
+          "maximum": 3
+        },
+        "skip_turns": 3
       }
     ],
-    "source_url": "https://sites.google.com/view/rulesdndgunter/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B"
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B/%D0%B1%D0%BE%D0%BB%D0%B5%D0%B2%D0%BE%D0%B9-%D1%88%D0%BE%D0%BA",
+    "trigger": {
+      "kind": "attack_trauma",
+      "stacks": false,
+      "duration": "instant",
+      "alternatives": [
+        {
+          "kind": "pain_point_hit"
+        },
+        {
+          "kind": "max_health_percent",
+          "operator": "gt",
+          "percent": 50,
+          "damage_scope": "attack_series"
+        },
+        {
+          "kind": "max_health_percent",
+          "operator": "gt",
+          "percent": 50,
+          "damage_scope": "single_hit"
+        }
+      ],
+      "severity_roll_attribute": "resistance"
+    }
   },
   {
     "_id": {
@@ -794,21 +898,22 @@
         "level": -1,
         "stat_modifiers": {
           "all_rolls": {
-            "value": 1,
-            "roll": 0
+            "value": 0,
+            "roll": 1
           }
         },
-        "rich_description": "Насыщение. Вы вкусно поели и имеете +1 ко всем ролам. Длиться 4 часа."
+        "rich_description": "**Насыщение.** После хорошей трапезы вы получаете **+1 ко всем броскам** на 4 часа.",
+        "duration_minutes": 240
       },
       {
         "level": 0,
         "stat_modifiers": {},
-        "rich_description": "Нормальное состояние персонажа."
+        "rich_description": "**Нормальное состояние.**"
       },
       {
         "level": 1,
         "stat_modifiers": {},
-        "rich_description": "Лёгкий голод. Вы проголодались и хотите есть."
+        "rich_description": "**Лёгкий голод.** Вы проголодались и хотите поесть."
       },
       {
         "level": 2,
@@ -818,11 +923,11 @@
             "roll": 0
           },
           "all_rolls": {
-            "value": -1,
-            "roll": 0
+            "value": 0,
+            "roll": -1
           }
         },
-        "rich_description": "Голод. Вы действительно хотите есть и чувствуете лёгкую слабость. -1 к силе, -1 ко всем ролам."
+        "rich_description": "**Голод.** Вы заметно проголодались и чувствуете слабость. **−1 к силе, −1 ко всем броскам.**"
       },
       {
         "level": 3,
@@ -832,11 +937,11 @@
             "roll": 0
           },
           "all_rolls": {
-            "value": -2,
-            "roll": 0
+            "value": 0,
+            "roll": -2
           }
         },
-        "rich_description": "Сильный голод. Вы и вправду голодны и у вас треснуться колени. -3 к силе, -2 ко всем ролам."
+        "rich_description": "**Сильный голод.** От голода подкашиваются ноги. **−3 к силе, −2 ко всем броскам.**"
       },
       {
         "level": 4,
@@ -850,15 +955,12 @@
             "roll": 0
           },
           "all_rolls": {
-            "value": -4,
-            "roll": 0
-          },
-          "stick_length_multiplier": {
-            "value": 50,
-            "roll": 0
+            "value": 0,
+            "roll": -4
           }
         },
-        "rich_description": "Сильнейший голод. Вы точно уверены что нуждаетесь в еде и думаете только о ней. -5 к силе, -3 телосложения, -4 ко всем ролам. Ваша палка хода урезается в 2 раза;"
+        "rich_description": "**Тяжёлый голод.** Вы думаете только о еде. **−5 к силе, −3 к телосложению, −4 ко всем броскам.** Дальность хода сокращается вдвое.",
+        "movement_multiplier": 0.5
       },
       {
         "level": 5,
@@ -872,15 +974,12 @@
             "roll": 0
           },
           "all_rolls": {
-            "value": -8,
-            "roll": 0
-          },
-          "stick_length_multiplier": {
-            "value": 25,
-            "roll": 0
+            "value": 0,
+            "roll": -8
           }
         },
-        "rich_description": "Наисильнейший голод. Вы так долго не ели что и забыли как выглядит еда, вы готовы есть землю. Вы почти не можете передвигаться. -8 к силе, -6 к телосложению, -8 ко всем ролам. Ваша палка хода урезается в 4 раза."
+        "rich_description": "**Крайний голод.** От голода вы готовы есть землю и едва двигаетесь. **−8 к силе, −6 к телосложению, −8 ко всем броскам.** Дальность хода сокращается до четверти.",
+        "movement_multiplier": 0.25
       }
     ],
     "source_url": "https://sites.google.com/view/rulesdndgunter/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B"
@@ -1038,5 +1137,199 @@
       }
     ],
     "source_url": "https://sites.google.com/view/rulesdndgunter/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B"
+  },
+  {
+    "_id": {
+      "$oid": "aace970a4e6a10a9871ba1ee"
+    },
+    "slug": "dissolution",
+    "name": "Растворение",
+    "levels": [
+      {
+        "level": 0,
+        "stat_modifiers": {},
+        "rich_description": "Растворение не накапливается. Каждый уровень длится 3 хода. На уровнях 1–2 его можно остановить, сняв одежду броском ловкости рук."
+      },
+      {
+        "level": 1,
+        "stat_modifiers": {
+          "body_type": {
+            "value": -3,
+            "roll": 0
+          }
+        },
+        "rich_description": "-3 к телосложению. КД брони меняется на -10 до починки. Потеря 30 ХП за ход. Порог: 90 кислотного урона.",
+        "armor_kd_modifier_until_repaired": -10,
+        "damage_per_turn": 30,
+        "duration_turns": 3
+      },
+      {
+        "level": 2,
+        "stat_modifiers": {
+          "body_type": {
+            "value": -6,
+            "roll": 0
+          }
+        },
+        "rich_description": "-6 к телосложению. КД брони меняется на -25 до починки. Потеря 75 ХП за ход. Порог: 250 кислотного урона.",
+        "armor_kd_modifier_until_repaired": -25,
+        "damage_per_turn": 75,
+        "duration_turns": 3
+      },
+      {
+        "level": 3,
+        "stat_modifiers": {
+          "body_type": {
+            "value": -9,
+            "roll": 0
+          }
+        },
+        "rich_description": "-9 к телосложению. КД брони меняется на -50 до починки. Потеря 100 ХП за ход. Порог: 500 кислотного урона.",
+        "armor_kd_modifier_until_repaired": -50,
+        "damage_per_turn": 100,
+        "duration_turns": 3
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D0%BD%D0%B5%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5/%D0%BA%D0%B8%D1%81%D0%BB%D0%BE%D1%82%D0%BD%D1%8B%D0%B9%D1%80%D0%B0%D1%81%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "6e39a116b0acdb24fbd35609"
+    },
+    "slug": "fear",
+    "name": "Страх",
+    "trigger": {
+      "kind": "fear_exposure",
+      "stacks": false,
+      "application_check": {
+        "kind": "attribute_roll",
+        "attribute": "wisdom",
+        "operator": "lt",
+        "threshold_formula": "14 + effect_level"
+      }
+    },
+    "levels": [
+      {
+        "level": 0,
+        "stat_modifiers": {},
+        "rich_description": "Страх могут вызвать пугающие образы, звуки, события, способности и заклинания. Союзник без страха может снять эффект броском убеждения."
+      },
+      {
+        "level": 1,
+        "stat_modifiers": {},
+        "rich_description": "Цель стремится отойти от источника дальше чем на 2 хода. Помеха на боевые броски. За пределами этого расстояния возможна проверка мудрости.",
+        "escape_distance_sticks": {
+          "operator": "gt",
+          "value": 2
+        },
+        "avoids_contact": [],
+        "recovery_roll": {
+          "attribute": "wisdom",
+          "requires_outside_radius": true,
+          "disadvantage": false
+        },
+        "disadvantage_rolls": [
+          "combat"
+        ]
+      },
+      {
+        "level": 2,
+        "stat_modifiers": {
+          "all_rolls": {
+            "value": 0,
+            "roll": -2
+          }
+        },
+        "rich_description": "Цель стремится отойти от источника дальше чем на 3 хода. Помеха на боевые броски. −2 ко всем броскам, цель избегает зрительного контакта. За пределами этого расстояния возможна проверка мудрости.",
+        "escape_distance_sticks": {
+          "operator": "gt",
+          "value": 3
+        },
+        "avoids_contact": [
+          "visual"
+        ],
+        "recovery_roll": {
+          "attribute": "wisdom",
+          "requires_outside_radius": true,
+          "disadvantage": false
+        },
+        "disadvantage_rolls": [
+          "combat"
+        ]
+      },
+      {
+        "level": 3,
+        "stat_modifiers": {},
+        "rich_description": "Цель стремится отойти от источника дальше чем на 5 хода. Цель теряет боеспособность и избегает зрительного и звукового контакта. За пределами этого расстояния возможна проверка мудрости с помехой.",
+        "escape_distance_sticks": {
+          "operator": "gt",
+          "value": 5
+        },
+        "avoids_contact": [
+          "visual",
+          "auditory"
+        ],
+        "recovery_roll": {
+          "attribute": "wisdom",
+          "requires_outside_radius": true,
+          "disadvantage": true
+        },
+        "unable_to_fight": true
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B/%D1%81%D1%82%D1%80%D0%B0%D1%85"
+  },
+  {
+    "_id": {
+      "$oid": "a463377dc9bffa4ecc2a4c77"
+    },
+    "slug": "stagger",
+    "name": "Ошеломление",
+    "trigger": {
+      "kind": "surprise",
+      "stacks": false,
+      "requires_target_unaware": true,
+      "application_check": {
+        "kind": "attribute_roll",
+        "attribute": "wisdom",
+        "operator": "lt",
+        "threshold_formula": "17 + effect_level"
+      }
+    },
+    "levels": [
+      {
+        "level": 0,
+        "stat_modifiers": {},
+        "rich_description": "Не действует, если цель заранее заметила признаки чужого присутствия. Незатронутый союзник может снять эффект броском убеждения."
+      },
+      {
+        "level": 1,
+        "stat_modifiers": {},
+        "rich_description": "Простая засада или внезапное появление. Помеха на все броски, длительность: 1 ход.",
+        "disadvantage_rolls": [
+          "all"
+        ],
+        "duration_turns": 1
+      },
+      {
+        "level": 2,
+        "stat_modifiers": {},
+        "rich_description": "Небольшие изменения местности в сочетании с яркими эффектами и громким звуком. Помеха на все броски, длительность: 3 ход.",
+        "disadvantage_rolls": [
+          "all"
+        ],
+        "duration_turns": 3
+      },
+      {
+        "level": 3,
+        "stat_modifiers": {},
+        "rich_description": "Резкие изменения местности, ослепляющие эффекты и оглушающий звук. Помеха на все броски, длительность: 5 ход.",
+        "disadvantage_rolls": [
+          "all"
+        ],
+        "duration_turns": 5
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B/%D0%BE%D1%88%D0%B5%D0%BB%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5"
   }
 ]

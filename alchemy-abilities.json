@@ -1,0 +1,422 @@
+[
+  {
+    "_id": {
+      "$oid": "0b04a3803d725009b2f9bb3b"
+    },
+    "slug": "potions-health",
+    "name": "Зелье ХП",
+    "trigger": "on_consume",
+    "duration": null,
+    "effects": [
+      {
+        "kind": "restore_resource",
+        "resource": "health",
+        "amount": 100
+      }
+    ],
+    "rich_description": "Восполняет **100 ХП**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "e24ec45e31c190be771928ad"
+    },
+    "slug": "potions-magic-bullets",
+    "name": "Зелье магических пуль",
+    "trigger": "on_consume",
+    "duration": null,
+    "effects": [
+      {
+        "kind": "restore_resource",
+        "resource": "bullet_magic",
+        "amount": 2
+      }
+    ],
+    "rich_description": "Возвращает **2 магические пули**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "ba839851e89106b71479261f"
+    },
+    "slug": "potions-alertness",
+    "name": "Зелье бодрости",
+    "trigger": "on_consume",
+    "duration": null,
+    "effects": [
+      {
+        "kind": "remove_status",
+        "status_effect_id": {
+          "$oid": "2812ef56046c08866578ab2f"
+        }
+      },
+      {
+        "kind": "remove_status",
+        "status_effect_id": {
+          "$oid": "0209795e0b1050e4b86ae08c"
+        },
+        "level": 1
+      }
+    ],
+    "rich_description": "Устраняет усталость и оглушение **1-го уровня**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "b268b2496fbd3064d9ad220a"
+    },
+    "slug": "potions-antidote",
+    "name": "Противоядие",
+    "trigger": "on_consume",
+    "duration": null,
+    "effects": [
+      {
+        "kind": "remove_status",
+        "status_effect_id": {
+          "$oid": "60769ddf0bb0b83b010fa670"
+        },
+        "level": 2
+      }
+    ],
+    "rich_description": "Устраняет отравление **2-го уровня**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "33d4440a2d7884d9997f101d"
+    },
+    "slug": "potions-strength",
+    "name": "Зелье силы",
+    "trigger": "on_consume",
+    "duration": {
+      "kind": "combat_or_time",
+      "minutes": 60
+    },
+    "effects": [
+      {
+        "kind": "modifier",
+        "tag": "attribute_value",
+        "stat": "power",
+        "operation": "add",
+        "value": 2
+      }
+    ],
+    "rich_description": "Сила повышается на **2** на бой или час.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "003823210bf4503525fbb240"
+    },
+    "slug": "potions-dexterity",
+    "name": "Зелье ловкости",
+    "trigger": "on_consume",
+    "duration": {
+      "kind": "combat_or_time",
+      "minutes": 60
+    },
+    "effects": [
+      {
+        "kind": "modifier",
+        "tag": "attribute_value",
+        "stat": "dexterity",
+        "operation": "add",
+        "value": 2
+      }
+    ],
+    "rich_description": "Ловкость повышается на **2** на бой или час.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "eb7a9a5cd5e418d4290a5b39"
+    },
+    "slug": "potions-vitality",
+    "name": "Зелье живучести",
+    "trigger": "on_consume",
+    "duration": {
+      "kind": "combat_or_time",
+      "minutes": 60
+    },
+    "effects": [
+      {
+        "kind": "modifier",
+        "tag": "attribute_value",
+        "stat": "body_type",
+        "operation": "add",
+        "value": 2
+      }
+    ],
+    "rich_description": "Телосложение повышается на **2** на бой или час.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "4981e9f9604eba121b740c1b"
+    },
+    "slug": "potions-warmth",
+    "name": "Зелье теплоты",
+    "trigger": "on_consume",
+    "duration": {
+      "kind": "time",
+      "minutes": 720
+    },
+    "effects": [
+      {
+        "kind": "roll_bonus_against_damage_type",
+        "damage_type_id": {
+          "$oid": "015c788c18e7ca398a6cabc5"
+        },
+        "value": 5
+      }
+    ],
+    "rich_description": "На полсуток даёт **+5** к броскам против холода.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "1df906092243fd7df49eef94"
+    },
+    "slug": "potions-speed",
+    "name": "Зелье скорости",
+    "trigger": "on_consume",
+    "duration": {
+      "kind": "combat_or_time",
+      "minutes": 60
+    },
+    "effects": [
+      {
+        "kind": "modifier",
+        "tag": "turn_stick",
+        "operation": "multiply",
+        "value": 1.5
+      }
+    ],
+    "rich_description": "На бой или час увеличивает дальность хода в **1,5 раза**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "bdde984765f89a46cea561c5"
+    },
+    "slug": "potions-courage",
+    "name": "Зелье храбрости",
+    "trigger": "on_consume",
+    "duration": null,
+    "effects": [
+      {
+        "kind": "remove_status",
+        "level": 2,
+        "status_effect_id": {
+          "$oid": "6e39a116b0acdb24fbd35609"
+        }
+      }
+    ],
+    "rich_description": "Устраняет страх **2-го уровня**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "9e321252652d9fb36bfbb2f5"
+    },
+    "slug": "potions-sobriety",
+    "name": "Зелье трезвости",
+    "trigger": "on_consume",
+    "duration": null,
+    "effects": [
+      {
+        "kind": "remove_status",
+        "level": 2,
+        "status_effect_id": {
+          "$oid": "a463377dc9bffa4ecc2a4c77"
+        }
+      }
+    ],
+    "rich_description": "Устраняет ошеломление **2-го уровня**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "6f9e75d454a3016bf408b81f"
+    },
+    "slug": "potions-resilience",
+    "name": "Зелье стойкости",
+    "trigger": "on_consume",
+    "duration": null,
+    "effects": [
+      {
+        "kind": "reduce_status_levels",
+        "scope": "all",
+        "amount": 1
+      }
+    ],
+    "rich_description": "Снижает уровень каждого статус-эффекта на **1**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "4c12f6f8c3e4e800aa45a0a7"
+    },
+    "slug": "ointments-fire",
+    "name": "Огненная смазка",
+    "trigger": "on_weapon_hit",
+    "duration": {
+      "kind": "combat_or_time",
+      "minutes": 10
+    },
+    "effects": [
+      {
+        "kind": "add_damage",
+        "damage_type_id": {
+          "$oid": "3a94e817fb7c492715d417d7"
+        },
+        "amount": 100
+      }
+    ],
+    "rich_description": "Покрытое оружие наносит дополнительно **100 огненного урона**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.8b2qp3xnmjwk"
+  },
+  {
+    "_id": {
+      "$oid": "7bf010585fffa2c9a56ff641"
+    },
+    "slug": "ointments-ice",
+    "name": "Ледяная смазка",
+    "trigger": "on_weapon_hit",
+    "duration": {
+      "kind": "combat_or_time",
+      "minutes": 10
+    },
+    "effects": [
+      {
+        "kind": "add_damage",
+        "damage_type_id": {
+          "$oid": "015c788c18e7ca398a6cabc5"
+        },
+        "amount": 50
+      }
+    ],
+    "rich_description": "Покрытое оружие наносит дополнительно **50 холодного урона**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.8b2qp3xnmjwk"
+  },
+  {
+    "_id": {
+      "$oid": "14b610c4c26bf6ae44de8d2c"
+    },
+    "slug": "ointments-poison",
+    "name": "Ядовитая смазка",
+    "trigger": "on_weapon_hit",
+    "duration": {
+      "kind": "combat_or_time",
+      "minutes": 10
+    },
+    "effects": [
+      {
+        "kind": "add_damage",
+        "damage_type_id": {
+          "$oid": "7dec6351e2a56f060e8893cc"
+        },
+        "amount": 50
+      },
+      {
+        "kind": "apply_status",
+        "status_effect_id": {
+          "$oid": "60769ddf0bb0b83b010fa670"
+        },
+        "level": 1
+      }
+    ],
+    "rich_description": "Попадания добавляют **50 некротического урона** и накладывают **яд 1-го уровня**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.8b2qp3xnmjwk"
+  },
+  {
+    "_id": {
+      "$oid": "81f0541000ed19f78ba0a743"
+    },
+    "slug": "ointments-sharpness",
+    "name": "Смазка остроты",
+    "trigger": "on_weapon_hit",
+    "duration": {
+      "kind": "combat_or_time",
+      "minutes": 10
+    },
+    "effects": [
+      {
+        "kind": "add_damage",
+        "damage_type_id": {
+          "$oid": "3242344d43f3899b2706a8d0"
+        },
+        "amount": 125
+      }
+    ],
+    "rich_description": "Добавляет **125 рубящего урона** к попаданиям.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.8b2qp3xnmjwk"
+  },
+  {
+    "_id": {
+      "$oid": "90eb5acb21aad376ee1ead93"
+    },
+    "slug": "ointments-bright",
+    "name": "Яркая смазка",
+    "trigger": "on_weapon_hit",
+    "duration": {
+      "kind": "combat_or_time",
+      "minutes": 10
+    },
+    "effects": [
+      {
+        "kind": "apply_status",
+        "status_effect_id": {
+          "$oid": "0209795e0b1050e4b86ae08c"
+        }
+      }
+    ],
+    "rich_description": "Попадание в любую часть тела цели вызывает оглушение.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.8b2qp3xnmjwk"
+  },
+  {
+    "_id": {
+      "$oid": "29b565b3df458d8bd3dbcbc9"
+    },
+    "slug": "ointments-lightning",
+    "name": "Электрическая смазка",
+    "trigger": "on_weapon_hit",
+    "duration": {
+      "kind": "combat_or_time",
+      "minutes": 10
+    },
+    "effects": [
+      {
+        "kind": "add_damage",
+        "damage_type_id": {
+          "$oid": "d24b02aa4040d7b628192734"
+        },
+        "amount": 75
+      }
+    ],
+    "rich_description": "Попадания наносят дополнительно **75 электрического урона**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.8b2qp3xnmjwk"
+  },
+  {
+    "_id": {
+      "$oid": "6a8ceb304e95010c4d0d86ad"
+    },
+    "slug": "ointments-holy",
+    "name": "Святая смазка",
+    "trigger": "on_weapon_hit",
+    "duration": {
+      "kind": "combat_or_time",
+      "minutes": 10
+    },
+    "effects": [
+      {
+        "kind": "grant_damage_type_effect",
+        "damage_type_id": {
+          "$oid": "92aacbed7f26098b06079f0b"
+        }
+      }
+    ],
+    "rich_description": "Оружие получает эффект божественного урона.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.8b2qp3xnmjwk"
+  }
+]

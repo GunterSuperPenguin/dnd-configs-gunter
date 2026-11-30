@@ -1,0 +1,117 @@
+[
+  {
+    "_id": {
+      "$oid": "d18632fd702598d1747465ac"
+    },
+    "slug": "tiny",
+    "name": "Крошечный кристалл",
+    "sort_order": 0,
+    "weight": 10,
+    "capacity_magic_bullets": 1,
+    "unlimited_capacity": false,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.5,
+      0.75,
+      1,
+      1.25,
+      1.5,
+      2,
+      3
+    ],
+    "rich_description": "Размер примерно с палец.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.abag7tw9j25a"
+  },
+  {
+    "_id": {
+      "$oid": "120539bdc43d88d05eef0a60"
+    },
+    "slug": "small",
+    "name": "Малый кристалл",
+    "sort_order": 1,
+    "weight": 25,
+    "capacity_magic_bullets": 3,
+    "unlimited_capacity": false,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.5,
+      0.75,
+      1,
+      1.25,
+      1.5,
+      2,
+      3
+    ],
+    "rich_description": "Размер примерно с кулак.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.abag7tw9j25a"
+  },
+  {
+    "_id": {
+      "$oid": "4c56920bcc1344bf1e108d25"
+    },
+    "slug": "medium",
+    "name": "Средний кристалл",
+    "sort_order": 2,
+    "weight": 50,
+    "capacity_magic_bullets": 5,
+    "unlimited_capacity": false,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.5,
+      0.75,
+      1,
+      1.25,
+      1.5,
+      2,
+      3
+    ],
+    "rich_description": "Размер примерно с предплечье.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.abag7tw9j25a"
+  },
+  {
+    "_id": {
+      "$oid": "eb435d959225a2f05f386200"
+    },
+    "slug": "large",
+    "name": "Большой кристалл",
+    "sort_order": 3,
+    "weight": 100,
+    "capacity_magic_bullets": 8,
+    "unlimited_capacity": false,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.5,
+      0.75,
+      1,
+      1.25,
+      1.5,
+      2,
+      3
+    ],
+    "rich_description": "Размер примерно с небольшой ящик.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.abag7tw9j25a"
+  },
+  {
+    "_id": {
+      "$oid": "92e25ecf2f0681c9ea1ae5e8"
+    },
+    "slug": "giant",
+    "name": "Гигантский кристалл",
+    "sort_order": 4,
+    "weight": 300,
+    "capacity_magic_bullets": null,
+    "unlimited_capacity": true,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.5,
+      0.75,
+      1,
+      1.25,
+      1.5,
+      2,
+      3
+    ],
+    "rich_description": "Размер примерно с человека.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.abag7tw9j25a"
+  }
+]

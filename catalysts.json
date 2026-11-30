@@ -1,0 +1,73 @@
+[
+  {
+    "_id": {
+      "$oid": "2c84c9a55fef39a100f7fb0a"
+    },
+    "slug": "magic-jewelry",
+    "name": "Магическая бижутерия",
+    "sort_order": 0,
+    "hands": null,
+    "handling": "light",
+    "weight": null,
+    "efficiency_multiplier": 0.5,
+    "equip_rules": {
+      "requires_magical_class": true,
+      "max_active_catalysts": 1
+    },
+    "properties": {
+      "casting_action": "bonus_action"
+    },
+    "rich_description": "Позволяет сотворять заклинания бонусным действием.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%D1%8B#h.5v0c9xb7g0nd",
+    "weight_range": {
+      "min": 1,
+      "max": 5
+    }
+  },
+  {
+    "_id": {
+      "$oid": "72a96d60c064c5d970fa18f4"
+    },
+    "slug": "magic-wand",
+    "name": "Магическая палочка",
+    "sort_order": 1,
+    "hands": 1,
+    "handling": "light",
+    "weight": 4,
+    "efficiency_multiplier": 1,
+    "equip_rules": {
+      "requires_magical_class": true,
+      "max_active_catalysts": 1
+    },
+    "properties": {
+      "component_waiver": {
+        "max_components": 1,
+        "excluded_components": [
+          "material",
+          "psionic"
+        ]
+      }
+    },
+    "rich_description": "Позволяет обойтись без одного компонента заклинания. Материальные и псионические компоненты обязательны.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%D1%8B#h.5v0c9xb7g0nd"
+  },
+  {
+    "_id": {
+      "$oid": "d9e4806d62eb71eb07b8307e"
+    },
+    "slug": "magic-staff",
+    "name": "Магический посох",
+    "sort_order": 2,
+    "hands": 2,
+    "handling": null,
+    "weight": 10,
+    "efficiency_multiplier": 1.35,
+    "equip_rules": {
+      "requires_magical_class": true,
+      "max_active_catalysts": 1
+    },
+    "properties": {},
+    "rich_description": "Двуручный катализатор с эффективностью **135%**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%D1%8B#h.5v0c9xb7g0nd"
+  }
+]

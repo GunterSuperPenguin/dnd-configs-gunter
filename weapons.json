@@ -1,0 +1,1726 @@
+[
+  {
+    "_id": {
+      "$oid": "9d5812191851d6359ff153ba"
+    },
+    "name": "Железный кинжал",
+    "category": "blades",
+    "sort_order": 0,
+    "hands": 1,
+    "handling": "light",
+    "weight": 4,
+    "severity": 0,
+    "reach_sticks": 0.125,
+    "attacks": [
+      {
+        "mode": "blade",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 30
+          }
+        ]
+      },
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 35
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "attacks_per_action",
+        "operation": "add",
+        "value": 2
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8"
+  },
+  {
+    "_id": {
+      "$oid": "ac7f85dcd6dfab1ef71280a1"
+    },
+    "name": "Железный короткий меч",
+    "category": "blades",
+    "sort_order": 1,
+    "hands": 1,
+    "handling": "light",
+    "weight": 5,
+    "severity": 0,
+    "reach_sticks": 0.125,
+    "attacks": [
+      {
+        "mode": "blade",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 70
+          }
+        ]
+      },
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 40
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "attacks_per_action",
+        "operation": "add",
+        "value": 1
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8"
+  },
+  {
+    "_id": {
+      "$oid": "2bc0129f12f8f9bf2cb0e702"
+    },
+    "name": "Железный длинный меч",
+    "category": "blades",
+    "sort_order": 2,
+    "hands": 1,
+    "handling": null,
+    "weight": 10,
+    "severity": 0,
+    "reach_sticks": 0.125,
+    "attacks": [
+      {
+        "mode": "blade",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 110
+          }
+        ]
+      },
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 70
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8"
+  },
+  {
+    "_id": {
+      "$oid": "10b3d79d6b45827dddc19220"
+    },
+    "name": "Фальшион",
+    "category": "blades",
+    "sort_order": 3,
+    "hands": 1,
+    "handling": null,
+    "weight": 12,
+    "severity": 1,
+    "reach_sticks": 0.125,
+    "attacks": [
+      {
+        "mode": "axe_edge",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 90
+          },
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 25
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8"
+  },
+  {
+    "_id": {
+      "$oid": "9a037e9c11bbc2336aeff82c"
+    },
+    "name": "Утигатана(катана)",
+    "category": "blades",
+    "sort_order": 4,
+    "hands": 1,
+    "handling": null,
+    "weight": 10,
+    "severity": 0,
+    "reach_sticks": 0.125,
+    "attacks": [
+      {
+        "mode": "blade",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 120
+          }
+        ]
+      },
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 45
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [],
+    "properties": {
+      "attack_on_draw": true
+    },
+    "rich_description": "При обнажении клинка можно сразу атаковать.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8"
+  },
+  {
+    "_id": {
+      "$oid": "c47933f9e0fd63639315bb7c"
+    },
+    "name": "Сабля",
+    "category": "blades",
+    "sort_order": 5,
+    "hands": 1,
+    "handling": null,
+    "weight": 10,
+    "severity": 0,
+    "reach_sticks": 0.125,
+    "attacks": [
+      {
+        "mode": "blade",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 140
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "attack_roll",
+        "operation": "add",
+        "value": 1
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8"
+  },
+  {
+    "_id": {
+      "$oid": "4a6d4a7f51e30a5697a004fd"
+    },
+    "name": "Глефа",
+    "category": "blades",
+    "sort_order": 6,
+    "hands": 2,
+    "handling": null,
+    "weight": 25,
+    "severity": 1,
+    "reach_sticks": 0.5,
+    "attacks": [
+      {
+        "mode": "blade",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 130
+          }
+        ]
+      },
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 40
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "attack_roll",
+        "operation": "add",
+        "conditions": [
+          {
+            "stat": "distance_sticks",
+            "operator": "lte",
+            "value": 0.125
+          }
+        ],
+        "value": -2
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8"
+  },
+  {
+    "_id": {
+      "$oid": "ccc5b065d395fa08e1771d23"
+    },
+    "name": "Тати(катана)",
+    "category": "blades",
+    "sort_order": 7,
+    "hands": 2,
+    "handling": null,
+    "weight": 20,
+    "severity": 1,
+    "reach_sticks": 0.25,
+    "attacks": [
+      {
+        "mode": "blade",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 75
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": 1
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8"
+  },
+  {
+    "_id": {
+      "$oid": "1b6e139e83b3f84fc6f81b41"
+    },
+    "name": "Полуторный меч",
+    "category": "blades",
+    "sort_order": 8,
+    "hands": 2,
+    "handling": null,
+    "weight": 18,
+    "severity": 1,
+    "reach_sticks": 0.25,
+    "attacks": [
+      {
+        "mode": "blade",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 110
+          }
+        ]
+      },
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 100
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": 1
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8"
+  },
+  {
+    "_id": {
+      "$oid": "14e197b4f4206c5f5fa6c75f"
+    },
+    "name": "Цвайхандер",
+    "category": "blades",
+    "sort_order": 9,
+    "hands": 2,
+    "handling": "heavy",
+    "weight": 30,
+    "severity": 2,
+    "reach_sticks": 0.5,
+    "attacks": [
+      {
+        "mode": "blade",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 160
+          }
+        ]
+      },
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 110
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": 1
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8"
+  },
+  {
+    "_id": {
+      "$oid": "a18a819352bea7c29564751f"
+    },
+    "name": "Гигантская сабля",
+    "category": "blades",
+    "sort_order": 10,
+    "hands": 2,
+    "handling": "heavy",
+    "weight": 18,
+    "severity": 2,
+    "reach_sticks": 0.25,
+    "attacks": [
+      {
+        "mode": "blade",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 200
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": 1
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8"
+  },
+  {
+    "_id": {
+      "$oid": "1ac17857ed9640676175e757"
+    },
+    "name": "Железный огромный меч",
+    "category": "blades",
+    "sort_order": 11,
+    "hands": 2,
+    "handling": "heavy",
+    "weight": 50,
+    "severity": 5,
+    "reach_sticks": 0.5,
+    "attacks": [
+      {
+        "mode": "axe_edge",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 100
+          },
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 100
+          }
+        ]
+      },
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 50
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": 2
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8"
+  },
+  {
+    "_id": {
+      "$oid": "1e45a67b5852c752b54163ad"
+    },
+    "name": "Мизерикорд",
+    "category": "piercing",
+    "sort_order": 0,
+    "hands": 1,
+    "handling": "light",
+    "weight": 3,
+    "severity": 0,
+    "reach_sticks": 0.125,
+    "attacks": [
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 40
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [],
+    "properties": {
+      "kd_bypass": {
+        "fraction": 0.25,
+        "kd_types": [
+          "medium",
+          "heavy"
+        ]
+      }
+    },
+    "rich_description": "Обходит **25% КД** средней и тяжёлой брони.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BE%D0%BB%D1%8E%D1%89%D0%B8%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "9072ceb04a989c83f151fe61"
+    },
+    "name": "Шпага",
+    "category": "piercing",
+    "sort_order": 1,
+    "hands": 1,
+    "handling": "light",
+    "weight": 7,
+    "severity": 0,
+    "reach_sticks": 0.125,
+    "attacks": [
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 80
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "attacks_per_action",
+        "operation": "add",
+        "value": 1
+      },
+      {
+        "tag": "attack_roll",
+        "operation": "add",
+        "conditions": [
+          {
+            "stat": "blocked_last_turn",
+            "operator": "eq",
+            "value": true
+          }
+        ],
+        "value": 2
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BE%D0%BB%D1%8E%D1%89%D0%B8%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "376d0332e5f0f99c774e4253"
+    },
+    "name": "Короткое копьё",
+    "category": "piercing",
+    "sort_order": 2,
+    "hands": 1,
+    "handling": "light",
+    "weight": 10,
+    "severity": 0,
+    "reach_sticks": 0.5,
+    "attacks": [
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 90
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "attack_roll",
+        "operation": "add",
+        "conditions": [
+          {
+            "stat": "distance_sticks",
+            "operator": "lte",
+            "value": 0.125
+          }
+        ],
+        "value": -2
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BE%D0%BB%D1%8E%D1%89%D0%B8%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "767d2d975a18502f19a66427"
+    },
+    "name": "Клевец",
+    "category": "piercing",
+    "sort_order": 3,
+    "hands": 1,
+    "handling": null,
+    "weight": 15,
+    "severity": 1,
+    "reach_sticks": 0.125,
+    "attacks": [
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 80
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [],
+    "properties": {
+      "ignored_armor_ids": [
+        {
+          "$oid": "eb131f181d1d3a202adaa54c"
+        }
+      ]
+    },
+    "rich_description": "КД кольчуги не учитывается.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BE%D0%BB%D1%8E%D1%89%D0%B8%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "2b56f1cdbd32c245bc5e8e16"
+    },
+    "name": "Эсток",
+    "category": "piercing",
+    "sort_order": 4,
+    "hands": 2,
+    "handling": null,
+    "weight": 15,
+    "severity": 1,
+    "reach_sticks": 0.25,
+    "attacks": [
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 100
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": 1
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BE%D0%BB%D1%8E%D1%89%D0%B8%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "e69f7ab9ae721c0fcb5c4c0c"
+    },
+    "name": "Копьё",
+    "category": "piercing",
+    "sort_order": 5,
+    "hands": 2,
+    "handling": null,
+    "weight": 30,
+    "severity": 0,
+    "reach_sticks": 1,
+    "attacks": [
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 100
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "attack_roll",
+        "operation": "add",
+        "conditions": [
+          {
+            "stat": "distance_sticks",
+            "operator": "lte",
+            "value": 0.125
+          }
+        ],
+        "value": -3
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BE%D0%BB%D1%8E%D1%89%D0%B8%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "1c5d86cf6c047e15fa091680"
+    },
+    "name": "Пика",
+    "category": "piercing",
+    "sort_order": 6,
+    "hands": 2,
+    "handling": null,
+    "weight": 40,
+    "severity": 1,
+    "reach_sticks": 1.5,
+    "attacks": [
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 110
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "attack_roll",
+        "operation": "add",
+        "conditions": [
+          {
+            "stat": "distance_sticks",
+            "operator": "lte",
+            "value": 0.125
+          }
+        ],
+        "value": -5
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BA%D0%BE%D0%BB%D1%8E%D1%89%D0%B8%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "398bcb17b90761184370fb85"
+    },
+    "name": "Рабочий топорик",
+    "category": "axes",
+    "sort_order": 0,
+    "hands": 1,
+    "handling": "light",
+    "weight": 8,
+    "severity": 0,
+    "reach_sticks": 0.125,
+    "attacks": [
+      {
+        "mode": "axe_edge",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 70
+          },
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 70
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D1%82%D0%BE%D0%BF%D0%BE%D1%80%D1%8B"
+  },
+  {
+    "_id": {
+      "$oid": "e505aea0229f6345b525a545"
+    },
+    "name": "Малая секира",
+    "category": "axes",
+    "sort_order": 1,
+    "hands": 1,
+    "handling": "light",
+    "weight": 12,
+    "severity": 0,
+    "reach_sticks": 0.125,
+    "attacks": [
+      {
+        "mode": "axe_edge",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 90
+          },
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 60
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D1%82%D0%BE%D0%BF%D0%BE%D1%80%D1%8B"
+  },
+  {
+    "_id": {
+      "$oid": "48eb1df848bebaf90e254e75"
+    },
+    "name": "Большой топор",
+    "category": "axes",
+    "sort_order": 2,
+    "hands": 2,
+    "handling": null,
+    "weight": 25,
+    "severity": 1,
+    "reach_sticks": 0.125,
+    "attacks": [
+      {
+        "mode": "axe_edge",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 80
+          },
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 80
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D1%82%D0%BE%D0%BF%D0%BE%D1%80%D1%8B"
+  },
+  {
+    "_id": {
+      "$oid": "27bfc3befa363ea50b468535"
+    },
+    "name": "Большая секира",
+    "category": "axes",
+    "sort_order": 3,
+    "hands": 2,
+    "handling": null,
+    "weight": 20,
+    "severity": 1,
+    "reach_sticks": 0.125,
+    "attacks": [
+      {
+        "mode": "axe_edge",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 100
+          },
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 70
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D1%82%D0%BE%D0%BF%D0%BE%D1%80%D1%8B"
+  },
+  {
+    "_id": {
+      "$oid": "be3e32ed7777b28f679ac2cb"
+    },
+    "name": "Алебарда",
+    "category": "axes",
+    "sort_order": 4,
+    "hands": 2,
+    "handling": null,
+    "weight": 45,
+    "severity": 2,
+    "reach_sticks": 0.5,
+    "attacks": [
+      {
+        "mode": "axe_edge",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 80
+          },
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 80
+          }
+        ]
+      },
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 80
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "attack_roll",
+        "operation": "add",
+        "conditions": [
+          {
+            "stat": "distance_sticks",
+            "operator": "lte",
+            "value": 0.125
+          }
+        ],
+        "value": -2
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D1%82%D0%BE%D0%BF%D0%BE%D1%80%D1%8B"
+  },
+  {
+    "_id": {
+      "$oid": "19fc850001d16824d4160b11"
+    },
+    "name": "Полэкс",
+    "category": "axes",
+    "sort_order": 5,
+    "hands": 2,
+    "handling": null,
+    "weight": 25,
+    "severity": 2,
+    "reach_sticks": 0.5,
+    "attacks": [
+      {
+        "mode": "axe_edge",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 60
+          },
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 60
+          }
+        ]
+      },
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 80
+          }
+        ]
+      },
+      {
+        "mode": "impact",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 80
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "attack_roll",
+        "operation": "add",
+        "conditions": [
+          {
+            "stat": "distance_sticks",
+            "operator": "lte",
+            "value": 0.125
+          }
+        ],
+        "value": -2
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D1%82%D0%BE%D0%BF%D0%BE%D1%80%D1%8B"
+  },
+  {
+    "_id": {
+      "$oid": "146156f48dc7991bdf69122d"
+    },
+    "name": "Кастет",
+    "category": "bludgeoning",
+    "sort_order": 0,
+    "hands": 1,
+    "handling": "light",
+    "weight": 4,
+    "severity": 0,
+    "reach_sticks": 0.125,
+    "attacks": [
+      {
+        "mode": "impact",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 35
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [],
+    "properties": {
+      "adds_limb_damage": true
+    },
+    "rich_description": "Урон кастета добавляется к урону конечности.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%B4%D1%80%D0%BE%D0%B1%D1%8F%D1%89%D0%B8%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "12778bf063080c3cf8f8e4b1"
+    },
+    "name": "Кузнечный молоток",
+    "category": "bludgeoning",
+    "sort_order": 1,
+    "hands": 1,
+    "handling": "light",
+    "weight": 10,
+    "severity": 1,
+    "reach_sticks": 0.125,
+    "attacks": [
+      {
+        "mode": "impact",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 55
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%B4%D1%80%D0%BE%D0%B1%D1%8F%D1%89%D0%B8%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "de3d17fff93e83c7ca5b9e7c"
+    },
+    "name": "Малая булава",
+    "category": "bludgeoning",
+    "sort_order": 2,
+    "hands": 1,
+    "handling": null,
+    "weight": 10,
+    "severity": 2,
+    "reach_sticks": 0.125,
+    "attacks": [
+      {
+        "mode": "impact",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 55
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": -1
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%B4%D1%80%D0%BE%D0%B1%D1%8F%D1%89%D0%B8%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "bd284135257f3a0651e4d273"
+    },
+    "name": "Шестопёр",
+    "category": "bludgeoning",
+    "sort_order": 3,
+    "hands": 1,
+    "handling": null,
+    "weight": 20,
+    "severity": 3,
+    "reach_sticks": 0.125,
+    "attacks": [
+      {
+        "mode": "impact",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 55
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": -2
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%B4%D1%80%D0%BE%D0%B1%D1%8F%D1%89%D0%B8%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "5e18795e2f5a835891c26bf1"
+    },
+    "name": "Большой молот",
+    "category": "bludgeoning",
+    "sort_order": 4,
+    "hands": 2,
+    "handling": "heavy",
+    "weight": 30,
+    "severity": 3,
+    "reach_sticks": 0.25,
+    "attacks": [
+      {
+        "mode": "impact",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 55
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": -3
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%B4%D1%80%D0%BE%D0%B1%D1%8F%D1%89%D0%B8%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "26fd0ed323a49a8621b9cbf4"
+    },
+    "name": "Годентаг",
+    "category": "bludgeoning",
+    "sort_order": 5,
+    "hands": 2,
+    "handling": "heavy",
+    "weight": 20,
+    "severity": 3,
+    "reach_sticks": 0.25,
+    "attacks": [
+      {
+        "mode": "impact",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 55
+          }
+        ]
+      },
+      {
+        "mode": "point",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 65
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": -3
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%B4%D1%80%D0%BE%D0%B1%D1%8F%D1%89%D0%B8%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "1c0504489e1f9211680e1152"
+    },
+    "name": "Боевая булава",
+    "category": "bludgeoning",
+    "sort_order": 6,
+    "hands": 2,
+    "handling": "heavy",
+    "weight": 40,
+    "severity": 4,
+    "reach_sticks": 0.25,
+    "attacks": [
+      {
+        "mode": "impact",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 60
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": -3
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%B4%D1%80%D0%BE%D0%B1%D1%8F%D1%89%D0%B8%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "3b6c7cf5eeadef16fedb0f33"
+    },
+    "name": "Древковый молот",
+    "category": "bludgeoning",
+    "sort_order": 7,
+    "hands": 2,
+    "handling": "heavy",
+    "weight": 30,
+    "severity": 3,
+    "reach_sticks": 0.5,
+    "attacks": [
+      {
+        "mode": "impact",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 50
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": -4
+      },
+      {
+        "tag": "attack_roll",
+        "operation": "add",
+        "conditions": [
+          {
+            "stat": "distance_sticks",
+            "operator": "lte",
+            "value": 0.125
+          }
+        ],
+        "value": -2
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%B4%D1%80%D0%BE%D0%B1%D1%8F%D1%89%D0%B8%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "bf0037de199910e84f4f8f1c"
+    },
+    "name": "Лук",
+    "category": "ranged",
+    "sort_order": 0,
+    "hands": 1,
+    "handling": "light",
+    "weight": 10,
+    "severity": null,
+    "reach_sticks": null,
+    "attacks": [],
+    "ammunition": [
+      {
+        "name": "Дешёвая стрела",
+        "range_without_range_penalty_sticks": 6,
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 60
+          }
+        ],
+        "weight": 1
+      },
+      {
+        "name": "Стандартная стрела",
+        "range_without_range_penalty_sticks": 8,
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 90
+          }
+        ],
+        "weight": 1
+      },
+      {
+        "name": "Тяжёлая стрела",
+        "range_without_range_penalty_sticks": 4,
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 125
+          }
+        ],
+        "weight": 4
+      },
+      {
+        "name": "Длинная стрела",
+        "range_without_range_penalty_sticks": 10,
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 100
+          }
+        ],
+        "weight": 2
+      }
+    ],
+    "modifiers": [],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D1%81%D1%82%D1%80%D0%B5%D0%BB%D0%BA%D0%BE%D0%B2%D0%BE%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "986c0b9c346d1cc0d6e80b6b"
+    },
+    "name": "Арбалет",
+    "category": "ranged",
+    "sort_order": 1,
+    "hands": 2,
+    "handling": "light",
+    "weight": 15,
+    "severity": null,
+    "reach_sticks": null,
+    "attacks": [],
+    "ammunition": [
+      {
+        "name": "Дешёвый болт",
+        "range_without_range_penalty_sticks": 10,
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 50
+          }
+        ],
+        "weight": 1
+      },
+      {
+        "name": "Стандартный болт",
+        "range_without_range_penalty_sticks": 12,
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 70
+          }
+        ],
+        "weight": 1
+      },
+      {
+        "name": "Тяжёлый болт",
+        "range_without_range_penalty_sticks": 8,
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 125
+          }
+        ],
+        "weight": 4
+      },
+      {
+        "name": "Длинный болт",
+        "range_without_range_penalty_sticks": 14,
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "5c337c69966169eb3a157801"
+            },
+            "amount": 100
+          }
+        ],
+        "weight": 2
+      }
+    ],
+    "modifiers": [],
+    "properties": {
+      "reload_action_cost": 1
+    },
+    "rich_description": "На перезарядку расходуется действие.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D1%81%D1%82%D1%80%D0%B5%D0%BB%D0%BA%D0%BE%D0%B2%D0%BE%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "6ed423220c8e33e1834d6289"
+    },
+    "name": "Праща",
+    "category": "ranged",
+    "sort_order": 2,
+    "hands": 1,
+    "handling": "light",
+    "weight": 5,
+    "severity": null,
+    "reach_sticks": null,
+    "attacks": [],
+    "ammunition": [
+      {
+        "name": "Простой камень",
+        "range_without_range_penalty_sticks": 5,
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 75
+          }
+        ],
+        "weight": 3
+      },
+      {
+        "name": "Эллипсоидный камень",
+        "range_without_range_penalty_sticks": 8,
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 100
+          }
+        ],
+        "weight": 3
+      },
+      {
+        "name": "Металлическая пуля",
+        "range_without_range_penalty_sticks": 5,
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 150
+          }
+        ],
+        "weight": 8
+      }
+    ],
+    "modifiers": [
+      {
+        "tag": "ranged_attack_roll",
+        "operation": "disadvantage"
+      }
+    ],
+    "properties": {},
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D1%81%D1%82%D1%80%D0%B5%D0%BB%D0%BA%D0%BE%D0%B2%D0%BE%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "13e0f463145ccee42413aa89"
+    },
+    "name": "Кнут",
+    "category": "special",
+    "sort_order": 0,
+    "hands": 1,
+    "handling": null,
+    "weight": 5,
+    "severity": 1,
+    "reach_sticks": 1,
+    "attacks": [
+      {
+        "mode": "blade",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "3242344d43f3899b2706a8d0"
+            },
+            "amount": 30
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [
+      {
+        "tag": "attack_roll",
+        "operation": "add",
+        "conditions": [
+          {
+            "stat": "distance_sticks",
+            "operator": "lte",
+            "value": 0.125
+          }
+        ],
+        "value": -4
+      }
+    ],
+    "properties": {
+      "on_hit": {
+        "status_effect_id": {
+          "$oid": "1888520559397575059f9511"
+        },
+        "kd_types": [
+          "light"
+        ]
+      }
+    },
+    "rich_description": "При попадании по лёгкому КД вызывает болевой шок.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BE%D1%81%D0%BE%D0%B1%D0%BE%D0%B5"
+  },
+  {
+    "_id": {
+      "$oid": "bf481beb2e5ea65d6f40c0bb"
+    },
+    "name": "Болас",
+    "category": "special",
+    "sort_order": 1,
+    "hands": 1,
+    "handling": null,
+    "weight": 15,
+    "severity": 0,
+    "reach_sticks": 8,
+    "attacks": [
+      {
+        "mode": "impact",
+        "damage": [
+          {
+            "damage_type_id": {
+              "$oid": "885e966f45ca2b7b886ed5c6"
+            },
+            "amount": 30
+          }
+        ]
+      }
+    ],
+    "ammunition": [],
+    "modifiers": [],
+    "properties": {},
+    "rich_description": "Лишает цель возможности двигаться и может повалить её.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/%D0%BE%D1%81%D0%BE%D0%B1%D0%BE%D0%B5"
+  }
+]

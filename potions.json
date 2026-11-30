@@ -1,0 +1,314 @@
+[
+  {
+    "_id": {
+      "$oid": "5f8e16f8f3dd861a7f59d24c"
+    },
+    "slug": "health",
+    "name": "Зелье ХП",
+    "sort_order": 0,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "0b04a3803d725009b2f9bb3b"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "e82d110ee06797201ee57cde"
+    },
+    "slug": "magic-bullets",
+    "name": "Зелье магических пуль",
+    "sort_order": 1,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "e24ec45e31c190be771928ad"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "5c127c194eb5ae3665335e23"
+    },
+    "slug": "alertness",
+    "name": "Зелье бодрости",
+    "sort_order": 2,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "ba839851e89106b71479261f"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "337cb9b84db8a1d206e90bc2"
+    },
+    "slug": "antidote",
+    "name": "Противоядие",
+    "sort_order": 3,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "b268b2496fbd3064d9ad220a"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "f14674036ebd2a21e6d856df"
+    },
+    "slug": "strength",
+    "name": "Зелье силы",
+    "sort_order": 4,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "33d4440a2d7884d9997f101d"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "02bb7b14a822b31cec09fcef"
+    },
+    "slug": "dexterity",
+    "name": "Зелье ловкости",
+    "sort_order": 5,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "003823210bf4503525fbb240"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "5dbb83aa057522d4cbe691de"
+    },
+    "slug": "vitality",
+    "name": "Зелье живучести",
+    "sort_order": 6,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "eb7a9a5cd5e418d4290a5b39"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "d253a93423de1bb802567a8b"
+    },
+    "slug": "warmth",
+    "name": "Зелье теплоты",
+    "sort_order": 7,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "4981e9f9604eba121b740c1b"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "6e472d222bdcd2dd13b80b9c"
+    },
+    "slug": "speed",
+    "name": "Зелье скорости",
+    "sort_order": 8,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "1df906092243fd7df49eef94"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "a64590d86a9834e6f8b60c57"
+    },
+    "slug": "courage",
+    "name": "Зелье храбрости",
+    "sort_order": 9,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "bdde984765f89a46cea561c5"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "f9ea1cfae20d225568e24846"
+    },
+    "slug": "sobriety",
+    "name": "Зелье трезвости",
+    "sort_order": 10,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "9e321252652d9fb36bfbb2f5"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  },
+  {
+    "_id": {
+      "$oid": "01e71604d200426eea7d94cd"
+    },
+    "slug": "resilience",
+    "name": "Зелье стойкости",
+    "sort_order": 11,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "6f9e75d454a3016bf408b81f"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.vve19kug56v5"
+  }
+]

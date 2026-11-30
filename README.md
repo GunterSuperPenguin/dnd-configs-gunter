@@ -13,6 +13,17 @@ The seed files use MongoDB Extended JSON v2. Catalogs are arrays of documents, a
 | `traits.json` | `traits` |
 | `bonus.json` | `bonuses` |
 | `levels.json` | `levels` |
+| `buffs.json` | `buffs` |
+| `armor-types.json` | `armor_types` |
+| `weapons.json` | `weapons` |
+| `armor.json` | `armor` |
+| `shields.json` | `shields` |
+| `catalysts.json` | `catalysts` |
+| `auxiliary-equipment.json` | `auxiliary_equipment` |
+| `alchemy-abilities.json` | `alchemy_abilities` |
+| `potions.json` | `potions` |
+| `ointments.json` | `ointments` |
+| `crystals.json` | `crystals` |
 | `urls.json` | `rules_links` |
 | `../rpg-tools/character/main.json` | `characters` |
 
@@ -31,6 +42,17 @@ From this directory, set `RPG_MONGODB_URI` to the target connection string, incl
   mongoimport --uri "$RPG_MONGODB_URI" --collection traits --file traits.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection bonuses --file bonus.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection levels --file levels.json --jsonArray --stopOnError
+  mongoimport --uri "$RPG_MONGODB_URI" --collection buffs --file buffs.json --jsonArray --stopOnError
+  mongoimport --uri "$RPG_MONGODB_URI" --collection armor_types --file armor-types.json --jsonArray --stopOnError
+  mongoimport --uri "$RPG_MONGODB_URI" --collection weapons --file weapons.json --jsonArray --stopOnError
+  mongoimport --uri "$RPG_MONGODB_URI" --collection armor --file armor.json --jsonArray --stopOnError
+  mongoimport --uri "$RPG_MONGODB_URI" --collection shields --file shields.json --jsonArray --stopOnError
+  mongoimport --uri "$RPG_MONGODB_URI" --collection catalysts --file catalysts.json --jsonArray --stopOnError
+  mongoimport --uri "$RPG_MONGODB_URI" --collection auxiliary_equipment --file auxiliary-equipment.json --jsonArray --stopOnError
+  mongoimport --uri "$RPG_MONGODB_URI" --collection alchemy_abilities --file alchemy-abilities.json --jsonArray --stopOnError
+  mongoimport --uri "$RPG_MONGODB_URI" --collection potions --file potions.json --jsonArray --stopOnError
+  mongoimport --uri "$RPG_MONGODB_URI" --collection ointments --file ointments.json --jsonArray --stopOnError
+  mongoimport --uri "$RPG_MONGODB_URI" --collection crystals --file crystals.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection rules_links --file urls.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection characters --file ../rpg-tools/character/main.json --stopOnError
 )
@@ -40,6 +62,16 @@ From this directory, set `RPG_MONGODB_URI` to the target connection string, incl
 
 ## Schema notes
 
+- Shield roll modifiers use shared buff tags. `successful_block_previous_action` means that the attack bonus applies to the action immediately after a successful block. [Shield rules](https://sites.google.com/view/dnd-by-g0tcha/главная-страница/снаряжение/щиты)
+- Catalyst `efficiency_multiplier` uses 1 as the baseline. A magical class can use one active catalyst at a time across all catalyst types. Jewelry uses `weight_range` because the weight varies by piece. [Catalyst rules](https://sites.google.com/view/dnd-by-g0tcha/главная-страница/снаряжение/катализаторы)
+- Equipped backpacks and belts use a single shared quality rank. Backpack `weight` modifiers change carrying capacity. Apply the carried-item `weight_reduction` divisor once, respecting its armor scope. With two or more backpacks, the belt count is capped at one. Each belt slot takes a tiny item weighing up to 20 units. The first two item uses from a belt can be bonus actions. [Auxiliary equipment rules](https://sites.google.com/view/dnd-by-g0tcha/главная-страница/снаряжение/вспомогательное)
+- Damage-triggered statuses use `status_effect.effect_id` to reference `effects._id`. `per_damage` awards levels for complete damage increments, and `damage_thresholds` picks the highest threshold reached. `damage_scope` identifies rules that use one hit or the action total. `application_check`, `accumulation_check`, and `escalation_check` distinguish initial application from stacking or worsening an active effect. `effect_level` in a threshold formula is the status level used for that check. [Damage and status rules](https://sites.google.com/view/dnd-by-g0tcha/главная-страница/виды-урона)
+- `additional_status_effect_ids` points to shared `effects` entries with their own triggers. Evaluate a shared trigger once per qualifying event even if several damage types point to it. Pain shock uses this route. Madness, fatigue, poisoning, fear, and stagger have their own application conditions in `Effects.json`. [Status effects](https://sites.google.com/view/dnd-by-g0tcha/главная-страница/виды-урона/статус-эффекты)
+- A bleeding level’s `hp_loss_per_turn` is subtracted directly from HP while that level is active, starting at `first_hp_loss_timing`. Hunger uses the selected rank’s roll and attribute modifiers. Satiety lasts `duration_minutes`, and severe and extreme hunger multiply movement by `movement_multiplier`.
+- Potion and ointment `ability_ids` resolve to `alchemy_abilities._id`. Ability effects reference shared buff tags, damage types, and cataloged statuses where applicable. `quality_multipliers[N - 1]` gives the multiplier for quality rank `N`. A crystal with `unlimited_capacity: true` has a null numeric capacity. [Alchemy rules](https://sites.google.com/view/dnd-by-g0tcha/главная-страница/крафтинг/алхимия-и-ковка/зелья-смазки-и-кристаллы)
+- Equipment and armor-type `modifiers[].tag` resolve to `buffs.slug`. A signed `add` value represents a bonus or penalty. A `stat` targets one named attribute or skill, and `stat_choices` allows the player to select one. All modifier `conditions` must match. `distance_sticks` measures attack distance, `blocked_last_turn` records a successful block on the preceding turn, and `visor_raised` records the current visor position. A `set` modifier forces the final value of its target roll.
+- Armor `armor_type_id` refers to `armor_types._id`. For layered armor, use the highest equipped type rank for class modifiers. A null `armor_type_id` marks unclassified equipment. `kd_type` gives the protection grade of the item. Apply the slashing conversion once, using the matching rule in either the armor-type or damage-type catalog. [Armor rules](https://sites.google.com/view/dnd-by-g0tcha/главная-страница/снаряжение/броня)
+- Weapon attack modes carry typed damage components. Ranged weapons carry ammunition profiles with damage, weight, and range. Ammunition range represents the distance before a range penalty. Other weapon conditions can still affect the roll. [Weapon rules](https://sites.google.com/view/dnd-by-g0tcha/главная-страница/снаряжение/оружие)
 - Each level grants the listed rewards when reached. Spend `class_points` to increase class rank. Each `trait_choices` entry grants its `count` from any of its allowed `categories`. Common traits use the catalog key `general`. Level 19 permits a `legendary` choice, and the current catalog contains entries through `epic`. The `unlocks_development_level` field records any new development tier.
 - `rounding_rules.default_mode` selects an integer code from `modes`. `normal` (0) rounds to nearest with ties away from zero, `round_down` (1) rounds toward negative infinity, and `round_up` (2) rounds toward positive infinity.
 - Trait categories are `origin`, `general`, `rare`, and `epic`. `sort_order` follows the source page within each category. Each trait links to its original entry. Origin traits describe starting equipment and familiarity at level 1. The GM may set exceptions or restrictions. [Origin traits](https://sites.google.com/view/dnd-by-g0tcha/главная-страница/создание-персонажа/черты/черты-происхождения?authuser=0)

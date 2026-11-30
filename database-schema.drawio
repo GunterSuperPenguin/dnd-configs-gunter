@@ -1,13 +1,13 @@
 <mxfile host="app.diagrams.net">
   <diagram id="gunter-mongodb-schema" name="MongoDB schema">
-    <mxGraphModel dx="1640" dy="1120" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1640" pageHeight="1110" background="#f6f8fc" math="0" shadow="0">
+    <mxGraphModel dx="1640" dy="2050" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1640" pageHeight="2050" background="#f6f8fc" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="title" value="Gunter MongoDB schema" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=35;fontColor=#1c2a42;fontStyle=1;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="1">
           <mxGeometry x="46" y="27" width="720" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="subtitle" value="9 collections  •  329 seed documents" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="1">
+        <mxCell id="subtitle" value="22 collections  •  510 seed documents" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="1">
           <mxGeometry x="48" y="77" width="720" height="22" as="geometry" />
         </mxCell>
         <mxCell id="reference-legend" parent="1" edge="1" style="strokeWidth=1.65;strokeColor=#40628b;dashed=0;dashPattern=5 4;endArrow=block;endFill=1;endSize=7;">
@@ -244,6 +244,564 @@
         <mxCell id="traits-kind-5" value="md" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="traits">
           <mxGeometry x="377" y="211" width="44" height="24" as="geometry" />
         </mxCell>
+        <mxCell id="bonuses" value="" style="swimlane;startSize=62;horizontal=1;rounded=1;absoluteArcSize=1;arcSize=12;collapsible=0;html=0;fillColor=#e7f4ed;swimlaneFillColor=#ffffff;strokeColor=#c6dfd1;strokeWidth=1.25;swimlaneLine=1;separatorColor=none;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="585" y="1046" width="437" height="171" as="geometry" />
+        </mxCell>
+        <mxCell id="bonuses-heading" value="bonuses" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#1c2a42;fontStyle=1;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="bonuses">
+          <mxGeometry x="16" y="10" width="322" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="bonuses-source" value="bonus.json" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="bonuses">
+          <mxGeometry x="16" y="39" width="405" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="bonuses-count" value="9 docs" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="bonuses">
+          <mxGeometry x="335" y="13" width="86" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="bonuses-key-0" value="_id" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="bonuses">
+          <mxGeometry x="16" y="67" width="235" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="bonuses-kind-0" value="ObjectId" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="bonuses">
+          <mxGeometry x="251" y="67" width="170" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="bonuses-key-1" value="stat, name" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="bonuses">
+          <mxGeometry x="16" y="91" width="235" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="bonuses-kind-1" value="string" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="bonuses">
+          <mxGeometry x="251" y="91" width="170" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="bonuses-key-2" value="rich_description" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="bonuses">
+          <mxGeometry x="16" y="115" width="235" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="bonuses-kind-2" value="md" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="bonuses">
+          <mxGeometry x="251" y="115" width="170" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="bonuses-key-3" value="rules[]" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="bonuses">
+          <mxGeometry x="16" y="139" width="235" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="bonuses-kind-3" value="tags + effects + md" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="bonuses">
+          <mxGeometry x="251" y="139" width="170" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="levels" value="" style="swimlane;startSize=62;horizontal=1;rounded=1;absoluteArcSize=1;arcSize=12;collapsible=0;html=0;fillColor=#e7f4ed;swimlaneFillColor=#ffffff;strokeColor=#c6dfd1;strokeWidth=1.25;swimlaneLine=1;separatorColor=none;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="46" y="1090" width="437" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="levels-heading" value="levels" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#1c2a42;fontStyle=1;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="levels">
+          <mxGeometry x="16" y="10" width="322" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="levels-source" value="levels.json" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="levels">
+          <mxGeometry x="16" y="39" width="405" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="levels-count" value="20 docs" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="levels">
+          <mxGeometry x="335" y="13" width="86" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="levels-key-0" value="_id" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="levels">
+          <mxGeometry x="16" y="67" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="levels-kind-0" value="ObjectId" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="levels">
+          <mxGeometry x="356" y="67" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="levels-key-1" value="level" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="levels">
+          <mxGeometry x="16" y="91" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="levels-kind-1" value="int" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="levels">
+          <mxGeometry x="356" y="91" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="levels-key-2" value="stat_points, class_points, ability_points" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="levels">
+          <mxGeometry x="16" y="115" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="levels-kind-2" value="int" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="levels">
+          <mxGeometry x="356" y="115" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="levels-key-3" value="trait_choices[]" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="levels">
+          <mxGeometry x="16" y="139" width="273" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="levels-kind-3" value="count + categories[]" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="levels">
+          <mxGeometry x="289" y="139" width="132" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="levels-key-4" value="unlocks_development_level" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="levels">
+          <mxGeometry x="16" y="163" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="levels-kind-4" value="int?" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="levels">
+          <mxGeometry x="356" y="163" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="buffs" value="" style="swimlane;startSize=62;horizontal=1;rounded=1;absoluteArcSize=1;arcSize=12;collapsible=0;html=0;fillColor=#e7f4ed;swimlaneFillColor=#ffffff;strokeColor=#c6dfd1;strokeWidth=1.25;swimlaneLine=1;separatorColor=none;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="46" y="1325" width="437" height="171" as="geometry" />
+        </mxCell>
+        <mxCell id="buffs-heading" value="buffs" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#1c2a42;fontStyle=1;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="buffs">
+          <mxGeometry x="16" y="10" width="322" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="buffs-source" value="buffs.json" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="buffs">
+          <mxGeometry x="16" y="39" width="405" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="buffs-count" value="18 docs" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="buffs">
+          <mxGeometry x="335" y="13" width="86" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="buffs-key-0" value="_id" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="buffs">
+          <mxGeometry x="16" y="67" width="339" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="buffs-kind-0" value="ObjectId" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="buffs">
+          <mxGeometry x="355" y="67" width="66" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="buffs-key-1" value="slug, name, target" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="buffs">
+          <mxGeometry x="16" y="91" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="buffs-kind-1" value="string" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="buffs">
+          <mxGeometry x="356" y="91" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="buffs-key-2" value="operations[]" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="buffs">
+          <mxGeometry x="16" y="115" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="buffs-kind-2" value="string" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="buffs">
+          <mxGeometry x="356" y="115" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="buffs-key-3" value="allowed_stats[]" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="buffs">
+          <mxGeometry x="16" y="139" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="buffs-kind-3" value="string?" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="buffs">
+          <mxGeometry x="356" y="139" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor_types" value="" style="swimlane;startSize=62;horizontal=1;rounded=1;absoluteArcSize=1;arcSize=12;collapsible=0;html=0;fillColor=#e7f4ed;swimlaneFillColor=#ffffff;strokeColor=#c6dfd1;strokeWidth=1.25;swimlaneLine=1;separatorColor=none;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="585" y="1325" width="437" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="armor_types-heading" value="armor_types" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#1c2a42;fontStyle=1;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor_types">
+          <mxGeometry x="16" y="10" width="322" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="armor_types-source" value="armor-types.json" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor_types">
+          <mxGeometry x="16" y="39" width="405" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="armor_types-count" value="3 docs" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor_types">
+          <mxGeometry x="335" y="13" width="86" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="armor_types-key-0" value="_id" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor_types">
+          <mxGeometry x="16" y="67" width="339" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor_types-kind-0" value="ObjectId" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor_types">
+          <mxGeometry x="355" y="67" width="66" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor_types-key-1" value="slug, name" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor_types">
+          <mxGeometry x="16" y="91" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor_types-kind-1" value="string" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor_types">
+          <mxGeometry x="356" y="91" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor_types-key-2" value="rank" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor_types">
+          <mxGeometry x="16" y="115" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor_types-kind-2" value="int" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor_types">
+          <mxGeometry x="356" y="115" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor_types-key-3" value="modifiers[].tag" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor_types">
+          <mxGeometry x="16" y="139" width="325" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor_types-kind-3" value="buffs.slug" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor_types">
+          <mxGeometry x="341" y="139" width="80" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor_types-key-4" value="damage_rules" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor_types">
+          <mxGeometry x="16" y="163" width="220" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor_types-kind-4" value="multipliers + conversions" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor_types">
+          <mxGeometry x="236" y="163" width="185" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor" value="" style="swimlane;startSize=62;horizontal=1;rounded=1;absoluteArcSize=1;arcSize=12;collapsible=0;html=0;fillColor=#e7f4ed;swimlaneFillColor=#ffffff;strokeColor=#c6dfd1;strokeWidth=1.25;swimlaneLine=1;separatorColor=none;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="1325" width="437" height="219" as="geometry" />
+        </mxCell>
+        <mxCell id="armor-heading" value="armor" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#1c2a42;fontStyle=1;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor">
+          <mxGeometry x="16" y="10" width="322" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="armor-source" value="armor.json" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor">
+          <mxGeometry x="16" y="39" width="405" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="armor-count" value="25 docs" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor">
+          <mxGeometry x="335" y="13" width="86" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="armor-key-0" value="_id" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor">
+          <mxGeometry x="16" y="67" width="339" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor-kind-0" value="ObjectId" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor">
+          <mxGeometry x="355" y="67" width="66" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor-key-1" value="armor_type_id" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor">
+          <mxGeometry x="16" y="91" width="283" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor-kind-1" value="armor_types._id?" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor">
+          <mxGeometry x="299" y="91" width="122" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor-key-2" value="name, coverage, kd_type" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor">
+          <mxGeometry x="16" y="115" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor-kind-2" value="string" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor">
+          <mxGeometry x="356" y="115" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor-key-3" value="kd, weight" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor">
+          <mxGeometry x="16" y="139" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor-kind-3" value="number" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor">
+          <mxGeometry x="356" y="139" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor-key-4" value="modifiers[].tag" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor">
+          <mxGeometry x="16" y="163" width="325" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor-kind-4" value="buffs.slug" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor">
+          <mxGeometry x="341" y="163" width="80" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor-key-5" value="layering" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor">
+          <mxGeometry x="16" y="187" width="332" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="armor-kind-5" value="document?" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="armor">
+          <mxGeometry x="348" y="187" width="73" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="weapons" value="" style="swimlane;startSize=62;horizontal=1;rounded=1;absoluteArcSize=1;arcSize=12;collapsible=0;html=0;fillColor=#e7f4ed;swimlaneFillColor=#ffffff;strokeColor=#c6dfd1;strokeWidth=1.25;swimlaneLine=1;separatorColor=none;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="1040" width="437" height="219" as="geometry" />
+        </mxCell>
+        <mxCell id="weapons-heading" value="weapons" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#1c2a42;fontStyle=1;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="weapons">
+          <mxGeometry x="16" y="10" width="322" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="weapons-source" value="weapons.json" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="weapons">
+          <mxGeometry x="16" y="39" width="405" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="weapons-count" value="38 docs" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="weapons">
+          <mxGeometry x="335" y="13" width="86" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="weapons-key-0" value="_id" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="weapons">
+          <mxGeometry x="16" y="67" width="339" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="weapons-kind-0" value="ObjectId" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="weapons">
+          <mxGeometry x="355" y="67" width="66" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="weapons-key-1" value="name, category" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="weapons">
+          <mxGeometry x="16" y="91" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="weapons-kind-1" value="string" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="weapons">
+          <mxGeometry x="356" y="91" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="weapons-key-2" value="hands, weight, reach_sticks" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="weapons">
+          <mxGeometry x="16" y="115" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="weapons-kind-2" value="number" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="weapons">
+          <mxGeometry x="356" y="115" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="weapons-key-3" value="attacks[], ammunition[]" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="weapons">
+          <mxGeometry x="16" y="139" width="332" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="weapons-kind-3" value="documents" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="weapons">
+          <mxGeometry x="348" y="139" width="73" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="weapons-key-4" value="modifiers[].tag" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="weapons">
+          <mxGeometry x="16" y="163" width="325" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="weapons-kind-4" value="buffs.slug" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="weapons">
+          <mxGeometry x="341" y="163" width="80" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="weapons-key-5" value="properties" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="weapons">
+          <mxGeometry x="16" y="187" width="339" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="weapons-kind-5" value="document" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="weapons">
+          <mxGeometry x="355" y="187" width="66" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="potions" value="" style="swimlane;startSize=62;horizontal=1;rounded=1;absoluteArcSize=1;arcSize=12;collapsible=0;html=0;fillColor=#e7f4ed;swimlaneFillColor=#ffffff;strokeColor=#c6dfd1;strokeWidth=1.25;swimlaneLine=1;separatorColor=none;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="46" y="1580" width="365" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="potions-heading" value="potions" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#1c2a42;fontStyle=1;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="potions">
+          <mxGeometry x="16" y="10" width="250" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="potions-source" value="potions.json" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="potions">
+          <mxGeometry x="16" y="39" width="333" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="potions-count" value="12 docs" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="potions">
+          <mxGeometry x="263" y="13" width="86" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="potions-key-0" value="_id" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="potions">
+          <mxGeometry x="16" y="67" width="267" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="potions-kind-0" value="ObjectId" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="potions">
+          <mxGeometry x="283" y="67" width="66" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="potions-key-1" value="slug, name" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="potions">
+          <mxGeometry x="16" y="91" width="281" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="potions-kind-1" value="string" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="potions">
+          <mxGeometry x="297" y="91" width="52" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="potions-key-2" value="weight, volume_liters" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="potions">
+          <mxGeometry x="16" y="115" width="281" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="potions-kind-2" value="number" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="potions">
+          <mxGeometry x="297" y="115" width="52" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="potions-key-3" value="ability_ids[]" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="potions">
+          <mxGeometry x="16" y="139" width="204" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="potions-kind-3" value="alchemy_abilities" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="potions">
+          <mxGeometry x="220" y="139" width="129" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="potions-key-4" value="quality_multipliers[]" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="potions">
+          <mxGeometry x="16" y="163" width="281" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="potions-kind-4" value="number" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="potions">
+          <mxGeometry x="297" y="163" width="52" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ointments" value="" style="swimlane;startSize=62;horizontal=1;rounded=1;absoluteArcSize=1;arcSize=12;collapsible=0;html=0;fillColor=#e7f4ed;swimlaneFillColor=#ffffff;strokeColor=#c6dfd1;strokeWidth=1.25;swimlaneLine=1;separatorColor=none;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="440" y="1580" width="365" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="ointments-heading" value="ointments" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#1c2a42;fontStyle=1;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="ointments">
+          <mxGeometry x="16" y="10" width="250" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ointments-source" value="ointments.json" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="ointments">
+          <mxGeometry x="16" y="39" width="333" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="ointments-count" value="7 docs" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="ointments">
+          <mxGeometry x="263" y="13" width="86" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ointments-key-0" value="_id" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="ointments">
+          <mxGeometry x="16" y="67" width="267" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ointments-kind-0" value="ObjectId" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="ointments">
+          <mxGeometry x="283" y="67" width="66" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ointments-key-1" value="slug, name" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="ointments">
+          <mxGeometry x="16" y="91" width="281" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ointments-kind-1" value="string" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="ointments">
+          <mxGeometry x="297" y="91" width="52" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ointments-key-2" value="weight, volume_liters" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="ointments">
+          <mxGeometry x="16" y="115" width="281" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ointments-kind-2" value="number" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="ointments">
+          <mxGeometry x="297" y="115" width="52" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ointments-key-3" value="ability_ids[]" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="ointments">
+          <mxGeometry x="16" y="139" width="204" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ointments-kind-3" value="alchemy_abilities" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="ointments">
+          <mxGeometry x="220" y="139" width="129" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ointments-key-4" value="quality_multipliers[]" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="ointments">
+          <mxGeometry x="16" y="163" width="281" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ointments-kind-4" value="number" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="ointments">
+          <mxGeometry x="297" y="163" width="52" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="alchemy_abilities" value="" style="swimlane;startSize=62;horizontal=1;rounded=1;absoluteArcSize=1;arcSize=12;collapsible=0;html=0;fillColor=#e7f4ed;swimlaneFillColor=#ffffff;strokeColor=#c6dfd1;strokeWidth=1.25;swimlaneLine=1;separatorColor=none;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="834" y="1580" width="365" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="alchemy_abilities-heading" value="alchemy_abilities" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#1c2a42;fontStyle=1;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="alchemy_abilities">
+          <mxGeometry x="16" y="10" width="250" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="alchemy_abilities-source" value="alchemy-abilities.json" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="alchemy_abilities">
+          <mxGeometry x="16" y="39" width="333" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="alchemy_abilities-count" value="19 docs" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="alchemy_abilities">
+          <mxGeometry x="263" y="13" width="86" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="alchemy_abilities-key-0" value="_id" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="alchemy_abilities">
+          <mxGeometry x="16" y="67" width="267" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="alchemy_abilities-kind-0" value="ObjectId" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="alchemy_abilities">
+          <mxGeometry x="283" y="67" width="66" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="alchemy_abilities-key-1" value="slug, name, trigger" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="alchemy_abilities">
+          <mxGeometry x="16" y="91" width="281" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="alchemy_abilities-kind-1" value="string" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="alchemy_abilities">
+          <mxGeometry x="297" y="91" width="52" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="alchemy_abilities-key-2" value="duration" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="alchemy_abilities">
+          <mxGeometry x="16" y="115" width="260" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="alchemy_abilities-kind-2" value="document?" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="alchemy_abilities">
+          <mxGeometry x="276" y="115" width="73" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="alchemy_abilities-key-3" value="effects[]" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="alchemy_abilities">
+          <mxGeometry x="16" y="139" width="260" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="alchemy_abilities-kind-3" value="documents" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="alchemy_abilities">
+          <mxGeometry x="276" y="139" width="73" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="alchemy_abilities-key-4" value="rich_description" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="alchemy_abilities">
+          <mxGeometry x="16" y="163" width="283" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="alchemy_abilities-kind-4" value="md" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="alchemy_abilities">
+          <mxGeometry x="299" y="163" width="50" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="crystals" value="" style="swimlane;startSize=62;horizontal=1;rounded=1;absoluteArcSize=1;arcSize=12;collapsible=0;html=0;fillColor=#e7f4ed;swimlaneFillColor=#ffffff;strokeColor=#c6dfd1;strokeWidth=1.25;swimlaneLine=1;separatorColor=none;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1228" y="1580" width="365" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="crystals-heading" value="crystals" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#1c2a42;fontStyle=1;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="crystals">
+          <mxGeometry x="16" y="10" width="250" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="crystals-source" value="crystals.json" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="crystals">
+          <mxGeometry x="16" y="39" width="333" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="crystals-count" value="5 docs" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="crystals">
+          <mxGeometry x="263" y="13" width="86" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="crystals-key-0" value="_id" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="crystals">
+          <mxGeometry x="16" y="67" width="267" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="crystals-kind-0" value="ObjectId" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="crystals">
+          <mxGeometry x="283" y="67" width="66" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="crystals-key-1" value="slug, name" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="crystals">
+          <mxGeometry x="16" y="91" width="281" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="crystals-kind-1" value="string" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="crystals">
+          <mxGeometry x="297" y="91" width="52" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="crystals-key-2" value="weight, capacity_magic_bullets" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="crystals">
+          <mxGeometry x="16" y="115" width="274" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="crystals-kind-2" value="number?" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="crystals">
+          <mxGeometry x="290" y="115" width="59" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="crystals-key-3" value="unlimited_capacity" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="crystals">
+          <mxGeometry x="16" y="139" width="274" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="crystals-kind-3" value="boolean" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="crystals">
+          <mxGeometry x="290" y="139" width="59" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="crystals-key-4" value="quality_multipliers[]" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="crystals">
+          <mxGeometry x="16" y="163" width="281" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="crystals-kind-4" value="number" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="crystals">
+          <mxGeometry x="297" y="163" width="52" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="shields" value="" style="swimlane;startSize=62;horizontal=1;rounded=1;absoluteArcSize=1;arcSize=12;collapsible=0;html=0;fillColor=#e7f4ed;swimlaneFillColor=#ffffff;strokeColor=#c6dfd1;strokeWidth=1.25;swimlaneLine=1;separatorColor=none;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="46" y="1810" width="437" height="219" as="geometry" />
+        </mxCell>
+        <mxCell id="shields-heading" value="shields" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#1c2a42;fontStyle=1;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="shields">
+          <mxGeometry x="16" y="10" width="322" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="shields-source" value="shields.json" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="shields">
+          <mxGeometry x="16" y="39" width="405" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="shields-count" value="6 docs" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="shields">
+          <mxGeometry x="335" y="13" width="86" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="shields-key-0" value="_id" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="shields">
+          <mxGeometry x="16" y="67" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="shields-kind-0" value="ObjectId" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="shields">
+          <mxGeometry x="356" y="67" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="shields-key-1" value="slug, name, material" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="shields">
+          <mxGeometry x="16" y="91" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="shields-kind-1" value="string" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="shields">
+          <mxGeometry x="356" y="91" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="shields-key-2" value="mount, hands, handling" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="shields">
+          <mxGeometry x="16" y="115" width="313" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="shields-kind-2" value="string / int?" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="shields">
+          <mxGeometry x="329" y="115" width="92" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="shields-key-3" value="kd, weight, severity" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="shields">
+          <mxGeometry x="16" y="139" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="shields-kind-3" value="int" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="shields">
+          <mxGeometry x="356" y="139" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="shields-key-4" value="modifiers[].tag" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="shields">
+          <mxGeometry x="16" y="163" width="332" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="shields-kind-4" value="buffs.slug" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="shields">
+          <mxGeometry x="348" y="163" width="73" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="shields-key-5" value="deploy_as_cover" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="shields">
+          <mxGeometry x="16" y="187" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="shields-kind-5" value="boolean" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="shields">
+          <mxGeometry x="356" y="187" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="catalysts" value="" style="swimlane;startSize=62;horizontal=1;rounded=1;absoluteArcSize=1;arcSize=12;collapsible=0;html=0;fillColor=#e7f4ed;swimlaneFillColor=#ffffff;strokeColor=#c6dfd1;strokeWidth=1.25;swimlaneLine=1;separatorColor=none;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="585" y="1810" width="437" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="catalysts-heading" value="catalysts" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#1c2a42;fontStyle=1;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="catalysts">
+          <mxGeometry x="16" y="10" width="322" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="catalysts-source" value="catalysts.json" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="catalysts">
+          <mxGeometry x="16" y="39" width="405" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="catalysts-count" value="3 docs" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="catalysts">
+          <mxGeometry x="335" y="13" width="86" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="catalysts-key-0" value="_id" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="catalysts">
+          <mxGeometry x="16" y="67" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="catalysts-kind-0" value="ObjectId" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="catalysts">
+          <mxGeometry x="356" y="67" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="catalysts-key-1" value="slug, name" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="catalysts">
+          <mxGeometry x="16" y="91" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="catalysts-kind-1" value="string" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="catalysts">
+          <mxGeometry x="356" y="91" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="catalysts-key-2" value="hands, weight, efficiency_multiplier" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="catalysts">
+          <mxGeometry x="16" y="115" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="catalysts-kind-2" value="number" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="catalysts">
+          <mxGeometry x="356" y="115" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="catalysts-key-3" value="weight_range" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="catalysts">
+          <mxGeometry x="16" y="139" width="332" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="catalysts-kind-3" value="min + max?" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="catalysts">
+          <mxGeometry x="348" y="139" width="73" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="catalysts-key-4" value="equip_rules, properties" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="catalysts">
+          <mxGeometry x="16" y="163" width="339" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="catalysts-kind-4" value="documents" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="catalysts">
+          <mxGeometry x="355" y="163" width="66" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="auxiliary_equipment" value="" style="swimlane;startSize=62;horizontal=1;rounded=1;absoluteArcSize=1;arcSize=12;collapsible=0;html=0;fillColor=#e7f4ed;swimlaneFillColor=#ffffff;strokeColor=#c6dfd1;strokeWidth=1.25;swimlaneLine=1;separatorColor=none;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="1810" width="437" height="219" as="geometry" />
+        </mxCell>
+        <mxCell id="auxiliary_equipment-heading" value="auxiliary_equipment" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#1c2a42;fontStyle=1;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="auxiliary_equipment">
+          <mxGeometry x="16" y="10" width="322" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="auxiliary_equipment-source" value="auxiliary-equipment.json" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="auxiliary_equipment">
+          <mxGeometry x="16" y="39" width="405" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="auxiliary_equipment-count" value="12 docs" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="auxiliary_equipment">
+          <mxGeometry x="335" y="13" width="86" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="auxiliary_equipment-key-0" value="_id" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="auxiliary_equipment">
+          <mxGeometry x="16" y="67" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="auxiliary_equipment-kind-0" value="ObjectId" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="auxiliary_equipment">
+          <mxGeometry x="356" y="67" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="auxiliary_equipment-key-1" value="slug, name, category" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="auxiliary_equipment">
+          <mxGeometry x="16" y="91" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="auxiliary_equipment-kind-1" value="string" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="auxiliary_equipment">
+          <mxGeometry x="356" y="91" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="auxiliary_equipment-key-2" value="quality, max_quantity" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="auxiliary_equipment">
+          <mxGeometry x="16" y="115" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="auxiliary_equipment-kind-2" value="int" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="auxiliary_equipment">
+          <mxGeometry x="356" y="115" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="auxiliary_equipment-key-3" value="equip_rules, weight_reduction" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="auxiliary_equipment">
+          <mxGeometry x="16" y="139" width="339" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="auxiliary_equipment-kind-3" value="documents" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="auxiliary_equipment">
+          <mxGeometry x="355" y="139" width="66" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="auxiliary_equipment-key-4" value="modifiers[].tag" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="auxiliary_equipment">
+          <mxGeometry x="16" y="163" width="332" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="auxiliary_equipment-kind-4" value="buffs.slug" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="auxiliary_equipment">
+          <mxGeometry x="348" y="163" width="73" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="auxiliary_equipment-key-5" value="belt_slots, bonus_action_uses" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="auxiliary_equipment">
+          <mxGeometry x="16" y="187" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="auxiliary_equipment-kind-5" value="int?" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="auxiliary_equipment">
+          <mxGeometry x="356" y="187" width="65" height="24" as="geometry" />
+        </mxCell>
         <mxCell id="rules_links" value="" style="swimlane;startSize=62;horizontal=1;rounded=1;absoluteArcSize=1;arcSize=12;collapsible=0;html=0;fillColor=#edf0f6;swimlaneFillColor=#ffffff;strokeColor=#d3dbe7;strokeWidth=1.25;swimlaneLine=1;separatorColor=none;shadow=0;" vertex="1" parent="1">
           <mxGeometry x="46" y="944" width="375" height="123" as="geometry" />
         </mxCell>
@@ -404,70 +962,76 @@
           <mxGeometry x="299" y="67" width="60" height="24" as="geometry" />
         </mxCell>
         <mxCell id="races-key-1" value="slug, name" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="16" y="91" width="296" height="24" as="geometry" />
+          <mxGeometry x="16" y="91" width="296" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-kind-1" value="string" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="312" y="91" width="47" height="24" as="geometry" />
+          <mxGeometry x="312" y="91" width="47" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-key-2" value="sort_order, skill_point_bonus" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="16" y="115" width="299" height="24" as="geometry" />
+          <mxGeometry x="16" y="113" width="299" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-kind-2" value="int" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="315" y="115" width="44" height="24" as="geometry" />
+          <mxGeometry x="315" y="113" width="44" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-key-3" value="kd_bonus, carry_weight_bonus" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="16" y="139" width="299" height="24" as="geometry" />
+          <mxGeometry x="16" y="135" width="299" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-kind-3" value="int" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="315" y="139" width="44" height="24" as="geometry" />
+          <mxGeometry x="315" y="135" width="44" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-key-4" value="base_stick_length" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="16" y="163" width="296" height="24" as="geometry" />
+          <mxGeometry x="16" y="157" width="296" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-kind-4" value="number" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="312" y="163" width="47" height="24" as="geometry" />
+          <mxGeometry x="312" y="157" width="47" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-key-5" value="stick_length_multiplier" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="16" y="187" width="296" height="24" as="geometry" />
+          <mxGeometry x="16" y="179" width="296" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-kind-5" value="number" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="312" y="187" width="47" height="24" as="geometry" />
+          <mxGeometry x="312" y="179" width="47" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-key-6" value="carry_weight_multiplier" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="16" y="211" width="296" height="24" as="geometry" />
+          <mxGeometry x="16" y="201" width="296" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-kind-6" value="number" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="312" y="211" width="47" height="24" as="geometry" />
+          <mxGeometry x="312" y="201" width="47" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-key-7" value="magic_damage_multiplier" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="16" y="235" width="296" height="24" as="geometry" />
+          <mxGeometry x="16" y="223" width="296" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-kind-7" value="number" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="312" y="235" width="47" height="24" as="geometry" />
+          <mxGeometry x="312" y="223" width="47" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-key-8" value="physical_damage_multiplier" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="16" y="259" width="296" height="24" as="geometry" />
+          <mxGeometry x="16" y="245" width="296" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-kind-8" value="number" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="312" y="259" width="47" height="24" as="geometry" />
+          <mxGeometry x="312" y="245" width="47" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-key-9" value="stat_modifiers" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="16" y="283" width="299" height="24" as="geometry" />
+          <mxGeometry x="16" y="267" width="299" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-kind-9" value="map" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="315" y="283" width="44" height="24" as="geometry" />
+          <mxGeometry x="315" y="267" width="44" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-key-10" value="abilities[], spells[]" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="16" y="307" width="277" height="24" as="geometry" />
+          <mxGeometry x="16" y="289" width="277" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-kind-10" value="documents" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="293" y="307" width="66" height="24" as="geometry" />
+          <mxGeometry x="293" y="289" width="66" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-key-11" value="source_url" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="16" y="331" width="296" height="24" as="geometry" />
+          <mxGeometry x="16" y="311" width="296" height="22" as="geometry" />
         </mxCell>
         <mxCell id="races-kind-11" value="string" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
-          <mxGeometry x="312" y="331" width="47" height="24" as="geometry" />
+          <mxGeometry x="312" y="311" width="47" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="races-key-12" value="counteraction, actions" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
+          <mxGeometry x="16" y="333" width="299" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="races-kind-12" value="int" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="races">
+          <mxGeometry x="315" y="333" width="44" height="22" as="geometry" />
         </mxCell>
         <mxCell id="effects" value="" style="swimlane;startSize=62;horizontal=1;rounded=1;absoluteArcSize=1;arcSize=12;collapsible=0;html=0;fillColor=#fcf0e4;swimlaneFillColor=#ffffff;strokeColor=#ecdbc6;strokeWidth=1.25;swimlaneLine=1;separatorColor=none;shadow=0;" vertex="1" parent="1">
           <mxGeometry x="1185" y="510" width="375" height="192" as="geometry" />
@@ -478,7 +1042,7 @@
         <mxCell id="effects-source" value="Effects.json" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="effects">
           <mxGeometry x="16" y="39" width="343" height="14" as="geometry" />
         </mxCell>
-        <mxCell id="effects-count" value="12 docs" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="effects">
+        <mxCell id="effects-count" value="15 docs" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="effects">
           <mxGeometry x="273" y="13" width="86" height="20" as="geometry" />
         </mxCell>
         <mxCell id="effects-key-0" value="_id" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="effects">
@@ -509,7 +1073,7 @@
           <mxGeometry x="16" y="166" width="343" height="20" as="geometry" />
         </mxCell>
         <mxCell id="damage_types" value="" style="swimlane;startSize=62;horizontal=1;rounded=1;absoluteArcSize=1;arcSize=12;collapsible=0;html=0;fillColor=#fcf0e4;swimlaneFillColor=#ffffff;strokeColor=#ecdbc6;strokeWidth=1.25;swimlaneLine=1;separatorColor=none;shadow=0;" vertex="1" parent="1">
-          <mxGeometry x="1185" y="754" width="375" height="243" as="geometry" />
+          <mxGeometry x="1185" y="754" width="375" height="267" as="geometry" />
         </mxCell>
         <mxCell id="damage_types-heading" value="damage_types" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#1c2a42;fontStyle=1;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="damage_types">
           <mxGeometry x="16" y="10" width="260" height="26" as="geometry" />
@@ -517,7 +1081,7 @@
         <mxCell id="damage_types-source" value="TypesDamage.json" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="damage_types">
           <mxGeometry x="16" y="39" width="343" height="14" as="geometry" />
         </mxCell>
-        <mxCell id="damage_types-count" value="13 docs" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="damage_types">
+        <mxCell id="damage_types-count" value="14 docs" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="damage_types">
           <mxGeometry x="273" y="13" width="86" height="20" as="geometry" />
         </mxCell>
         <mxCell id="damage_types-key-0" value="_id" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="damage_types">
@@ -559,6 +1123,12 @@
         <mxCell id="damage_types-kind-6" value="md, string?" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="damage_types">
           <mxGeometry x="280" y="211" width="79" height="24" as="geometry" />
         </mxCell>
+        <mxCell id="damage_types-key-7" value="additional_status_effect_ids[]" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="damage_types">
+          <mxGeometry x="16" y="235" width="264" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="damage_types-kind-7" value="ObjectId" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="damage_types">
+          <mxGeometry x="280" y="235" width="79" height="24" as="geometry" />
+        </mxCell>
         <mxCell id="character-class" parent="1" source="characters" target="classes" edge="1" style="rounded=1;arcSize=10;orthogonal=1;html=0;strokeWidth=1.65;strokeColor=#40628b;dashed=0;dashPattern=5 4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.24053030303030304;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.21944444444444444;entryDx=0;entryDy=0;entryPerimeter=0;noEdgeStyle=1;">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
@@ -591,7 +1161,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="damage-effect" parent="1" source="damage_types" target="effects" edge="1" style="rounded=1;arcSize=10;orthogonal=1;html=0;strokeWidth=1.65;strokeColor=#40628b;dashed=0;dashPattern=5 4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.6213991769547325;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;noEdgeStyle=1;">
+        <mxCell id="damage-effect" parent="1" source="damage_types" target="effects" edge="1" style="rounded=1;arcSize=10;orthogonal=1;html=0;strokeWidth=1.65;strokeColor=#40628b;dashed=0;dashPattern=5 4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5655430711610487;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;noEdgeStyle=1;">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="1150" y="905.0" />
@@ -600,7 +1170,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="damage-races" parent="1" source="damage_types" target="races" edge="1" style="rounded=1;arcSize=10;orthogonal=1;html=0;strokeWidth=1.65;strokeColor=#40628b;dashed=0;dashPattern=5 4;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.720164609053498;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.21763085399449036;entryDx=0;entryDy=0;entryPerimeter=0;noEdgeStyle=1;">
+        <mxCell id="damage-races" parent="1" source="damage_types" target="races" edge="1" style="rounded=1;arcSize=10;orthogonal=1;html=0;strokeWidth=1.65;strokeColor=#40628b;dashed=0;dashPattern=5 4;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.6554307116104869;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.21763085399449036;entryDx=0;entryDy=0;entryPerimeter=0;noEdgeStyle=1;">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="1601" y="929.0" />
@@ -608,7 +1178,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="damage-conversion" parent="1" source="damage_types" target="damage_types" edge="1" style="rounded=1;arcSize=10;orthogonal=1;html=0;strokeWidth=1.65;strokeColor=#40628b;dashed=0;dashPattern=5 4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.8189300411522634;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.32510288065843623;entryDx=0;entryDy=0;entryPerimeter=0;noEdgeStyle=1;">
+        <mxCell id="damage-conversion" parent="1" source="damage_types" target="damage_types" edge="1" style="rounded=1;arcSize=10;orthogonal=1;html=0;strokeWidth=1.65;strokeColor=#40628b;dashed=0;dashPattern=5 4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.7453183520599251;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.2958801498127341;entryDx=0;entryDy=0;entryPerimeter=0;noEdgeStyle=1;">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="1121" y="953.0" />

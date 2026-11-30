@@ -1,0 +1,710 @@
+[
+  {
+    "_id": {
+      "$oid": "e72d00d75f51fd9b22f4536f"
+    },
+    "name": "Роскошное одеяние",
+    "armor_type_id": {
+      "$oid": "546f3c1d5cab71e3d46e54dd"
+    },
+    "sort_order": 0,
+    "kd": 1,
+    "kd_type": "light",
+    "weight": 10,
+    "coverage": "full",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [
+      {
+        "tag": "attribute_value",
+        "operation": "add",
+        "stat_choices": [
+          "deception",
+          "intimidation",
+          "performance",
+          "persuasion"
+        ],
+        "value": 3
+      }
+    ],
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D0%BB%D1%91%D0%B3%D0%BA%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "e358874b2baa0eb906b14ba6"
+    },
+    "name": "Кожаное пальто",
+    "armor_type_id": {
+      "$oid": "546f3c1d5cab71e3d46e54dd"
+    },
+    "sort_order": 1,
+    "kd": 2,
+    "kd_type": "light",
+    "weight": 25,
+    "coverage": "full",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": {
+      "position": "over",
+      "compatible_with": "any_armor"
+    },
+    "modifiers": [
+      {
+        "tag": "attribute_value",
+        "operation": "add",
+        "stat": "stealth",
+        "value": 2
+      }
+    ],
+    "rich_description": "Можно носить поверх любой брони.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D0%BB%D1%91%D0%B3%D0%BA%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "10cb1080dba5838e7e9b0f9f"
+    },
+    "name": "Поддоспешник",
+    "armor_type_id": {
+      "$oid": "546f3c1d5cab71e3d46e54dd"
+    },
+    "sort_order": 2,
+    "kd": 5,
+    "kd_type": "light",
+    "weight": 50,
+    "coverage": "torso_and_arms",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": {
+      "position": "under",
+      "compatible_armor_type_ids": [
+        {
+          "$oid": "7be96143dc29d8625464fd6d"
+        },
+        {
+          "$oid": "ffdd111d43548bf8fc23bbcf"
+        }
+      ]
+    },
+    "modifiers": [],
+    "rich_description": "Можно носить под средней или тяжёлой бронёй.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D0%BB%D1%91%D0%B3%D0%BA%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "72e25186080000f6f06cd3d0"
+    },
+    "name": "Боевое кимоно",
+    "armor_type_id": {
+      "$oid": "546f3c1d5cab71e3d46e54dd"
+    },
+    "sort_order": 3,
+    "kd": 5,
+    "kd_type": "light",
+    "weight": 20,
+    "coverage": "torso_and_limbs",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [
+      {
+        "tag": "dodge_roll",
+        "operation": "add",
+        "value": 2
+      },
+      {
+        "tag": "rebound_roll",
+        "operation": "add",
+        "value": 2
+      },
+      {
+        "tag": "attribute_value",
+        "operation": "add",
+        "stat_choices": [
+          "acrobatics",
+          "sleight_of_hand",
+          "stealth"
+        ],
+        "value": 2
+      },
+      {
+        "tag": "fist_attack_roll",
+        "operation": "add",
+        "value": 4
+      }
+    ],
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D0%BB%D1%91%D0%B3%D0%BA%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "29b2593ec2949a74ba4dd203"
+    },
+    "name": "Криминальная одежда",
+    "armor_type_id": {
+      "$oid": "546f3c1d5cab71e3d46e54dd"
+    },
+    "sort_order": 4,
+    "kd": 8,
+    "kd_type": "light",
+    "weight": 30,
+    "coverage": "full",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [
+      {
+        "tag": "attribute_value",
+        "operation": "add",
+        "stat": "stealth",
+        "value": 2
+      },
+      {
+        "tag": "attribute_value",
+        "operation": "add",
+        "stat": "dexterity",
+        "value": 1
+      },
+      {
+        "tag": "attribute_value",
+        "operation": "add",
+        "stat_choices": [
+          "acrobatics",
+          "sleight_of_hand",
+          "stealth"
+        ],
+        "value": 2
+      },
+      {
+        "tag": "attack_roll",
+        "operation": "add",
+        "value": 2
+      }
+    ],
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D0%BB%D1%91%D0%B3%D0%BA%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "6b3b91cd10bf705f6183d97e"
+    },
+    "name": "Роговой доспех",
+    "armor_type_id": {
+      "$oid": "546f3c1d5cab71e3d46e54dd"
+    },
+    "sort_order": 5,
+    "kd": 25,
+    "kd_type": "light",
+    "weight": 120,
+    "coverage": "full_except_head",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [],
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D0%BB%D1%91%D0%B3%D0%BA%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "bb99af4e82d876799e81fbf5"
+    },
+    "name": "Кожаный хуяг",
+    "armor_type_id": {
+      "$oid": "7be96143dc29d8625464fd6d"
+    },
+    "sort_order": 0,
+    "kd": 12,
+    "kd_type": "medium",
+    "weight": 75,
+    "coverage": "torso_and_limbs",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": true,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [],
+    "rich_description": "Отменяет штрафы своего класса брони.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "050c3f37ae91f35f0acbd347"
+    },
+    "name": "Бахтерец",
+    "armor_type_id": {
+      "$oid": "7be96143dc29d8625464fd6d"
+    },
+    "sort_order": 1,
+    "kd": 16,
+    "kd_type": "medium",
+    "weight": 110,
+    "coverage": "torso_and_limbs",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [
+      {
+        "tag": "attribute_value",
+        "operation": "add",
+        "stat": "stealth",
+        "value": -2
+      },
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": 2
+      }
+    ],
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "cfc74574d96d8867328ac403"
+    },
+    "name": "Восточная бригантина",
+    "armor_type_id": {
+      "$oid": "7be96143dc29d8625464fd6d"
+    },
+    "sort_order": 2,
+    "kd": 18,
+    "kd_type": "medium",
+    "weight": 145,
+    "coverage": "torso_and_limbs",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [
+      {
+        "tag": "attribute_value",
+        "operation": "add",
+        "stat": "stealth",
+        "value": 2
+      },
+      {
+        "tag": "attack_roll",
+        "operation": "add",
+        "value": 1
+      },
+      {
+        "tag": "counteraction_roll",
+        "operation": "add",
+        "value": 1
+      }
+    ],
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "df2acb91f1e8457a7e79f17f"
+    },
+    "name": "Ламеллярный доспех",
+    "armor_type_id": {
+      "$oid": "7be96143dc29d8625464fd6d"
+    },
+    "sort_order": 3,
+    "kd": 24,
+    "kd_type": "medium",
+    "weight": 250,
+    "coverage": "full",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": 2
+      }
+    ],
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "6933b5168b7aaca54029b5f7"
+    },
+    "name": "Готический доспех",
+    "armor_type_id": {
+      "$oid": "ffdd111d43548bf8fc23bbcf"
+    },
+    "sort_order": 0,
+    "kd": 28,
+    "kd_type": "heavy",
+    "weight": 200,
+    "coverage": "torso_and_limbs",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [],
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D1%82%D1%8F%D0%B6%D1%91%D0%BB%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "361407a328ff3550f0b953c9"
+    },
+    "name": "Миланский доспех",
+    "armor_type_id": {
+      "$oid": "ffdd111d43548bf8fc23bbcf"
+    },
+    "sort_order": 1,
+    "kd": 22,
+    "kd_type": "heavy",
+    "weight": 250,
+    "coverage": "torso_and_limbs",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": 4
+      }
+    ],
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D1%82%D1%8F%D0%B6%D1%91%D0%BB%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "0f26739cdf1ddf0e720e8e8f"
+    },
+    "name": "Максимилиановский доспех",
+    "armor_type_id": {
+      "$oid": "ffdd111d43548bf8fc23bbcf"
+    },
+    "sort_order": 2,
+    "kd": 35,
+    "kd_type": "heavy",
+    "weight": 320,
+    "coverage": "torso_and_limbs",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": 2
+      }
+    ],
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D1%82%D1%8F%D0%B6%D1%91%D0%BB%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "be7076d0b2aeb31a8a29a7df"
+    },
+    "name": "Турнирный доспех",
+    "armor_type_id": {
+      "$oid": "ffdd111d43548bf8fc23bbcf"
+    },
+    "sort_order": 3,
+    "kd": 50,
+    "kd_type": "heavy",
+    "weight": 500,
+    "coverage": "full",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": true,
+    "layering": null,
+    "modifiers": [
+      {
+        "tag": "block_roll",
+        "operation": "add",
+        "value": 5
+      },
+      {
+        "tag": "attack_roll",
+        "operation": "add",
+        "value": -3
+      },
+      {
+        "tag": "attribute_value",
+        "operation": "add",
+        "stat": "perception",
+        "value": -6
+      }
+    ],
+    "rich_description": "Отменяет бонус колющего урона.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D1%82%D1%8F%D0%B6%D1%91%D0%BB%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "eb131f181d1d3a202adaa54c"
+    },
+    "name": "Кольчуга",
+    "armor_type_id": null,
+    "sort_order": 0,
+    "kd": 10,
+    "kd_type": "medium",
+    "weight": 80,
+    "coverage": "torso",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": {
+      "position": "under",
+      "compatible_with": "any_armor"
+    },
+    "modifiers": [],
+    "rich_description": "Можно носить под любой бронёй.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D0%B2%D0%BD%D0%B5%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "dfd47814bab8696cf6bc1d40"
+    },
+    "name": "Подшлемник",
+    "armor_type_id": null,
+    "sort_order": 1,
+    "kd": 4,
+    "kd_type": "light",
+    "weight": 4,
+    "coverage": "head",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": {
+      "position": "under",
+      "compatible_with": "any_helmet"
+    },
+    "modifiers": [],
+    "rich_description": "Можно носить под любым шлемом.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D0%B2%D0%BD%D0%B5%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "f3684e57f9d0833d4011979a"
+    },
+    "name": "Кожаный открытый шлем",
+    "armor_type_id": null,
+    "sort_order": 2,
+    "kd": 6,
+    "kd_type": "medium",
+    "weight": 10,
+    "coverage": "head_except_face",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [],
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D0%B2%D0%BD%D0%B5%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "596d0add889c6fbaaa2f4898"
+    },
+    "name": "Кожаный закрытый шлем",
+    "armor_type_id": null,
+    "sort_order": 3,
+    "kd": 8,
+    "kd_type": "medium",
+    "weight": 16,
+    "coverage": "head",
+    "raised_visor_coverage": "head_except_face",
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [
+      {
+        "tag": "attribute_value",
+        "operation": "add",
+        "stat": "perception",
+        "conditions": [
+          {
+            "stat": "visor_raised",
+            "operator": "eq",
+            "value": false
+          }
+        ],
+        "value": -2
+      }
+    ],
+    "rich_description": "Поднятое забрало снимает штраф к восприятию и открывает лицо.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D0%B2%D0%BD%D0%B5%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "d0ed7a9b3bb0189de9c4d56d"
+    },
+    "name": "Кольчужный койф",
+    "armor_type_id": null,
+    "sort_order": 4,
+    "kd": 10,
+    "kd_type": "medium",
+    "weight": 30,
+    "coverage": "head_except_face",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [],
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D0%B2%D0%BD%D0%B5%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "dee158b126b800893efc9490"
+    },
+    "name": "Бригантинный шлем",
+    "armor_type_id": null,
+    "sort_order": 5,
+    "kd": 12,
+    "kd_type": "medium",
+    "weight": 35,
+    "coverage": "head_except_face",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [],
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D0%B2%D0%BD%D0%B5%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "d64ff7161ed31ca5a4eaa449"
+    },
+    "name": "Лёгкий железный шлем",
+    "armor_type_id": null,
+    "sort_order": 6,
+    "kd": 12,
+    "kd_type": "heavy",
+    "weight": 18,
+    "coverage": "head_except_face",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [],
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D0%B2%D0%BD%D0%B5%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "1d6ba4938729776433488e0e"
+    },
+    "name": "Лёгкий закрытый железный шлем",
+    "armor_type_id": null,
+    "sort_order": 7,
+    "kd": 15,
+    "kd_type": "heavy",
+    "weight": 22,
+    "coverage": "head",
+    "raised_visor_coverage": "head_except_face",
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [
+      {
+        "tag": "attribute_value",
+        "operation": "add",
+        "stat": "perception",
+        "conditions": [
+          {
+            "stat": "visor_raised",
+            "operator": "eq",
+            "value": false
+          }
+        ],
+        "value": -2
+      }
+    ],
+    "rich_description": "Поднятое забрало снимает штраф к восприятию и открывает лицо.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D0%B2%D0%BD%D0%B5%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "445608d4dc15cf541e5acd8b"
+    },
+    "name": "Тяжёлый железный шлем",
+    "armor_type_id": null,
+    "sort_order": 8,
+    "kd": 18,
+    "kd_type": "heavy",
+    "weight": 30,
+    "coverage": "head_except_face",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [],
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D0%B2%D0%BD%D0%B5%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "4a3ba17ba42d4b08d7676058"
+    },
+    "name": "Тяжёлый закрытый железный шлем",
+    "armor_type_id": null,
+    "sort_order": 9,
+    "kd": 22,
+    "kd_type": "heavy",
+    "weight": 50,
+    "coverage": "head",
+    "raised_visor_coverage": "head_except_face",
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [
+      {
+        "tag": "attribute_value",
+        "operation": "add",
+        "stat": "perception",
+        "conditions": [
+          {
+            "stat": "visor_raised",
+            "operator": "eq",
+            "value": false
+          }
+        ],
+        "value": -5
+      }
+    ],
+    "rich_description": "Поднятое забрало снимает штраф к восприятию и открывает лицо.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D0%B2%D0%BD%D0%B5%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%B0%D1%8F"
+  },
+  {
+    "_id": {
+      "$oid": "8b0086d2e7bc047ea43e2ff2"
+    },
+    "name": "Турнирный шлем",
+    "armor_type_id": null,
+    "sort_order": 10,
+    "kd": 30,
+    "kd_type": "heavy",
+    "weight": 75,
+    "coverage": "head",
+    "raised_visor_coverage": null,
+    "ignores_armor_type_penalties": false,
+    "ignores_piercing_damage_bonus": false,
+    "layering": null,
+    "modifiers": [
+      {
+        "tag": "attribute_value",
+        "operation": "add",
+        "stat": "perception",
+        "value": -6
+      }
+    ],
+    "rich_description": null,
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B1%D1%80%D0%BE%D0%BD%D1%8F/%D0%B2%D0%BD%D0%B5%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%B0%D1%8F"
+  }
+]

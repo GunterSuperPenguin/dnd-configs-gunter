@@ -1,0 +1,324 @@
+[
+  {
+    "_id": {
+      "$oid": "120a550bd19efa84f7a37d0e"
+    },
+    "slug": "proto-backpack",
+    "name": "Прото рюкзак",
+    "sort_order": 0,
+    "category": "backpack",
+    "quality": 1,
+    "max_quantity": 3,
+    "equip_rules": {
+      "requires_matching_auxiliary_quality": true
+    },
+    "modifiers": [
+      {
+        "tag": "weight",
+        "operation": "add",
+        "value": 30
+      }
+    ],
+    "weight_reduction": null,
+    "rich_description": "Увеличивает грузоподъёмность на **30 ед.**",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B2%D1%81%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5#h.dd512nhh8k5s"
+  },
+  {
+    "_id": {
+      "$oid": "13c1ff156a4a6b74e429ae41"
+    },
+    "slug": "bad-backpack",
+    "name": "Плохой рюкзак",
+    "sort_order": 1,
+    "category": "backpack",
+    "quality": 2,
+    "max_quantity": 2,
+    "equip_rules": {
+      "requires_matching_auxiliary_quality": true
+    },
+    "modifiers": [
+      {
+        "tag": "weight",
+        "operation": "add",
+        "value": 60
+      }
+    ],
+    "weight_reduction": null,
+    "rich_description": "Увеличивает грузоподъёмность на **60 ед.**",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B2%D1%81%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5#h.dd512nhh8k5s"
+  },
+  {
+    "_id": {
+      "$oid": "04cdef6bb5792ee888d00d12"
+    },
+    "slug": "standard-backpack",
+    "name": "Стандартный рюкзак",
+    "sort_order": 2,
+    "category": "backpack",
+    "quality": 3,
+    "max_quantity": 1,
+    "equip_rules": {
+      "requires_matching_auxiliary_quality": true
+    },
+    "modifiers": [],
+    "weight_reduction": {
+      "divisor": 2,
+      "includes_armor": false,
+      "stacks": false
+    },
+    "rich_description": "Грузоподъёмность остаётся прежней. Вес переносимых предметов, кроме брони, делится на 2.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B2%D1%81%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5#h.dd512nhh8k5s"
+  },
+  {
+    "_id": {
+      "$oid": "613c59d1ab8e18832346ce03"
+    },
+    "slug": "high-backpack",
+    "name": "Высокий рюкзак",
+    "sort_order": 3,
+    "category": "backpack",
+    "quality": 4,
+    "max_quantity": 3,
+    "equip_rules": {
+      "requires_matching_auxiliary_quality": true
+    },
+    "modifiers": [
+      {
+        "tag": "weight",
+        "operation": "add",
+        "value": 30
+      }
+    ],
+    "weight_reduction": {
+      "divisor": 2,
+      "includes_armor": false,
+      "stacks": false
+    },
+    "rich_description": "Увеличивает грузоподъёмность на **30 ед.** Вес переносимых предметов, кроме брони, делится на 2.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B2%D1%81%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5#h.dd512nhh8k5s"
+  },
+  {
+    "_id": {
+      "$oid": "7b5751a3b39091babed1340f"
+    },
+    "slug": "magnificent-backpack",
+    "name": "Великолепный рюкзак",
+    "sort_order": 4,
+    "category": "backpack",
+    "quality": 5,
+    "max_quantity": 2,
+    "equip_rules": {
+      "requires_matching_auxiliary_quality": true
+    },
+    "modifiers": [
+      {
+        "tag": "weight",
+        "operation": "add",
+        "value": 60
+      }
+    ],
+    "weight_reduction": {
+      "divisor": 2,
+      "includes_armor": false,
+      "stacks": false
+    },
+    "rich_description": "Увеличивает грузоподъёмность на **60 ед.** Вес переносимых предметов, кроме брони, делится на 2.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B2%D1%81%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5#h.dd512nhh8k5s"
+  },
+  {
+    "_id": {
+      "$oid": "26cb24a5c425005f4a8e85ae"
+    },
+    "slug": "masterful-backpack",
+    "name": "Мастерский рюкзак",
+    "sort_order": 5,
+    "category": "backpack",
+    "quality": 6,
+    "max_quantity": 2,
+    "equip_rules": {
+      "requires_matching_auxiliary_quality": true
+    },
+    "modifiers": [
+      {
+        "tag": "weight",
+        "operation": "add",
+        "value": 120
+      }
+    ],
+    "weight_reduction": {
+      "divisor": 2,
+      "includes_armor": true,
+      "stacks": false
+    },
+    "rich_description": "Увеличивает грузоподъёмность на **120 ед.** Вес всех переносимых предметов делится на 2.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B2%D1%81%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5#h.dd512nhh8k5s"
+  },
+  {
+    "_id": {
+      "$oid": "6fb63d2c32d30f8f26c5dd51"
+    },
+    "slug": "mythical-backpack",
+    "name": "Мифический рюкзак",
+    "sort_order": 6,
+    "category": "backpack",
+    "quality": 7,
+    "max_quantity": 2,
+    "equip_rules": {
+      "requires_matching_auxiliary_quality": true
+    },
+    "modifiers": [
+      {
+        "tag": "weight",
+        "operation": "add",
+        "value": 300
+      }
+    ],
+    "weight_reduction": {
+      "divisor": 3,
+      "includes_armor": true,
+      "stacks": false
+    },
+    "rich_description": "Увеличивает грузоподъёмность на **300 ед.** Вес всех переносимых предметов делится на 3.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B2%D1%81%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5#h.dd512nhh8k5s"
+  },
+  {
+    "_id": {
+      "$oid": "02b6d520a87006e82440ac5d"
+    },
+    "slug": "proto-belt",
+    "name": "Прото пояс",
+    "sort_order": 0,
+    "category": "belt",
+    "quality": 1,
+    "weight": 2,
+    "max_quantity": 3,
+    "equip_rules": {
+      "requires_matching_auxiliary_quality": true,
+      "backpack_count_limit": {
+        "minimum_backpacks": 2,
+        "maximum_belts": 1
+      }
+    },
+    "belt_slots": 1,
+    "slot_item_limits": {
+      "size": "tiny",
+      "maximum_weight": 20
+    },
+    "bonus_action_uses": 2,
+    "modifiers": [],
+    "rich_description": "Дополнительные слоты для крошечных предметов весом до 20 ед. — **1**. Первые два использования предметов с пояса могут быть бонусными действиями.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B2%D1%81%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5#h.gwucf14kmmc9"
+  },
+  {
+    "_id": {
+      "$oid": "24cbdb2c8d9b00fb0e1d5eaa"
+    },
+    "slug": "bad-belt",
+    "name": "Плохой пояс",
+    "sort_order": 1,
+    "category": "belt",
+    "quality": 2,
+    "weight": 4,
+    "max_quantity": 2,
+    "equip_rules": {
+      "requires_matching_auxiliary_quality": true,
+      "backpack_count_limit": {
+        "minimum_backpacks": 2,
+        "maximum_belts": 1
+      }
+    },
+    "belt_slots": 2,
+    "slot_item_limits": {
+      "size": "tiny",
+      "maximum_weight": 20
+    },
+    "bonus_action_uses": 2,
+    "modifiers": [],
+    "rich_description": "Дополнительные слоты для крошечных предметов весом до 20 ед. — **2**. Первые два использования предметов с пояса могут быть бонусными действиями.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B2%D1%81%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5#h.gwucf14kmmc9"
+  },
+  {
+    "_id": {
+      "$oid": "109cd4bce0ae5e93c0e8e6ed"
+    },
+    "slug": "standard-belt",
+    "name": "Стандартный пояс",
+    "sort_order": 2,
+    "category": "belt",
+    "quality": 3,
+    "weight": 6,
+    "max_quantity": 1,
+    "equip_rules": {
+      "requires_matching_auxiliary_quality": true,
+      "backpack_count_limit": {
+        "minimum_backpacks": 2,
+        "maximum_belts": 1
+      }
+    },
+    "belt_slots": 5,
+    "slot_item_limits": {
+      "size": "tiny",
+      "maximum_weight": 20
+    },
+    "bonus_action_uses": 2,
+    "modifiers": [],
+    "rich_description": "Дополнительные слоты для крошечных предметов весом до 20 ед. — **5**. Первые два использования предметов с пояса могут быть бонусными действиями.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B2%D1%81%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5#h.gwucf14kmmc9"
+  },
+  {
+    "_id": {
+      "$oid": "72c2407a751b308faeafaac5"
+    },
+    "slug": "high-belt",
+    "name": "Высокий пояс",
+    "sort_order": 3,
+    "category": "belt",
+    "quality": 4,
+    "weight": 8,
+    "max_quantity": 1,
+    "equip_rules": {
+      "requires_matching_auxiliary_quality": true,
+      "backpack_count_limit": {
+        "minimum_backpacks": 2,
+        "maximum_belts": 1
+      }
+    },
+    "belt_slots": 6,
+    "slot_item_limits": {
+      "size": "tiny",
+      "maximum_weight": 20
+    },
+    "bonus_action_uses": 2,
+    "modifiers": [],
+    "rich_description": "Дополнительные слоты для крошечных предметов весом до 20 ед. — **6**. Первые два использования предметов с пояса могут быть бонусными действиями.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B2%D1%81%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5#h.gwucf14kmmc9"
+  },
+  {
+    "_id": {
+      "$oid": "5f7c2c1d0259d4d51a53ee6a"
+    },
+    "slug": "magnificent-belt",
+    "name": "Великолепный пояс",
+    "sort_order": 4,
+    "category": "belt",
+    "quality": 5,
+    "weight": 10,
+    "max_quantity": 1,
+    "equip_rules": {
+      "requires_matching_auxiliary_quality": true,
+      "backpack_count_limit": {
+        "minimum_backpacks": 2,
+        "maximum_belts": 1
+      }
+    },
+    "belt_slots": 7,
+    "slot_item_limits": {
+      "size": "tiny",
+      "maximum_weight": 20
+    },
+    "bonus_action_uses": 2,
+    "modifiers": [],
+    "rich_description": "Дополнительные слоты для крошечных предметов весом до 20 ед. — **7**. Первые два использования предметов с пояса могут быть бонусными действиями.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B2%D1%81%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5#h.gwucf14kmmc9"
+  }
+]

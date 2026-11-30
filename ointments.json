@@ -1,0 +1,184 @@
+[
+  {
+    "_id": {
+      "$oid": "32a15959b1a7d11e707b9abe"
+    },
+    "slug": "fire",
+    "name": "Огненная смазка",
+    "sort_order": 0,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "4c12f6f8c3e4e800aa45a0a7"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.8b2qp3xnmjwk"
+  },
+  {
+    "_id": {
+      "$oid": "317b3c7c9297d987e2a2c660"
+    },
+    "slug": "ice",
+    "name": "Ледяная смазка",
+    "sort_order": 1,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "7bf010585fffa2c9a56ff641"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.8b2qp3xnmjwk"
+  },
+  {
+    "_id": {
+      "$oid": "762626c39c6819aca36d0665"
+    },
+    "slug": "poison",
+    "name": "Ядовитая смазка",
+    "sort_order": 2,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "14b610c4c26bf6ae44de8d2c"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.8b2qp3xnmjwk"
+  },
+  {
+    "_id": {
+      "$oid": "869f2e242245d0c76898c714"
+    },
+    "slug": "sharpness",
+    "name": "Смазка остроты",
+    "sort_order": 3,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "81f0541000ed19f78ba0a743"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.8b2qp3xnmjwk"
+  },
+  {
+    "_id": {
+      "$oid": "5b09b12cf579b12a73906714"
+    },
+    "slug": "bright",
+    "name": "Яркая смазка",
+    "sort_order": 4,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "90eb5acb21aad376ee1ead93"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.8b2qp3xnmjwk"
+  },
+  {
+    "_id": {
+      "$oid": "594ab40d0d635f3bd21ef33f"
+    },
+    "slug": "lightning",
+    "name": "Электрическая смазка",
+    "sort_order": 5,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "29b565b3df458d8bd3dbcbc9"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.8b2qp3xnmjwk"
+  },
+  {
+    "_id": {
+      "$oid": "bfb45d1dea1195683694620f"
+    },
+    "slug": "holy",
+    "name": "Святая смазка",
+    "sort_order": 6,
+    "weight": 3,
+    "volume_liters": 0.3,
+    "base_quality": 3,
+    "quality_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "ability_ids": [
+      {
+        "$oid": "6a8ceb304e95010c4d0d86ad"
+      }
+    ],
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%BA%D1%80%D0%B0%D1%84%D1%82%D0%B8%D0%BD%D0%B3/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F-%D1%81%D0%BC%D0%B0%D0%B7%D0%BA%D0%B8-%D0%B8-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8B#h.8b2qp3xnmjwk"
+  }
+]
