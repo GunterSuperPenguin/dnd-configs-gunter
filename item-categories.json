@@ -1,0 +1,173 @@
+[
+  {
+    "_id": {
+      "$oid": "049b249b84ebd01362b3f902"
+    },
+    "slug": "weapon",
+    "name": "Оружие",
+    "tag": "weapon",
+    "sort_order": 0
+  },
+  {
+    "_id": {
+      "$oid": "a4d5099eb19976c4ac2f427d"
+    },
+    "slug": "armor",
+    "name": "Броня",
+    "tag": "armor",
+    "sort_order": 1
+  },
+  {
+    "_id": {
+      "$oid": "85b201115aafc060e8ea0b5a"
+    },
+    "slug": "shield",
+    "name": "Щит",
+    "tag": "shield",
+    "sort_order": 2
+  },
+  {
+    "_id": {
+      "$oid": "495964136711ca6167d4bc14"
+    },
+    "slug": "helmet",
+    "name": "Шлем",
+    "tag": "helmet",
+    "sort_order": 3
+  },
+  {
+    "_id": {
+      "$oid": "5bfefc99bdcd6ff1d7b5bf53"
+    },
+    "slug": "potion",
+    "name": "Зелье",
+    "tag": "potion",
+    "sort_order": 4
+  },
+  {
+    "_id": {
+      "$oid": "c434f39f42498a624c795e7f"
+    },
+    "slug": "lubricant",
+    "name": "Смазка",
+    "tag": "lubricant",
+    "sort_order": 5
+  },
+  {
+    "_id": {
+      "$oid": "032b8691ea45dab80f89782e"
+    },
+    "slug": "food",
+    "name": "Еда",
+    "tag": "food",
+    "sort_order": 6
+  },
+  {
+    "_id": {
+      "$oid": "dff7fc3495d0a13d2b4ced06"
+    },
+    "slug": "backpack",
+    "name": "Рюкзак",
+    "tag": "backpack",
+    "sort_order": 7
+  },
+  {
+    "_id": {
+      "$oid": "88bb9fb8e0b89e8d03db24ac"
+    },
+    "slug": "belt",
+    "name": "Пояс",
+    "tag": "belt",
+    "sort_order": 8
+  },
+  {
+    "_id": {
+      "$oid": "ca118fa1154d20a8bfcfa85e"
+    },
+    "slug": "catalyst",
+    "name": "Катализатор",
+    "tag": "catalyst",
+    "sort_order": 9
+  },
+  {
+    "_id": {
+      "$oid": "a8abb2fd74e0e2540fec8d87"
+    },
+    "slug": "crystal",
+    "name": "Кристалл",
+    "tag": "crystal",
+    "sort_order": 10
+  },
+  {
+    "_id": {
+      "$oid": "868848bb8590bd2b1d28f4be"
+    },
+    "slug": "tools",
+    "name": "Инструменты",
+    "tag": "tools",
+    "sort_order": 11
+  },
+  {
+    "_id": {
+      "$oid": "63c1634beeea4fd9f9ae4a72"
+    },
+    "slug": "documents",
+    "name": "Документы",
+    "tag": "documents",
+    "sort_order": 12
+  },
+  {
+    "_id": {
+      "$oid": "3b74bfe05c47668320ce2d72"
+    },
+    "slug": "magic",
+    "name": "Магия",
+    "tag": "magic",
+    "sort_order": 13
+  },
+  {
+    "_id": {
+      "$oid": "b905d0d09376e732fc1b665f"
+    },
+    "slug": "magic_scroll",
+    "name": "Магический свиток",
+    "tag": "magic_scroll",
+    "sort_order": 14
+  },
+  {
+    "_id": {
+      "$oid": "82c041b417c5bf80f1ad8233"
+    },
+    "slug": "materials",
+    "name": "Материалы",
+    "tag": "materials",
+    "sort_order": 15
+  },
+  {
+    "_id": {
+      "$oid": "85cde17c4601fa1ed5863a13"
+    },
+    "slug": "alchemy",
+    "name": "Алхимия",
+    "tag": "alchemy",
+    "sort_order": 16
+  },
+  {
+    "_id": {
+      "$oid": "e98d68a377ac575761ca7cb8"
+    },
+    "slug": "consumables",
+    "name": "Расходники",
+    "tag": "consumables",
+    "sort_order": 17
+  },
+  {
+    "_id": {
+      "$oid": "47e5445ef17bfea4de72d464"
+    },
+    "slug": "other",
+    "name": "Другое",
+    "tag": "",
+    "sort_order": 18
+  }
+]

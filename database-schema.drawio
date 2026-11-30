@@ -1,13 +1,13 @@
 <mxfile host="app.diagrams.net">
   <diagram id="gunter-mongodb-schema" name="MongoDB schema">
-    <mxGraphModel dx="1640" dy="2050" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1640" pageHeight="2050" background="#f6f8fc" math="0" shadow="0">
+    <mxGraphModel dx="1640" dy="2260" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1640" pageHeight="2260" background="#f6f8fc" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="title" value="Gunter MongoDB schema" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=35;fontColor=#1c2a42;fontStyle=1;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="1">
           <mxGeometry x="46" y="27" width="720" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="subtitle" value="22 collections  •  510 seed documents" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="1">
+        <mxCell id="subtitle" value="23 collections  •  529 seed documents" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="1">
           <mxGeometry x="48" y="77" width="720" height="22" as="geometry" />
         </mxCell>
         <mxCell id="reference-legend" parent="1" edge="1" style="strokeWidth=1.65;strokeColor=#40628b;dashed=0;dashPattern=5 4;endArrow=block;endFill=1;endSize=7;">
@@ -801,6 +801,42 @@
         </mxCell>
         <mxCell id="auxiliary_equipment-kind-5" value="int?" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="auxiliary_equipment">
           <mxGeometry x="356" y="187" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="item_categories" value="" style="swimlane;startSize=62;horizontal=1;rounded=1;absoluteArcSize=1;arcSize=12;collapsible=0;html=0;fillColor=#e7f4ed;swimlaneFillColor=#ffffff;strokeColor=#c6dfd1;strokeWidth=1.25;swimlaneLine=1;separatorColor=none;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="46" y="2050" width="437" height="171" as="geometry" />
+        </mxCell>
+        <mxCell id="item_categories-heading" value="item_categories" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#1c2a42;fontStyle=1;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="item_categories">
+          <mxGeometry x="16" y="10" width="322" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="item_categories-source" value="item-categories.json" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="item_categories">
+          <mxGeometry x="16" y="39" width="405" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="item_categories-count" value="19 docs" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="item_categories">
+          <mxGeometry x="335" y="13" width="86" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="item_categories-key-0" value="_id" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="item_categories">
+          <mxGeometry x="16" y="67" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="item_categories-kind-0" value="ObjectId" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="item_categories">
+          <mxGeometry x="356" y="67" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="item_categories-key-1" value="slug, name" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="item_categories">
+          <mxGeometry x="16" y="91" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="item_categories-kind-1" value="string" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="item_categories">
+          <mxGeometry x="356" y="91" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="item_categories-key-2" value="tag" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="item_categories">
+          <mxGeometry x="16" y="115" width="261" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="item_categories-kind-2" value="matches item_category" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="item_categories">
+          <mxGeometry x="277" y="115" width="144" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="item_categories-key-3" value="sort_order" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=DejaVu Sans Mono;fontSize=13;fontColor=#1c2a42;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="item_categories">
+          <mxGeometry x="16" y="139" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="item_categories-kind-3" value="int" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#50617b;fontStyle=0;resizable=0;rotatable=0;editable=1;overflow=visible;autosize=0;connectable=0;" vertex="1" parent="item_categories">
+          <mxGeometry x="356" y="139" width="65" height="24" as="geometry" />
         </mxCell>
         <mxCell id="rules_links" value="" style="swimlane;startSize=62;horizontal=1;rounded=1;absoluteArcSize=1;arcSize=12;collapsible=0;html=0;fillColor=#edf0f6;swimlaneFillColor=#ffffff;strokeColor=#d3dbe7;strokeWidth=1.25;swimlaneLine=1;separatorColor=none;shadow=0;" vertex="1" parent="1">
           <mxGeometry x="46" y="944" width="375" height="123" as="geometry" />

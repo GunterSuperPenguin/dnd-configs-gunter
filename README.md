@@ -14,6 +14,7 @@ The seed files use MongoDB Extended JSON v2. Catalogs are arrays of documents, a
 | `bonus.json` | `bonuses` |
 | `levels.json` | `levels` |
 | `buffs.json` | `buffs` |
+| `item-categories.json` | `item_categories` |
 | `armor-types.json` | `armor_types` |
 | `weapons.json` | `weapons` |
 | `armor.json` | `armor` |
@@ -43,6 +44,7 @@ From this directory, set `RPG_MONGODB_URI` to the target connection string, incl
   mongoimport --uri "$RPG_MONGODB_URI" --collection bonuses --file bonus.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection levels --file levels.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection buffs --file buffs.json --jsonArray --stopOnError
+  mongoimport --uri "$RPG_MONGODB_URI" --collection item_categories --file item-categories.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection armor_types --file armor-types.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection weapons --file weapons.json --jsonArray --stopOnError
   mongoimport --uri "$RPG_MONGODB_URI" --collection armor --file armor.json --jsonArray --stopOnError
@@ -62,6 +64,7 @@ From this directory, set `RPG_MONGODB_URI` to the target connection string, incl
 
 ## Schema notes
 
+- Each equipment record, ammunition profile, and character inventory item has one `item_category` matching `item_categories.tag`. The Other category has an empty tag (`""`). A weapon’s `category` still identifies its weapon group. An armor item’s `armor_type_id` identifies its armor class, while `item_category` distinguishes armor from helmets.
 - Shield roll modifiers use shared buff tags. `successful_block_previous_action` means that the attack bonus applies to the action immediately after a successful block. [Shield rules](https://sites.google.com/view/dnd-by-g0tcha/главная-страница/снаряжение/щиты)
 - Catalyst `efficiency_multiplier` uses 1 as the baseline. A magical class can use one active catalyst at a time across all catalyst types. Jewelry uses `weight_range` because the weight varies by piece. [Catalyst rules](https://sites.google.com/view/dnd-by-g0tcha/главная-страница/снаряжение/катализаторы)
 - Equipped backpacks and belts use a single shared quality rank. Backpack `weight` modifiers change carrying capacity. Apply the carried-item `weight_reduction` divisor once, respecting its armor scope. With two or more backpacks, the belt count is capped at one. Each belt slot takes a tiny item weighing up to 20 units. The first two item uses from a belt can be bonus actions. [Auxiliary equipment rules](https://sites.google.com/view/dnd-by-g0tcha/главная-страница/снаряжение/вспомогательное)

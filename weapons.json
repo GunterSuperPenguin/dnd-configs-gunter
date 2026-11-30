@@ -4,6 +4,7 @@
       "$oid": "9d5812191851d6359ff153ba"
     },
     "name": "Железный кинжал",
+    "item_category": "weapon",
     "category": "blades",
     "sort_order": 0,
     "hands": 1,
@@ -52,6 +53,7 @@
       "$oid": "ac7f85dcd6dfab1ef71280a1"
     },
     "name": "Железный короткий меч",
+    "item_category": "weapon",
     "category": "blades",
     "sort_order": 1,
     "hands": 1,
@@ -100,6 +102,7 @@
       "$oid": "2bc0129f12f8f9bf2cb0e702"
     },
     "name": "Железный длинный меч",
+    "item_category": "weapon",
     "category": "blades",
     "sort_order": 2,
     "hands": 1,
@@ -142,6 +145,7 @@
       "$oid": "10b3d79d6b45827dddc19220"
     },
     "name": "Фальшион",
+    "item_category": "weapon",
     "category": "blades",
     "sort_order": 3,
     "hands": 1,
@@ -179,6 +183,7 @@
       "$oid": "9a037e9c11bbc2336aeff82c"
     },
     "name": "Утигатана(катана)",
+    "item_category": "weapon",
     "category": "blades",
     "sort_order": 4,
     "hands": 1,
@@ -223,6 +228,7 @@
       "$oid": "c47933f9e0fd63639315bb7c"
     },
     "name": "Сабля",
+    "item_category": "weapon",
     "category": "blades",
     "sort_order": 5,
     "hands": 1,
@@ -260,6 +266,7 @@
       "$oid": "4a6d4a7f51e30a5697a004fd"
     },
     "name": "Глефа",
+    "item_category": "weapon",
     "category": "blades",
     "sort_order": 6,
     "hands": 2,
@@ -315,6 +322,7 @@
       "$oid": "ccc5b065d395fa08e1771d23"
     },
     "name": "Тати(катана)",
+    "item_category": "weapon",
     "category": "blades",
     "sort_order": 7,
     "hands": 2,
@@ -363,6 +371,7 @@
       "$oid": "1b6e139e83b3f84fc6f81b41"
     },
     "name": "Полуторный меч",
+    "item_category": "weapon",
     "category": "blades",
     "sort_order": 8,
     "hands": 2,
@@ -411,6 +420,7 @@
       "$oid": "14e197b4f4206c5f5fa6c75f"
     },
     "name": "Цвайхандер",
+    "item_category": "weapon",
     "category": "blades",
     "sort_order": 9,
     "hands": 2,
@@ -459,6 +469,7 @@
       "$oid": "a18a819352bea7c29564751f"
     },
     "name": "Гигантская сабля",
+    "item_category": "weapon",
     "category": "blades",
     "sort_order": 10,
     "hands": 2,
@@ -496,6 +507,7 @@
       "$oid": "1ac17857ed9640676175e757"
     },
     "name": "Железный огромный меч",
+    "item_category": "weapon",
     "category": "blades",
     "sort_order": 11,
     "hands": 2,
@@ -550,6 +562,7 @@
       "$oid": "1e45a67b5852c752b54163ad"
     },
     "name": "Мизерикорд",
+    "item_category": "weapon",
     "category": "piercing",
     "sort_order": 0,
     "hands": 1,
@@ -589,6 +602,7 @@
       "$oid": "9072ceb04a989c83f151fe61"
     },
     "name": "Шпага",
+    "item_category": "weapon",
     "category": "piercing",
     "sort_order": 1,
     "hands": 1,
@@ -638,6 +652,7 @@
       "$oid": "376d0332e5f0f99c774e4253"
     },
     "name": "Короткое копьё",
+    "item_category": "weapon",
     "category": "piercing",
     "sort_order": 2,
     "hands": 1,
@@ -682,6 +697,7 @@
       "$oid": "767d2d975a18502f19a66427"
     },
     "name": "Клевец",
+    "item_category": "weapon",
     "category": "piercing",
     "sort_order": 3,
     "hands": 1,
@@ -719,6 +735,7 @@
       "$oid": "2b56f1cdbd32c245bc5e8e16"
     },
     "name": "Эсток",
+    "item_category": "weapon",
     "category": "piercing",
     "sort_order": 4,
     "hands": 2,
@@ -756,6 +773,7 @@
       "$oid": "e69f7ab9ae721c0fcb5c4c0c"
     },
     "name": "Копьё",
+    "item_category": "weapon",
     "category": "piercing",
     "sort_order": 5,
     "hands": 2,
@@ -800,6 +818,7 @@
       "$oid": "1c5d86cf6c047e15fa091680"
     },
     "name": "Пика",
+    "item_category": "weapon",
     "category": "piercing",
     "sort_order": 6,
     "hands": 2,
@@ -844,6 +863,7 @@
       "$oid": "398bcb17b90761184370fb85"
     },
     "name": "Рабочий топорик",
+    "item_category": "weapon",
     "category": "axes",
     "sort_order": 0,
     "hands": 1,
@@ -881,6 +901,7 @@
       "$oid": "e505aea0229f6345b525a545"
     },
     "name": "Малая секира",
+    "item_category": "weapon",
     "category": "axes",
     "sort_order": 1,
     "hands": 1,
@@ -918,6 +939,7 @@
       "$oid": "48eb1df848bebaf90e254e75"
     },
     "name": "Большой топор",
+    "item_category": "weapon",
     "category": "axes",
     "sort_order": 2,
     "hands": 2,
@@ -955,6 +977,7 @@
       "$oid": "27bfc3befa363ea50b468535"
     },
     "name": "Большая секира",
+    "item_category": "weapon",
     "category": "axes",
     "sort_order": 3,
     "hands": 2,
@@ -992,6 +1015,7 @@
       "$oid": "be3e32ed7777b28f679ac2cb"
     },
     "name": "Алебарда",
+    "item_category": "weapon",
     "category": "axes",
     "sort_order": 4,
     "hands": 2,
@@ -1053,6 +1077,7 @@
       "$oid": "19fc850001d16824d4160b11"
     },
     "name": "Полэкс",
+    "item_category": "weapon",
     "category": "axes",
     "sort_order": 5,
     "hands": 2,
@@ -1125,6 +1150,7 @@
       "$oid": "146156f48dc7991bdf69122d"
     },
     "name": "Кастет",
+    "item_category": "weapon",
     "category": "bludgeoning",
     "sort_order": 0,
     "hands": 1,
@@ -1158,6 +1184,7 @@
       "$oid": "12778bf063080c3cf8f8e4b1"
     },
     "name": "Кузнечный молоток",
+    "item_category": "weapon",
     "category": "bludgeoning",
     "sort_order": 1,
     "hands": 1,
@@ -1189,6 +1216,7 @@
       "$oid": "de3d17fff93e83c7ca5b9e7c"
     },
     "name": "Малая булава",
+    "item_category": "weapon",
     "category": "bludgeoning",
     "sort_order": 2,
     "hands": 1,
@@ -1226,6 +1254,7 @@
       "$oid": "bd284135257f3a0651e4d273"
     },
     "name": "Шестопёр",
+    "item_category": "weapon",
     "category": "bludgeoning",
     "sort_order": 3,
     "hands": 1,
@@ -1263,6 +1292,7 @@
       "$oid": "5e18795e2f5a835891c26bf1"
     },
     "name": "Большой молот",
+    "item_category": "weapon",
     "category": "bludgeoning",
     "sort_order": 4,
     "hands": 2,
@@ -1300,6 +1330,7 @@
       "$oid": "26fd0ed323a49a8621b9cbf4"
     },
     "name": "Годентаг",
+    "item_category": "weapon",
     "category": "bludgeoning",
     "sort_order": 5,
     "hands": 2,
@@ -1348,6 +1379,7 @@
       "$oid": "1c0504489e1f9211680e1152"
     },
     "name": "Боевая булава",
+    "item_category": "weapon",
     "category": "bludgeoning",
     "sort_order": 6,
     "hands": 2,
@@ -1385,6 +1417,7 @@
       "$oid": "3b6c7cf5eeadef16fedb0f33"
     },
     "name": "Древковый молот",
+    "item_category": "weapon",
     "category": "bludgeoning",
     "sort_order": 7,
     "hands": 2,
@@ -1434,6 +1467,7 @@
       "$oid": "bf0037de199910e84f4f8f1c"
     },
     "name": "Лук",
+    "item_category": "weapon",
     "category": "ranged",
     "sort_order": 0,
     "hands": 1,
@@ -1445,6 +1479,7 @@
     "ammunition": [
       {
         "name": "Дешёвая стрела",
+        "item_category": "consumables",
         "range_without_range_penalty_sticks": 6,
         "damage": [
           {
@@ -1458,6 +1493,7 @@
       },
       {
         "name": "Стандартная стрела",
+        "item_category": "consumables",
         "range_without_range_penalty_sticks": 8,
         "damage": [
           {
@@ -1471,6 +1507,7 @@
       },
       {
         "name": "Тяжёлая стрела",
+        "item_category": "consumables",
         "range_without_range_penalty_sticks": 4,
         "damage": [
           {
@@ -1484,6 +1521,7 @@
       },
       {
         "name": "Длинная стрела",
+        "item_category": "consumables",
         "range_without_range_penalty_sticks": 10,
         "damage": [
           {
@@ -1506,6 +1544,7 @@
       "$oid": "986c0b9c346d1cc0d6e80b6b"
     },
     "name": "Арбалет",
+    "item_category": "weapon",
     "category": "ranged",
     "sort_order": 1,
     "hands": 2,
@@ -1517,6 +1556,7 @@
     "ammunition": [
       {
         "name": "Дешёвый болт",
+        "item_category": "consumables",
         "range_without_range_penalty_sticks": 10,
         "damage": [
           {
@@ -1530,6 +1570,7 @@
       },
       {
         "name": "Стандартный болт",
+        "item_category": "consumables",
         "range_without_range_penalty_sticks": 12,
         "damage": [
           {
@@ -1543,6 +1584,7 @@
       },
       {
         "name": "Тяжёлый болт",
+        "item_category": "consumables",
         "range_without_range_penalty_sticks": 8,
         "damage": [
           {
@@ -1556,6 +1598,7 @@
       },
       {
         "name": "Длинный болт",
+        "item_category": "consumables",
         "range_without_range_penalty_sticks": 14,
         "damage": [
           {
@@ -1580,6 +1623,7 @@
       "$oid": "6ed423220c8e33e1834d6289"
     },
     "name": "Праща",
+    "item_category": "weapon",
     "category": "ranged",
     "sort_order": 2,
     "hands": 1,
@@ -1591,6 +1635,7 @@
     "ammunition": [
       {
         "name": "Простой камень",
+        "item_category": "consumables",
         "range_without_range_penalty_sticks": 5,
         "damage": [
           {
@@ -1604,6 +1649,7 @@
       },
       {
         "name": "Эллипсоидный камень",
+        "item_category": "consumables",
         "range_without_range_penalty_sticks": 8,
         "damage": [
           {
@@ -1617,6 +1663,7 @@
       },
       {
         "name": "Металлическая пуля",
+        "item_category": "consumables",
         "range_without_range_penalty_sticks": 5,
         "damage": [
           {
@@ -1644,6 +1691,7 @@
       "$oid": "13e0f463145ccee42413aa89"
     },
     "name": "Кнут",
+    "item_category": "weapon",
     "category": "special",
     "sort_order": 0,
     "hands": 1,
@@ -1697,6 +1745,7 @@
       "$oid": "bf481beb2e5ea65d6f40c0bb"
     },
     "name": "Болас",
+    "item_category": "weapon",
     "category": "special",
     "sort_order": 1,
     "hands": 1,

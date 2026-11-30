@@ -4,6 +4,7 @@
       "$oid": "e72d00d75f51fd9b22f4536f"
     },
     "name": "Роскошное одеяние",
+    "item_category": "armor",
     "armor_type_id": {
       "$oid": "546f3c1d5cab71e3d46e54dd"
     },
@@ -37,6 +38,7 @@
       "$oid": "e358874b2baa0eb906b14ba6"
     },
     "name": "Кожаное пальто",
+    "item_category": "armor",
     "armor_type_id": {
       "$oid": "546f3c1d5cab71e3d46e54dd"
     },
@@ -68,6 +70,7 @@
       "$oid": "10cb1080dba5838e7e9b0f9f"
     },
     "name": "Поддоспешник",
+    "item_category": "armor",
     "armor_type_id": {
       "$oid": "546f3c1d5cab71e3d46e54dd"
     },
@@ -99,6 +102,7 @@
       "$oid": "72e25186080000f6f06cd3d0"
     },
     "name": "Боевое кимоно",
+    "item_category": "armor",
     "armor_type_id": {
       "$oid": "546f3c1d5cab71e3d46e54dd"
     },
@@ -146,6 +150,7 @@
       "$oid": "29b2593ec2949a74ba4dd203"
     },
     "name": "Криминальная одежда",
+    "item_category": "armor",
     "armor_type_id": {
       "$oid": "546f3c1d5cab71e3d46e54dd"
     },
@@ -195,6 +200,7 @@
       "$oid": "6b3b91cd10bf705f6183d97e"
     },
     "name": "Роговой доспех",
+    "item_category": "armor",
     "armor_type_id": {
       "$oid": "546f3c1d5cab71e3d46e54dd"
     },
@@ -216,6 +222,7 @@
       "$oid": "bb99af4e82d876799e81fbf5"
     },
     "name": "Кожаный хуяг",
+    "item_category": "armor",
     "armor_type_id": {
       "$oid": "7be96143dc29d8625464fd6d"
     },
@@ -237,6 +244,7 @@
       "$oid": "050c3f37ae91f35f0acbd347"
     },
     "name": "Бахтерец",
+    "item_category": "armor",
     "armor_type_id": {
       "$oid": "7be96143dc29d8625464fd6d"
     },
@@ -270,6 +278,7 @@
       "$oid": "cfc74574d96d8867328ac403"
     },
     "name": "Восточная бригантина",
+    "item_category": "armor",
     "armor_type_id": {
       "$oid": "7be96143dc29d8625464fd6d"
     },
@@ -308,6 +317,7 @@
       "$oid": "df2acb91f1e8457a7e79f17f"
     },
     "name": "Ламеллярный доспех",
+    "item_category": "armor",
     "armor_type_id": {
       "$oid": "7be96143dc29d8625464fd6d"
     },
@@ -335,6 +345,7 @@
       "$oid": "6933b5168b7aaca54029b5f7"
     },
     "name": "Готический доспех",
+    "item_category": "armor",
     "armor_type_id": {
       "$oid": "ffdd111d43548bf8fc23bbcf"
     },
@@ -356,6 +367,7 @@
       "$oid": "361407a328ff3550f0b953c9"
     },
     "name": "Миланский доспех",
+    "item_category": "armor",
     "armor_type_id": {
       "$oid": "ffdd111d43548bf8fc23bbcf"
     },
@@ -383,6 +395,7 @@
       "$oid": "0f26739cdf1ddf0e720e8e8f"
     },
     "name": "Максимилиановский доспех",
+    "item_category": "armor",
     "armor_type_id": {
       "$oid": "ffdd111d43548bf8fc23bbcf"
     },
@@ -410,6 +423,7 @@
       "$oid": "be7076d0b2aeb31a8a29a7df"
     },
     "name": "Турнирный доспех",
+    "item_category": "armor",
     "armor_type_id": {
       "$oid": "ffdd111d43548bf8fc23bbcf"
     },
@@ -448,6 +462,7 @@
       "$oid": "eb131f181d1d3a202adaa54c"
     },
     "name": "Кольчуга",
+    "item_category": "armor",
     "armor_type_id": null,
     "sort_order": 0,
     "kd": 10,
@@ -470,6 +485,7 @@
       "$oid": "dfd47814bab8696cf6bc1d40"
     },
     "name": "Подшлемник",
+    "item_category": "helmet",
     "armor_type_id": null,
     "sort_order": 1,
     "kd": 4,
@@ -492,6 +508,7 @@
       "$oid": "f3684e57f9d0833d4011979a"
     },
     "name": "Кожаный открытый шлем",
+    "item_category": "helmet",
     "armor_type_id": null,
     "sort_order": 2,
     "kd": 6,
@@ -511,6 +528,7 @@
       "$oid": "596d0add889c6fbaaa2f4898"
     },
     "name": "Кожаный закрытый шлем",
+    "item_category": "helmet",
     "armor_type_id": null,
     "sort_order": 3,
     "kd": 8,
@@ -544,6 +562,7 @@
       "$oid": "d0ed7a9b3bb0189de9c4d56d"
     },
     "name": "Кольчужный койф",
+    "item_category": "helmet",
     "armor_type_id": null,
     "sort_order": 4,
     "kd": 10,
@@ -563,6 +582,7 @@
       "$oid": "dee158b126b800893efc9490"
     },
     "name": "Бригантинный шлем",
+    "item_category": "helmet",
     "armor_type_id": null,
     "sort_order": 5,
     "kd": 12,
@@ -582,6 +602,7 @@
       "$oid": "d64ff7161ed31ca5a4eaa449"
     },
     "name": "Лёгкий железный шлем",
+    "item_category": "helmet",
     "armor_type_id": null,
     "sort_order": 6,
     "kd": 12,
@@ -601,6 +622,7 @@
       "$oid": "1d6ba4938729776433488e0e"
     },
     "name": "Лёгкий закрытый железный шлем",
+    "item_category": "helmet",
     "armor_type_id": null,
     "sort_order": 7,
     "kd": 15,
@@ -634,6 +656,7 @@
       "$oid": "445608d4dc15cf541e5acd8b"
     },
     "name": "Тяжёлый железный шлем",
+    "item_category": "helmet",
     "armor_type_id": null,
     "sort_order": 8,
     "kd": 18,
@@ -653,6 +676,7 @@
       "$oid": "4a3ba17ba42d4b08d7676058"
     },
     "name": "Тяжёлый закрытый железный шлем",
+    "item_category": "helmet",
     "armor_type_id": null,
     "sort_order": 9,
     "kd": 22,
@@ -686,6 +710,7 @@
       "$oid": "8b0086d2e7bc047ea43e2ff2"
     },
     "name": "Турнирный шлем",
+    "item_category": "helmet",
     "armor_type_id": null,
     "sort_order": 10,
     "kd": 30,
