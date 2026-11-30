@@ -3294,7 +3294,7 @@
     "health_multiplier": 0.7,
     "kd_bonus": 0,
     "magic_bullet_modifier": 2,
-    "spell_slots": 0,
+    "spell_slots": 2,
     "casting_attribute": "charisma",
     "magic_damage_multiplier": 2,
     "stat_modifiers": {},
