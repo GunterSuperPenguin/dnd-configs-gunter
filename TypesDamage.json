@@ -11,8 +11,8 @@
     "status_effect": null,
     "damage_modifiers": [],
     "armor_conversions": {},
-    "rich_description": "Удар камнем или урон от падения.",
-    "source_url": "https://sites.google.com/view/rulesdndgunter/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0",
+    "rich_description": "Урон от механического воздействия, например от удара оружием, кулаком, камнем или от падения.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5",
     "additional_status_effect_ids": [
       {
         "$oid": "1888520559397575059f9511"
@@ -67,7 +67,7 @@
         "multiplier": 0.25
       }
     },
-    "rich_description": "За каждые **60 рубящего урона за одно действие** накладывается 1 уровень кровотечения. Накопление требует броска стойкости **ниже 14**. За ход кровотечение может усилиться при броске стойкости **ниже 12**.",
+    "rich_description": "За каждые **60 рубящего урона за одно действие** накладывается 1 уровень кровотечения. Уже наложенное кровотечение накапливается при броске стойкости **ниже 14**. Каждый ход оно может усилиться при броске стойкости **ниже 12**.",
     "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5/%D1%80%D1%83%D0%B1%D1%8F%D1%89%D0%B8%D0%B9%D0%BA%D1%80%D0%BE%D0%B2%D0%BE%D1%82%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5",
     "additional_status_effect_ids": [
       {
@@ -87,13 +87,13 @@
     "status_effect": null,
     "damage_modifiers": [
       {
-        "condition": "target_defense_broken",
+        "condition": "target_is_not_blocking",
         "multiplier": 1.25
       }
     ],
     "armor_conversions": {},
-    "rich_description": "Наносит на **25% больше урона** противнику с разбитой защитой.",
-    "source_url": "https://sites.google.com/view/rulesdndgunter/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0",
+    "rich_description": "Колющие атаки наносят **на 25% больше урона**, если цель не блокировала атаку или её выбили из блока.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5/%D0%BA%D0%BE%D0%BB%D1%8E%D1%89%D0%B8%D0%B9",
     "additional_status_effect_ids": [
       {
         "$oid": "1888520559397575059f9511"
@@ -130,7 +130,7 @@
     },
     "damage_modifiers": [],
     "armor_conversions": {},
-    "rich_description": "Один удар по голове, наносящий **не менее 20% максимального ХП** дробящим уроном, оглушает. Уровень равен тяжести оружия или **1**, если тяжести нет. Накопление требует броска стойкости **ниже 15**.",
+    "rich_description": "Один удар по голове, наносящий **не менее 20% максимального ХП** дробящим уроном, оглушает. Уровень равен тяжести оружия или **1**, если тяжести нет. Уже наложенное оглушение накапливается при броске стойкости **ниже 15**.",
     "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5/%D0%B4%D1%80%D0%BE%D0%B1%D1%8F%D1%89%D0%B8%D0%B9%D0%BE%D0%B3%D0%BB%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
     "additional_status_effect_ids": [
       {
@@ -189,7 +189,7 @@
     },
     "damage_modifiers": [],
     "armor_conversions": {},
-    "rich_description": "Игнорирует половину КД. Пороги обморожения от урона — **50 / 125 / 250 / 400 / 600 / 800**. Для накопления нужен бросок закалки ниже **16 + уровень обморожения**.",
+    "rich_description": "Игнорирует половину КД. Пороги обморожения от урона — **50 / 125 / 250 / 400 / 600 / 800**. Для накопления нужен бросок закалки ниже **16 + уровень обморожения**. Обморожение также может возникнуть от холода окружающей среды.",
     "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D0%BD%D0%B5%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5/%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9%D0%BE%D0%B1%D0%BC%D0%BE%D1%80%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
     "additional_status_effect_ids": [
       {
@@ -235,7 +235,7 @@
     },
     "damage_modifiers": [],
     "armor_conversions": {},
-    "rich_description": "Горение не накапливается. Пороги горения от огненного урона — **30 / 75 / 250 / 450**.",
+    "rich_description": "КД учитывается. Горение не накапливается. Пороги горения от огненного урона — **30 / 75 / 250 / 450**.",
     "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D0%BD%D0%B5%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5/%D0%BE%D0%B3%D0%BD%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9%D0%B3%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D0%B5",
     "additional_status_effect_ids": [
       {
@@ -349,7 +349,7 @@
     },
     "damage_modifiers": [],
     "armor_conversions": {},
-    "rich_description": "КД учитывается. Пороги растворения — **90 / 250 / 500** кислотного урона. Растворение не накапливается.",
+    "rich_description": "КД учитывается. Пороги растворения — **90 / 250 / 500** кислотного урона. Растворение не накапливается. Эффект длится **3 хода**.",
     "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D0%BD%D0%B5%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5/%D0%BA%D0%B8%D1%81%D0%BB%D0%BE%D1%82%D0%BD%D1%8B%D0%B9%D1%80%D0%B0%D1%81%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D0%B5",
     "additional_status_effect_ids": [
       {
@@ -364,18 +364,19 @@
     "slug": "divine",
     "name": "Божественный",
     "category": "magical",
-    "armor_multiplier": 0.5,
+    "armor_multiplier": 1,
     "mental_armor_flag": false,
     "status_effect": null,
     "damage_modifiers": [
       {
         "condition": "target_is_undead",
-        "multiplier": 1.2
+        "multiplier": 2,
+        "armor_multiplier": 0
       }
     ],
     "armor_conversions": {},
-    "rich_description": "Игнорирует **50% брони**. Наносит **×1,2 урона** по нежити.",
-    "source_url": "https://sites.google.com/view/rulesdndgunter/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0",
+    "rich_description": "Божественное свойство может применяться к любому виду урона. Против нечисти такой урон **игнорирует КД** и **удваивается**. Нечисть, убитую божественным уроном, нельзя воскресить.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D0%BD%D0%B5%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5/%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%D0%B1%D0%BE%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9%D1%8D%D1%84%D0%B8%D1%80%D0%BD%D1%8B%D0%B9%D0%BD%D0%B5%D0%BA%D1%80%D0%BE%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9",
     "additional_status_effect_ids": [
       {
         "$oid": "1888520559397575059f9511"
@@ -392,10 +393,15 @@
     "armor_multiplier": 0,
     "mental_armor_flag": false,
     "status_effect": null,
-    "damage_modifiers": [],
+    "damage_modifiers": [
+      {
+        "condition": "target_has_no_soul",
+        "multiplier": 0
+      }
+    ],
     "armor_conversions": {},
-    "rich_description": "Игнорирует **броню**.",
-    "source_url": "https://sites.google.com/view/rulesdndgunter/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0",
+    "rich_description": "Игнорирует **КД** и снижает **максимальный запас ХП**, ограничивая лечение. Максимум ХП восстанавливается после длинного отдыха. Бездушные существа иммунны к эфирному урону.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D0%BD%D0%B5%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5/%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%D0%B1%D0%BE%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9%D1%8D%D1%84%D0%B8%D1%80%D0%BD%D1%8B%D0%B9%D0%BD%D0%B5%D0%BA%D1%80%D0%BE%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9",
     "additional_status_effect_ids": [
       {
         "$oid": "1888520559397575059f9511"
@@ -412,29 +418,10 @@
     "armor_multiplier": 0,
     "mental_armor_flag": false,
     "status_effect": null,
-    "damage_modifiers": [
-      {
-        "condition": "target_race",
-        "race_ids": [
-          {
-            "$oid": "960941e26991dafc2c5f0168"
-          },
-          {
-            "$oid": "057457e51317ac0d05368bc6"
-          },
-          {
-            "$oid": "b425a10a9f9d199946139553"
-          },
-          {
-            "$oid": "0be55ab93186c077cc140a93"
-          }
-        ],
-        "multiplier": 1.2
-      }
-    ],
+    "damage_modifiers": [],
     "armor_conversions": {},
-    "rich_description": "Игнорирует **броню**. Наносит **×1,2 урона** по эльфам, оркам, полуэльфам и полуоркам.",
-    "source_url": "https://sites.google.com/view/rulesdndgunter/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0",
+    "rich_description": "Урон от гнили и ядовитых веществ. Игнорирует **КД**.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D0%BD%D0%B5%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5/%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%D0%B1%D0%BE%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9%D1%8D%D1%84%D0%B8%D1%80%D0%BD%D1%8B%D0%B9%D0%BD%D0%B5%D0%BA%D1%80%D0%BE%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9",
     "additional_status_effect_ids": [
       {
         "$oid": "1888520559397575059f9511"
@@ -482,10 +469,15 @@
     "armor_multiplier": 0,
     "mental_armor_flag": true,
     "status_effect": null,
-    "damage_modifiers": [],
+    "damage_modifiers": [
+      {
+        "condition": "target_is_mindless_and_damage_is_not_sound_derived",
+        "multiplier": 0
+      }
+    ],
     "armor_conversions": {},
-    "rich_description": "Игнорирует **броню**.",
-    "source_url": "https://sites.google.com/view/rulesdndgunter/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0",
+    "rich_description": "Игнорирует **КД**. Существа без разума иммунны к ментальному урону, кроме урона, вызванного звуком.",
+    "source_url": "https://sites.google.com/view/dnd-by-g0tcha/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0/%D0%B2%D0%B8%D0%B4%D1%8B-%D1%83%D1%80%D0%BE%D0%BD%D0%B0/%D0%BD%D0%B5%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5/%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%D0%B1%D0%BE%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9%D1%8D%D1%84%D0%B8%D1%80%D0%BD%D1%8B%D0%B9%D0%BD%D0%B5%D0%BA%D1%80%D0%BE%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9",
     "additional_status_effect_ids": [
       {
         "$oid": "1888520559397575059f9511"
